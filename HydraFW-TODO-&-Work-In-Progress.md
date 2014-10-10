@@ -15,7 +15,7 @@
   - SPI Mode=Slave/Master, 
   - I2C
   - UART
-- "Smart" completion depending on command when TAB is pressed to simplify/speedup commands
+- "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 # Work In Progress(Bert):
 - hd command, hexdump files from SD.
