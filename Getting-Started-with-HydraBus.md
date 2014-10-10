@@ -28,6 +28,9 @@ If you have just received your HydraBus, you have a test firmware and the first 
     When hydrafw is running and connected on a Windows XP, Vista, 7 & 8, 
     you need to install STM32 Virtual COM Port Driver (only the first time) from: 
     https://github.com/bvernoux/hydrafw/driver_usb_cdc
+
+###Using HydraBus with Putty Terminal on Windows:
+
     In order to communicate with HydraBus (Through USB Virtual COM Port)
     I recommend the use of Putty Terminal see http://www.putty.org
 
