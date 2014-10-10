@@ -35,7 +35,7 @@ If you have just received your HydraBus, you have a test firmware and the first 
 
 ###Prerequisites for Linux:
     cd ~
-    sudo apt-get install git dfu-util putty
+    sudo apt-get install git dfu-util
     git clone https://github.com/bvernoux/hydrafw.git hydrafw
     cd ~/hydrafw
 
@@ -48,13 +48,15 @@ If you have just received your HydraBus, you have a test firmware and the first 
     read -p "`echo -e '\nDisconnect MicroUsb cable from HydraBus and Disconnect 'BOOT0 to 3V3' and Reconnect microUSB to PC then\nPress [Enter] key to start using HydraBus with Putty'`"
     sudo cp 09-hydrabus.rules /etc/udev/rules.d/09-hydrabus.rules
     sudo udevadm trigger
+
+###Using HydraBus with Putty Terminal on Ubuntu/Xubuntu...
+
+    sudo apt-get install putty
     putty /dev/ttyACM0
 
 ###Using HydraBus, alternative method using screen for Debian...
 
     sudo apt-get install screen
-    sudo cp 09-hydrabus.rules /etc/udev/rules.d/09-hydrabus.rules
-    sudo udevadm trigger
     screen /dev/ttyACM0
 
  
