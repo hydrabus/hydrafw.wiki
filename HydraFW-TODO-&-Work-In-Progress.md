@@ -1,7 +1,8 @@
 # Done to push in git repo(bvernoux):
 - Refactoring of command "engine"
-- HydraBus only, add compatible BusPirate commands:
-  - MODE_INFO=i, MODE_START=[, MODE_STOP=], MODE_STARTR={, MODE_STOPTR=}, MODE_READ=r, MODE_CLK_HI=/, MODE_CLK_LO=\, MODE_CLK_TK=^, MODE_DAT_HI=-, MODE_DAT_LO=_, MODE_DAT_RD=., MODE_BIT_RD=!
+- HydraBus only:
+  - Add compatible BusPirate commands:
+  MODE_INFO=i, MODE_START=[, MODE_STOP=], MODE_STARTR={, MODE_STOPTR=}, MODE_READ=r, MODE_CLK_HI=/, MODE_CLK_LO=\, MODE_CLK_TK=^, MODE_DAT_HI=-, MODE_DAT_LO=_, MODE_DAT_RD=., MODE_BIT_RD=!
   - New Bus mode configuration and management: Hiz
 - Removed command ch_test to free lot of memory
 - SD commands:
@@ -9,12 +10,13 @@
   - New commands: "cd", "pwd", "sd_rperfo"(to test sd performance)
 
 # Work In Progress(bvernoux):
-- HydraBus only, compatible BusPirate commands:
-  - MODE_INFO=i, MODE_START=[, MODE_STOP=], MODE_STARTR={, MODE_STOPTR=}, MODE_READ=r, MODE_CLK_HI=/, MODE_CLK_LO=\, MODE_CLK_TK=^, MODE_DAT_HI=-, MODE_DAT_LO=_, MODE_DAT_RD=., MODE_BIT_RD=!
+- HydraBus only
+  - Add compatible BusPirate commands:
+  MODE_INFO=i, MODE_START=[, MODE_STOP=], MODE_STARTR={, MODE_STOPTR=}, MODE_READ=r, MODE_CLK_HI=/, MODE_CLK_LO=\, MODE_CLK_TK=^, MODE_DAT_HI=-, MODE_DAT_LO=_, MODE_DAT_RD=., MODE_BIT_RD=!
 - New Bus mode configuration and management:
-  - SPI Mode=Slave/Master, 
-  - I2C
-  - UART
+  - SPI Parameters: SPI DevNum, Mode=Slave/Master, Baudrate, Polarity/Phase, NbBits, FirstBit=LSB/MSB
+  - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
+  - UART Parameters: UART DevNum, Baudrate ...
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 # Work In Progress(Bert):
