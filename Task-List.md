@@ -37,6 +37,6 @@ Try IRC first freenode channel #hydrabus, then email.
   - Same command/syntax as defined in BusPirate menu (with some extensions/new features) (depending on feedback)
 
 ### TODO HydraNFC Only:
-  - Emulator mode (Card Emulation) is planned and lot of other modes (like raw mode to modulate even proprietary protocol on 13.56MHz).
-  - Sniffer mode for ISO14443B and ISO15693 or lot of other mode (raw specific mode) could be also supported in sniffer mode.
+  - Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz).
+  - Sniffer mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode).
 
