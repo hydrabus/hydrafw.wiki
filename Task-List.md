@@ -17,12 +17,10 @@ Try IRC first freenode channel #hydrabus, then email.
 
 ### Work In Progress(bvernoux):
 - HydraBus only
-  - Add compatible BusPirate commands:
-  MODE_INFO=i, MODE_START=[, MODE_STOP=], MODE_STARTR={, MODE_STOPTR=}, MODE_READ=r, MODE_CLK_HI=/, MODE_CLK_LO=\, MODE_CLK_TK=^, MODE_DAT_HI=-, MODE_DAT_LO=_, MODE_DAT_RD=., MODE_BIT_RD=!
-- New Bus mode configuration and management:
-  - SPI Parameters: SPI DevNum, Mode=Slave/Master, Baudrate, Polarity/Phase, NbBits, FirstBit=LSB/MSB
-  - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
-  - UART Parameters: UART DevNum, Baudrate ...
+  - New Bus mode configuration and management:
+    - SPI Parameters: SPI DevNum, Mode=Slave/Master, Baudrate, Polarity/Phase, NbBits, FirstBit=LSB/MSB
+    - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
+    - UART Parameters: UART DevNum, Baudrate ...
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 ### TODO:
