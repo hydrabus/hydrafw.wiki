@@ -27,4 +27,11 @@ Try IRC first freenode channel #hydrabus, then email.
 - Cleanup whole source code using linux coding style.
 - SD commands:
   - New commands: "rm", "mkdir"
-- Add Bus mode= 1-Wire, 2-Wire ... other TBD.
+- HydraBus only:
+  - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
+  - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
+  - Basic Multimeter up to 3.3V (depending on feedback)
+  - Basic Scope up to 3.3V and up to 7.2MSPS/12bits. (depending on feedback).
+  - USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback).
+  - Same command/syntax as defined in BusPirate menu (with some extensions/new features) (depending on feedback)
+
