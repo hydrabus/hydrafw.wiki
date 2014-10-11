@@ -19,9 +19,6 @@
   - UART Parameters: UART DevNum, Baudrate ...
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
-# Work In Progress(Bert):
-- hd command, hexdump files from SD.
-
 # TODO:
 - Cleanup whole source code using linux coding style.
 - SD commands:
