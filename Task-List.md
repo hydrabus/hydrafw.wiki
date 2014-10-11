@@ -12,7 +12,7 @@ Try IRC first freenode channel #hydrabus, then email.
 - Removed command ch_test to free lot of memory
 - SD commands:
   - Rewrite of command "ls" adding files & dir attribute and working like a real ls command
-  - New commands: "cd", "pwd", "sd_rperfo"(to test sd performance)
+  - New commands: "cd", "pwd", "sd_rperfo"(to test sd read performance)
   - Merge of "hd" command
 
 ### Work In Progress(bvernoux):
