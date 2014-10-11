@@ -11,8 +11,9 @@ Try IRC first freenode channel #hydrabus, then email.
   - New Bus mode configuration and management: Hiz
 - Removed command ch_test to free lot of memory
 - SD commands:
-  - Rewrite of command "ls" adding files & dir attribute and working like a real ls command.
+  - Rewrite of command "ls" adding files & dir attribute and working like a real ls command
   - New commands: "cd", "pwd", "sd_rperfo"(to test sd performance)
+  - Merge of "hd" command
 
 ### Work In Progress(bvernoux):
 - HydraBus only
