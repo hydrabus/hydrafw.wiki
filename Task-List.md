@@ -1,4 +1,9 @@
-# Done to push in git repo(bvernoux):
+The first place to look for open tasks that you can help with is the Issues List.
+
+The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
+Try IRC first freenode channel #hydrabus, then email.
+
+### Done to push in git repo(bvernoux):
 - Refactoring of command "engine"
 - HydraBus only:
   - Add compatible BusPirate commands:
@@ -9,7 +14,7 @@
   - Rewrite of command "ls" adding files & dir attribute and working like a real ls command.
   - New commands: "cd", "pwd", "sd_rperfo"(to test sd performance)
 
-# Work In Progress(bvernoux):
+### Work In Progress(bvernoux):
 - HydraBus only
   - Add compatible BusPirate commands:
   MODE_INFO=i, MODE_START=[, MODE_STOP=], MODE_STARTR={, MODE_STOPTR=}, MODE_READ=r, MODE_CLK_HI=/, MODE_CLK_LO=\, MODE_CLK_TK=^, MODE_DAT_HI=-, MODE_DAT_LO=_, MODE_DAT_RD=., MODE_BIT_RD=!
@@ -19,7 +24,7 @@
   - UART Parameters: UART DevNum, Baudrate ...
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
-# TODO:
+### TODO:
 - Cleanup whole source code using linux coding style.
 - SD commands:
   - New commands: "rm", "mkdir"
