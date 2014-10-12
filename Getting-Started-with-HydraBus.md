@@ -25,7 +25,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 1. Download and Extract archive STSW-STM32080 from URL: [http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916](http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916)
 * When archive STSW-STM32080 is extracted follow readme.txt (in root) to install USB DFU driver and other tools.
 
-* Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install is impossible.
+* Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB DFU Driver is impossible.
   * Step by step tutorial to disable signed driver on Win8.x:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
   * The repeat extract archive STSW-STM32080 and follow readme.txt (in root) to install USB DFU driver and other tools.
@@ -34,9 +34,9 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 ######6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3"
 ######7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started.
  When hydrafw is running and connected on a Windows XP, Vista, 7 & 8, 
- you need to install STM32 Virtual COM Port Driver (only the first time) from: 
+ you need to install HydraBus Virtual COM Port Driver (only the first time) from: 
  [https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc](https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc)
-* Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install is impossible.
+* Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB CDC driver is impossible.
  * Step by step tutorial to disable signed driver on Win8.x:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
  * Retry to install USB CDC driver (from driver_usb_cdc)
