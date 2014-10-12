@@ -18,6 +18,9 @@ Try IRC first freenode channel #hydrabus, then email.
     - UART Parameters: UART DevNum, Baudrate ...
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
+### TODO microrl:
+- Add management/split of command which include "" to enter string.
+
 ### TODO common (HydraBus/HydraNFC):
 - Add #define HYDRA_NFC to build and include HydraNFC features if not defined does not include those features in firmware (for people which do not want firmware including HydraNFC). 
 - Cleanup whole source code using linux coding style.
