@@ -24,7 +24,7 @@ Try IRC first freenode channel #hydrabus, then email.
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 ### TODO common (HydraBus/HydraNFC):
-- Add #define HYDRA_NFC to build and include HydraNFC features (for people which do not want firmware including HydraNFC). 
+- Add #define HYDRA_NFC to build and include HydraNFC features if not defined does not include those features in firmware (for people which do not want firmware including HydraNFC). 
 - Cleanup whole source code using linux coding style.
 - SD commands:
   - New commands: "rm", "mkdir"
