@@ -1,4 +1,4 @@
-* HydraFW (HydraBus/HydraNFC) v0.1-beta-5-g8c2baea 8c2baea-dirty 2014-10-10
+* HydraFW (HydraBus/HydraNFC) v0.1-beta-5-g8c2baea 8c2baea-dirty
 * Kernel: 3.0.0dev
 * Compiler: GCC 4.7.4 20130913 (release) [ARM/embedded-4_7-branch revision 202601]
 * Architecture: ARMv7-ME
