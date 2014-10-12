@@ -61,7 +61,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
     cd ~/hydrafw
     read -p "`echo -e '\nConnect HydraBus pin BOOT0 to 3V3 (using a dual female splittable jumper wire) to enter USB DFU then\nPress [Enter] key to start flashing HydraBus Firmware...'`"
     sudo dfu-util -a 0 -d 0483:df11 -D ./build/hydrafw.dfu
-    read -p "`echo -e '\nDisconnect MicroUsb cable from HydraBus and Disconnect 'BOOT0 to 3V3' and Reconnect microUSB to PC then\nPress [Enter] key to start using HydraBus with Putty'`"
+    read -p "`echo -e '\nDisconnect MicroUsb cable from HydraBus and Disconnect 'BOOT0 to 3V3' and Reconnect microUSB to PC then\nPress [Enter] key to start using HydraBus with Putty or Screen'`"
     sudo cp 09-hydrabus.rules /etc/udev/rules.d/09-hydrabus.rules
     sudo udevadm trigger
 
