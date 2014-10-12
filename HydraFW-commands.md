@@ -3,7 +3,7 @@ When connected type h for help and use TAB key for completion,
 you can also use arrow up or down for history.
 mount, umount, ls, cat & erase work only when a micro SD card is inserted in HydraBus.
 
-For microSD read performance test results see:
+For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
 ##HydraFW v0.1-beta-21-gf7f60f8 supported commands:
