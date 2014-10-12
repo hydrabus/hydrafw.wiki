@@ -15,9 +15,12 @@ mount, umount, ls, cat & erase work only when a micro SD card is inserted in Hyd
 
     mount          - mount sd
     umount         - unmount sd
+    cd <dir>       - change directory in sd
+    pwd            - show current directory path in sd
     ls [opt dir]   - list files in sd
     cat <filename> - display sd file (ASCII)
     hd <filename>  - display sd file (HEX)
+    sd_rperfo      - sd read performance test
     erase          - erase sd
     Those commands are very basic and more will come later to read/write on I2C, SPI, UART...
 
