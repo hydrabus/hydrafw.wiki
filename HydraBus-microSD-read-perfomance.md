@@ -9,6 +9,8 @@
 * Build time: Oct 10 2014 - 14:05:31
 * HydraNFC Shield not present/not detected
 
+**Note: Those performances are limited mainly by chibios driver which limit SD frequency to 24MHz (and we are using SD mode with 4bits which in best case will be 12MB/s without including SD protocol overhead).**
+
 ----------------------------------------------------------------------------
 ```
 microSD Samsung 4GB Class4 (with Windows SDCard reader 18MB/s)
