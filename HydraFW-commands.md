@@ -3,7 +3,7 @@ When connected type h for help and use TAB key for completion,
 you can also use arrow up or down for history.
 mount, umount, ls, cat & erase work only when a micro SD card is inserted in HydraBus.
 
-##HydraFW v0.1-beta-12-g4d40503 supported commands:
+##HydraFW v0.1-beta-21-gf7f60f8 supported commands:
 ###HydraBus only:
 
     ? or h         - Help
