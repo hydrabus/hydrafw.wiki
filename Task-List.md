@@ -24,9 +24,12 @@ Try IRC first freenode channel #hydrabus, then email.
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 ### TODO common (HydraBus/HydraNFC):
+- Add #define HYDRA_NFC to build and include HydraNFC features (for people which do not want firmware including HydraNFC). 
 - Cleanup whole source code using linux coding style.
 - SD commands:
   - New commands: "rm", "mkdir"
+  - New feature: Replay some terminal commands from a specified sd file, command name TBD.
+  - New feature: "logon [filename]" & "logoff" to log everything from the terminal in & out to a sd card file (autonamtic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff".
 
 ### TODO HydraBus Only:
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
