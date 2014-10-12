@@ -22,9 +22,11 @@ If you have just received your HydraBus, you have a test firmware and the first 
     3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
        (if you have problem to detect the device use an USB1.1 or 2.0 Hub
           as there is problem with USB3.0 port on some computer and windows version).
-    4) Download the USB DFU driver from URL:
-       https://github.com/bvernoux/hydrabus/firmware/STM32F4_USB_DFU_Driver.zip
-     4-1) Extract the archive and install the drivers.
+    4) Download and Install the USB DFU driver from ST URL (Get Software STSW-STM32080)
+       http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916
+       Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install is impossible.
+       Step by step tutorial to disable signed driver on Win8.x:
+       https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8
     5) Launch from current directory update_fw_usb_dfu_hydrabus.bat (will flash latest firmware during about 10s)
     6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3"
     7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started.
