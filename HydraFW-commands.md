@@ -22,7 +22,8 @@ mount, umount, ls, cat & erase work only when a micro SD card is inserted in Hyd
     hd <filename>  - display sd file (HEX)
     sd_rperfo      - sd read performance test
     erase          - erase sd
-    Those commands are very basic and more will come later to read/write on I2C, SPI, UART...
+
+Those commands are very basic and more will come later to read/write on I2C, SPI, UART...
 
 ###Additional commands for HydraBus+HydraNFC:
 
