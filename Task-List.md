@@ -19,7 +19,8 @@ Try IRC first freenode channel #hydrabus, then email.
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 ### TODO microrl:
-- Add management/split of command which include "" to enter string.
+- Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "".
+- Fix Home & End and other VT100 stuff not correctly managed.
 
 ### TODO common (HydraBus/HydraNFC):
 - Add #define HYDRA_NFC to build and include HydraNFC features if not defined does not include those features in firmware (for people which do not want firmware including HydraNFC). 
