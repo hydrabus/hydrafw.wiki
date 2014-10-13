@@ -14,7 +14,6 @@ Try IRC first freenode channel #hydrabus, then email.
 - HydraBus only
   - New Bus mode configuration and management:
     - SPI Parameters: SPI DevNum, Mode=Slave/Master, Baudrate, Polarity/Phase, NbBits, FirstBit=LSB/MSB
-- "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 ### TODO microrl:
 - Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "".
@@ -22,6 +21,7 @@ Try IRC first freenode channel #hydrabus, then email.
 
 ### TODO common (HydraBus/HydraNFC):
 - Cleanup whole source code using linux coding style.
+- "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 - SD commands:
   - New commands: "rm", "mkdir"
   - New feature: Replay some terminal commands from a specified sd file, command name TBD.
