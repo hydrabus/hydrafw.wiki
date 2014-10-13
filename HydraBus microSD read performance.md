@@ -26,11 +26,11 @@ CID : 1B534D30 30303030 10116062 1D00DB5A
 Mode : SDV20
 Capacity : 3751MB
 Aligned read perf:
-Single block(1 sector): 13248 blocks/s, 3312 KB/s 3.23 MB/s
-Sequential blocks(128 sectors): 44288 blocks/s, 11072 KB/s 10.81 MB/s
+Single block(1 sector): 13248 blocks, 3312 KB/s 3.23 MB/s
+Sequential blocks(128 sectors): 44288 blocks, 11072 KB/s 10.81 MB/s
 Unaligned read perf:
-Single block(1 sector): 11387 blocks/s, 2846 KB/s 2.78 MB/s
-Sequential blocks(128 sectors): 11648 blocks/s, 2912 KB/s 2.84 MB/s
+Single block(1 sector): 11387 blocks, 2846 KB/s 2.78 MB/s
+Sequential blocks(128 sectors): 11648 blocks, 2912 KB/s 2.84 MB/s
 ```
 ----------------------------------------------------------------------------
 ```
@@ -48,11 +48,11 @@ CID : 28424520 20202020 10980822 1700D5AE
 Mode : SDV20
 Capacity : 7639MB
 Aligned read perf:
-Single block(1 sector): 6116 blocks/s, 1529 KB/s 1.49 MB/s
-Sequential blocks(128 sectors): 42752 blocks/s, 10688 KB/s 10.43 MB/s
+Single block(1 sector): 6116 blocks, 1529 KB/s 1.49 MB/s
+Sequential blocks(128 sectors): 42752 blocks, 10688 KB/s 10.43 MB/s
 Unaligned read perf:
-Single block(1 sector): 5699 blocks/s, 1424 KB/s 1.39 MB/s
-Sequential blocks(128 sectors): 6272 blocks/s, 1568 KB/s 1.53 MB/s
+Single block(1 sector): 5699 blocks, 1424 KB/s 1.39 MB/s
+Sequential blocks(128 sectors): 6272 blocks, 1568 KB/s 1.53 MB/s
 ```
 ----------------------------------------------------------------------------
 ```
@@ -70,9 +70,9 @@ CID : 03534453 45333247 800A9951 8C00DCBA
 Mode : SDV20
 Capacity : 30436MB
 Aligned read perf:
-Single block(1 sector): 6713 blocks/s, 1678 KB/s 1.63 MB/s
-Sequential blocks(128 sectors): 43264 blocks/s, 10816 KB/s 10.56 MB/s
+Single block(1 sector): 6713 blocks, 1678 KB/s 1.63 MB/s
+Sequential blocks(128 sectors): 43264 blocks, 10816 KB/s 10.56 MB/s
 Unaligned read perf:
-Single block(1 sector): 6662 blocks/s, 1665 KB/s 1.62 MB/s
-Sequential blocks(128 sectors): 6656 blocks/s, 1664 KB/s 1.62 MB/s
+Single block(1 sector): 6662 blocks, 1665 KB/s 1.62 MB/s
+Sequential blocks(128 sectors): 6656 blocks, 1664 KB/s 1.62 MB/s
 ```
