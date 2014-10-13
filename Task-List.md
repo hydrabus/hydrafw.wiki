@@ -18,7 +18,7 @@ Try IRC first freenode channel #hydrabus, then email.
 
 ### TODO microrl:
 - Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "".
-- Fix Home & End and other VT100 stuff not correctly managed.
+- Fix delete key
 
 ### TODO common (HydraBus/HydraNFC):
 - Cleanup whole source code using linux coding style.
