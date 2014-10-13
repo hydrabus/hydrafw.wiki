@@ -14,8 +14,6 @@ Try IRC first freenode channel #hydrabus, then email.
 - HydraBus only
   - New Bus mode configuration and management:
     - SPI Parameters: SPI DevNum, Mode=Slave/Master, Baudrate, Polarity/Phase, NbBits, FirstBit=LSB/MSB
-    - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
-    - UART Parameters: UART DevNum, Baudrate ...
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 
 ### TODO microrl:
@@ -23,7 +21,6 @@ Try IRC first freenode channel #hydrabus, then email.
 - Fix Home & End and other VT100 stuff not correctly managed.
 
 ### TODO common (HydraBus/HydraNFC):
-- Add #define HYDRA_NFC to build and include HydraNFC features if not defined does not include those features in firmware (for people which do not want firmware including HydraNFC). 
 - Cleanup whole source code using linux coding style.
 - SD commands:
   - New commands: "rm", "mkdir"
@@ -31,6 +28,8 @@ Try IRC first freenode channel #hydrabus, then email.
   - New feature: "logon [filename]" & "logoff" to log everything from the terminal in & out to a sd card file (autonamtic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff".
 
 ### TODO HydraBus Only:
+  - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
+  - UART Parameters: UART DevNum, Baudrate ...
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
   - Basic Multimeter up to 3.3V (depending on feedback)
