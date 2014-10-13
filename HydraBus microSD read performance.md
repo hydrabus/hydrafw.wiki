@@ -8,7 +8,7 @@
 * Board: HydraBus 1.0
 * HydraNFC Shield not present/not detected
 
-**Note: Those performances are limited mainly by chibios driver which limit SD frequency to 24MHz (and we are using SD mode with 4bits which in best case will be 12MB/s without including SD protocol overhead).**
+**Note: Those performances are limited mainly by chibios driver which limit SD frequency to 24MHz and could be up to 48MHz on MMC cards (and we are using SD mode with 4bits which in best case will be 12MB/s without including SD protocol overhead).**
 
 ----------------------------------------------------------------------------
 ```
