@@ -11,16 +11,16 @@ Try IRC first freenode channel #hydrabus, then email.
   MODE_INFO=i, MODE_START=[, MODE_STOP=], MODE_STARTR={, MODE_STOPTR=}, MODE_READ=r, MODE_CLK_HI=/, MODE_CLK_LO=\, MODE_CLK_TK=^, MODE_DAT_HI=-, MODE_DAT_LO=_, MODE_DAT_RD=., MODE_BIT_RD=!
 
 ### TODO microrl:
-- Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "".
+- Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without ""
 - Fix delete key
 
 ### TODO common (HydraBus/HydraNFC):
-- Cleanup whole source code using linux coding style.
+- Cleanup whole source code using linux coding style
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 - SD commands:
   - New commands: "rm", "mkdir"
-  - New feature: Replay some terminal commands from a specified sd file, command name TBD.
-  - New feature: "logon [filename]" & "logoff" to log everything from the terminal in & out to a sd card file (autonamtic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff".
+  - New feature: Replay some terminal commands from a specified sd file, command name TBD
+  - New feature: "logon [filename]" & "logoff" to log everything from the terminal in & out to a sd card file (autonamtic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff"
 
 ### TODO HydraBus Only:
   - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
@@ -28,11 +28,15 @@ Try IRC first freenode channel #hydrabus, then email.
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
   - Basic Multimeter up to 3.3V (depending on feedback)
-  - Basic Scope up to 3.3V and up to 7.2MSPS/12bits. (depending on feedback).
-  - USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback).
+  - Basic Scope up to 3.3V and up to 7.2MSPS/12bits. (depending on feedback)
+  - USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback)
   - Same command/syntax as defined in BusPirate menu (with some extensions/new features) (depending on feedback)
 
 ### TODO HydraNFC Only:
-  - Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz).
-  - Sniffer mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode).
+- Sniffer:
+  - real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
+  - add optional timestamp global and relative(between data) with at least 73.75ns resolution(for 13.56MHz)
+  - Mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode).
+- Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz).
+
 
