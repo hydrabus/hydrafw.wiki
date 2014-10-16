@@ -30,7 +30,8 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
   * Then repeat previous step to install USB DFU driver and other tools.
 
-######5) Launch from current directory update_fw_usb_dfu_hydrabus.bat (will flash latest firmware during about 10s) (before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example build_HydraFW.v0.2_Beta_HydraBus_HydraNFC.7z and extract it in root of hydrafw in order ot have build directory with file in it)
+######5) Launch from current directory update_fw_usb_dfu_hydrabus.bat (will flash latest firmware during about 10s)
+Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example build_HydraFW.v0.2_Beta_HydraBus_HydraNFC.7z and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
 ######6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3"
 ######7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started.
  When hydrafw is running and connected on a Windows XP, Vista, 7 & 8, 
@@ -57,6 +58,8 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 
 ###Flash hydrafw on Linux:
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
+
+Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example build_HydraFW.v0.2_Beta_HydraBus_HydraNFC.7z and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
 
     cd ~/hydrafw
     read -p "`echo -e '\nConnect HydraBus pin BOOT0 to 3V3 (using a dual female splittable jumper wire) to enter USB DFU then\nPress [Enter] key to start flashing HydraBus Firmware...'`"
