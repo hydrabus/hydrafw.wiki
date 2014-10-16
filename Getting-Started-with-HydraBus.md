@@ -39,7 +39,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 * Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB CDC driver is impossible.
  * Step by step tutorial to disable signed driver on Win8.x:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
- * Retry to install USB CDC driver (from driver_usb_cdc)
+ * Retry to install USB CDC driver (from https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc)
 
 ###Using HydraBus with Putty Terminal on Windows:
 
