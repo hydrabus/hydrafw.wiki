@@ -28,7 +28,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 * Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB DFU Driver is impossible.
   * Step by step tutorial to disable signed driver on Win8.x:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
-  * Then repeat previous step 1. to install USB DFU driver and other tools.
+  * Then repeat previous step to install USB DFU driver and other tools.
 
 ######5) Launch from current directory update_fw_usb_dfu_hydrabus.bat (will flash latest firmware during about 10s)
 ######6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3"
