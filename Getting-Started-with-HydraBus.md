@@ -2,11 +2,11 @@ If you have just received your HydraBus, you have a test firmware and the first 
 
 **Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus.**
 
-1. Follow the step "1) Flash and use hydrafw on Windows" or "1) Flash and use hydrafw on Linux" depending on your system.
+1. Follow the step **Flash and use hydrafw on Windows** or **Flash and use hydrafw on Linux** depending on your system.
 2. When connected to HydraBus USB1 or USB2 (with a PC or any device supporting USB communications device class also called Virtual Serial Port) you can use it with several commands described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
 
 ***
-##1) Flash and use hydrafw on Windows
+##Flash and use hydrafw on Windows
 
 ###Prerequisites for Windows:
     - Putty Terminal to communicate with HydraBus board through USB (Serial Port Emulation).
@@ -49,7 +49,7 @@ Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
     I recommend the use of Putty Terminal see http://www.putty.org
 
 ***
-##1) Flash and use hydrafw on Linux
+##Flash and use hydrafw on Linux
 
 ###Prerequisites for Linux:
     cd ~
