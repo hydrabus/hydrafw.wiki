@@ -4,7 +4,7 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first freenode channel #hydrabus, then email.
 
 ### TODO microrl:
-- Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "" => and add paramete arg_type[] to know the type of argument like string, val ...
+- Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "" => maybe in that case add parameter argv_type[] to know the type of argument like string, val ...
 
 ### TODO common (HydraBus/HydraNFC):
 - Cleanup whole source code using linux coding style
@@ -12,7 +12,7 @@ Try IRC first freenode channel #hydrabus, then email.
 - SD commands:
   - New commands: "rm", "mkdir"
   - New feature: Replay some terminal commands from a specified sd file, command name TBD
-  - New feature: "logon [filename]" & "logoff" to log everything from the terminal in & out to a sd card file (autonamtic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff"
+  - New feature: "logon [filename]" & "logoff" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff"
 
 ### TODO HydraBus Only:
   - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
