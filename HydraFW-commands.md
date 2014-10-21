@@ -26,14 +26,14 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
     sd_rperfo      - sd read performance test
     erase          - erase sd
 
-###1-1) HydraBus only:
+###2) HydraBus only:
     m              - Change mode
     i              - Mode information
 
-####1-1-1) Mode supported (with command `m`):
+####2-1) Mode supported (with command `m`):
     1. HiZ 2. SPI
 
-####1-1-1-1) Mode SPI options supported (with command `m 2`):
+####2-1-1) Mode SPI options supported (with command `m 2`):
     SPI device number: 1=SPI1, 2=SPI2
     SPI Mode: 1=Slave, 2=Master
     SPI Freq depending on SPI device number:
@@ -60,7 +60,7 @@ Example for SPI1:
 
 When a mode is fully configured you can use "Protocol Interaction" commands.
 
-####1-1-2) Protocol Interaction
+####2-1-2) Protocol Interaction
 `[` Start (for SPI, I2C means Enable Chip Select)
 
 `]` Stop (for SPI, I2C means Disable Chip Select)
@@ -75,7 +75,7 @@ When a mode is fully configured you can use "Protocol Interaction" commands.
 
 `r` Read (support optional repeat `:`)
 
-###Additional commands for HydraBus+HydraNFC:
+###3) Additional commands for HydraBus+HydraNFC:
 
     nfc_mifare     - NFC read Mifare/ISO14443A UID
     nfc_vicinity   - NFC read Vicinity UID
