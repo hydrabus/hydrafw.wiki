@@ -6,8 +6,8 @@ mount, umount, ls, cat & erase work only when a micro SD card is inserted in Hyd
 For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
-##HydraFW v0.2-beta-4-ga92995a supported commands:
-###HydraBus only:
+##HydraFW v0.2-beta-9-gdc8c75a supported commands:
+###1) HydraBus AND/OR HydraNFC:
 
     ? or h         - Help
     clear          - clear screen
@@ -26,7 +26,54 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
     sd_rperfo      - sd read performance test
     erase          - erase sd
 
-Those commands are very basic and more will come later to read/write on I2C, SPI, UART...
+###1-1) HydraBus only:
+    m              - Change mode
+    i              - Mode information
+
+####1-1-1) Mode supported (with command `m`):
+    1. HiZ 2. SPI
+
+####1-1-1-1) Mode SPI options supported (with command `m 2`):
+    SPI device number: 1=SPI1, 2=SPI2
+    SPI Mode: 1=Slave, 2=Master
+    SPI Freq depending on SPI device number:
+        SPI1 Freq: 1=0.32MHz, 2=0.65MHz, 3=1.31MHz, 4=2.62MHz, 5=5.25MHz, 6=10.5MHz, 7=21MHz, 8=42MHz
+        SPI2 Freq: 1=0.16MHz, 2=0.32MHz, 3=0.65MHz, 4=1.31MHz, 5=2.62MHz, 6=5.25MHz, 7=10.5MHz, 8=21MHz
+    SPI Clock Polarity(POL)/Phase(PHA): 1=POL0/PHA0, 2=POL0/PHA1, 3=POL1/PHA0, 4=POL1/PHA1
+    SPI LSB/MSB Transmitted First: 1=MSB Tx first, 2=LSB Tx first
+
+Example for SPI1:
+
+`m` **2 1 2 8 4 1**
+
+1. SPI mode: **2**
+
+1. SPI device number: **1**=SPI1,
+
+1. SPI Mode: **2**=Master,
+
+1. SPI1 Freq: **8**=42MHz,
+
+1. SPI Clock Polarity(POL)/Phase(PHA): **4**=POL1/PHA1,
+
+1. SPI LSB/MSB Transmitted First: **1**=MSB Tx first
+
+When a mode is fully configured you can use "Protocol Interaction" commands.
+
+####1-1-2) Protocol Interaction
+`[` Start (for SPI, I2C means Enable Chip Select)
+
+`]` Stop (for SPI, I2C means Disable Chip Select)
+
+`:` Repeat (e.g. `r:10`)
+
+`&` DELAY us (support optional repeat `:`)
+
+`%` DELAY ms (support optional repeat `:`)
+
+`123` `0x12` `0b110`  Send 8bits val (support optional repeat `:`)
+
+`r` Read (support optional repeat `:`)
 
 ###Additional commands for HydraBus+HydraNFC:
 
