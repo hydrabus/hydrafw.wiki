@@ -75,6 +75,8 @@ When a mode is fully configured you can use "Protocol Interaction" commands.
 
 `r` Read (support optional repeat `:`)
 
+During a blocking read or write which wait for data(for example Slave mode) you can abort the wait by pressing HydraBus UBTN, else you can also wait timeout which is about 10s.
+
 ###3) Additional commands for HydraBus+HydraNFC:
 
     nfc_mifare     - NFC read Mifare/ISO14443A UID
