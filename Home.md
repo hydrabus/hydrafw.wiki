@@ -4,6 +4,7 @@ For project status and information about HydraBus, visit the main HydraBus page 
 ## User Documentation
 
 * [Getting Started with HydraBus/HydraNFC and native firmware HydraFW](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus)
+* [HydraBus / HydraFW default Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Default_PinAssignment_A4.pdf)
 * [HydraFW native firmware commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
 
 ## How to Help
