@@ -25,10 +25,12 @@ Try IRC first freenode channel #hydrabus, then email.
 - Add utilities (like BusPirate):
   - p/P Pullup resistors (off/ON)
   - V Power supply voltage report
-  - F Measure frequency on the AUX pin (from 2Khz to 42Mhz or less TBD)
+  - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
   - G Frequency generator/PWM
-  - d/D Measure from voltage probe (once/CONTINUOUS)
   - a/A/@ Control axillary pin (low/HIGH/read)
+- Add new utilities:
+  - v/V Measure from voltage probe (once/CONTINUOUS
+  - d Generate DAC output from 0 to 3.3V (value from 0 to 255)
 - Protocol interaction 'm' new commands:
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
