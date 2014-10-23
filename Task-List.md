@@ -29,7 +29,7 @@ Try IRC first freenode channel #hydrabus, then email.
   - G Frequency generator/PWM
   - a/A/@ Control axillary pin (low/HIGH/read)
 - Add new utilities:
-  - v/V Measure from voltage probe (once/CONTINUOUS
+  - v/V Measure from voltage probe (once/CONTINUOUS)
   - d Generate DAC output from 0 to 3.3V (value from 0 to 255)
 - Protocol interaction 'm' new commands:
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
