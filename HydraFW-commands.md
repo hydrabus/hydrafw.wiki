@@ -6,7 +6,7 @@ mount, umount, ls, cat & erase work only when a micro SD card is inserted in Hyd
 For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
-##HydraFW v0.2-beta-9-gdc8c75a supported commands:
+##HydraFW (HydraBus/HydraNFC) v0.2-beta-13-g9bbb9d4 9bbb9d4 2014-10-23 supported commands:
 ###1) HydraBus AND/OR HydraNFC:
 
     ? or h         - Help
@@ -64,6 +64,10 @@ When a mode is fully configured you can use "Protocol Interaction" commands.
 `[` Start (for SPI, I2C means Enable Chip Select)
 
 `]` Stop (for SPI, I2C means Disable Chip Select)
+
+`{` Start with Read (for SPI means Enable Chip Select)
+
+`}` Stop (for SPI means Enable Chip Select)
 
 `:` Repeat (e.g. `r:10`)
 
