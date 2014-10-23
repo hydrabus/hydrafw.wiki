@@ -22,6 +22,13 @@ Try IRC first freenode channel #hydrabus, then email.
   - Implement correct detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz) => To be done in chibios driver or use stm32cube sdcard driver which have such feature.
 
 ### TODO HydraBus Only:
+- Add utilities (like BusPirate):
+  - p/P Pullup resistors (off/ON)
+  - V Power supply voltage report
+  - F Measure frequency on the AUX pin (from 2Khz to 42Mhz or less TBD)
+  - G Frequency generator/PWM
+  - d/D Measure from voltage probe (once/CONTINUOUS)
+  - a/A/@ Control axillary pin (low/HIGH/read)
 - Protocol interaction 'm' new commands:
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
