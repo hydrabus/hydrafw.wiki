@@ -33,6 +33,7 @@ Try IRC first freenode channel #hydrabus, then email.
   - d Generate DAC output from 0 to 3.3V (value from 0 to 255)
   - Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in realtime.
   - SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
+  - I2C for non intrusive sniffer for SDA line (with support of /CS)
   - I2C to search I2C device(s) address
 - Protocol interaction 'm' new commands:
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
