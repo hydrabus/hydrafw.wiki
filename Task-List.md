@@ -5,8 +5,8 @@ Try IRC first freenode channel #hydrabus, then email.
 
 ### Work In Progress HydraBus Only (bvernoux):
 - Protocol interaction 'm' new commands:
+  - UART Parameters: UART DevNum, Baudrate (up to 10.5Mbauds), Parity, Nb Stop bit (in beta test)
   - I2C Parameters: I2C DevNum, Mode=Slave/Master, Baudrate, Address
-  - UART Parameters: UART DevNum, Baudrate ...
 
 ### TODO microrl:
 - Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "" => maybe in that case add parameter argv_type[] to know the type of argument like string, val ...
