@@ -44,9 +44,8 @@ Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
  * Retry to install USB CDC driver (from https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc)
 
 ###Using HydraBus with Putty Terminal on Windows:
-In order to communicate with HydraBus (Through USB Virtual COM Port)
-
-I recommend the use of Putty Terminal see http://www.putty.org
+1. In order to communicate with HydraBus (Through USB Virtual COM Port), I recommend the use of Putty Terminal see http://www.putty.org
+1. HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
 
 ***
 ##Flash and use hydrafw on Linux
@@ -79,5 +78,7 @@ Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 
     sudo apt-get install screen
     screen /dev/ttyACM0
+
+HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
 
  
