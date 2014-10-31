@@ -34,7 +34,8 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
     1=HiZ, 2=SPI, 3=UART, 4=I2C
 
 ####2-1-1) Mode HiZ options supported (with command `m 1`):
-    No special option this mode is just a safe mode to test protocol interaction commands.
+    This mode is just a safe mode (all I/O are set in HiZ)
+    This mode can be also use to test protocol interaction commands.
 
 ####2-1-2) Mode SPI options supported (with command `m 2`):
     SPI device number: 1=SPI1, 2=SPI2
@@ -71,6 +72,10 @@ When a mode is fully configured you can use "Protocol Interaction" commands.
         manual up to 10.5mbps
     UART Parity: 1=8/none, 2=8/even, 3=8/odd
     UART Nb Stop Bit: 1=1 stop, 2=2 stop
+
+####2-1-4) Mode I2C options supported (with command `m 4`):
+    I2C Freq: 1=50KHz, 2=100KHz, 3=400KHz
+    This mode support only Master I2C.
 
 ####2-2) Protocol Interaction
 `[` Start (for SPI, I2C means Enable Chip Select)
