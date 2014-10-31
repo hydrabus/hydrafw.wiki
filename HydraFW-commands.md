@@ -46,6 +46,10 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
     SPI Clock Polarity(POL)/Phase(PHA): 1=POL0/PHA0, 2=POL0/PHA1, 3=POL1/PHA0, 4=POL1/PHA1
     SPI LSB/MSB Transmitted First: 1=MSB Tx first, 2=LSB Tx first
 
+Hardware Info:
+Pins=SPI1 CS=PA15, SCK=PB3, MISO=PB4, MOSI=PB5
+Pins=SPI2 CS=PC1(SW), SCK=PB10, MISO=PC2, MOSI=PC3
+
 Example for SPI1:
 
 `m` **2 1 2 8 4 1**
@@ -73,9 +77,15 @@ When a mode is fully configured you can use "Protocol Interaction" commands.
     UART Parity: 1=8/none, 2=8/even, 3=8/odd
     UART Nb Stop Bit: 1=1 stop, 2=2 stop
 
+Hardware Info:
+Pins=UART1 TX=PA9, RX=PA10
+
 ####2-1-4) Mode I2C options supported (with command `m 4`):
     I2C Freq: 1=50KHz, 2=100KHz, 3=400KHz
     This mode support only Master I2C.
+
+Hardware Info:
+Pins=I2C1 SCL=PB6, SDA=PB7
 
 ####2-2) Protocol Interaction
 `[` Start (for SPI, I2C means Enable Chip Select)
