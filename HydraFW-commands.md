@@ -88,9 +88,9 @@ Hardware Info:
 Pins=I2C1 SCL=PB6, SDA=PB7
 
 ####2-2) Protocol Interaction
-`[` Start (for SPI, I2C means Enable Chip Select)
+`[` Start (for SPI means Enable Chip Select)
 
-`]` Stop (for SPI, I2C means Disable Chip Select)
+`]` Stop (for SPI means Disable Chip Select)
 
 `{` Start with Read (for SPI means Enable Chip Select)
 
