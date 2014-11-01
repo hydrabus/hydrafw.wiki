@@ -7,6 +7,7 @@ For project status and information about HydraBus, visit the main HydraBus page 
 * [HydraBus / HydraFW default Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Default_PinAssignment_A4.pdf)
 * [HydraFW native firmware commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
 * [HydraFW SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide)
+* [HydraFW UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
 
 ## How to Help
 
