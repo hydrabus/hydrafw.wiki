@@ -8,6 +8,7 @@ For project status and information about HydraBus, visit the main HydraBus page 
 * [HydraFW native firmware commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
 * [HydraFW SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide)
 * [HydraFW UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
+* [HydraFW I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
 
 ## How to Help
 
