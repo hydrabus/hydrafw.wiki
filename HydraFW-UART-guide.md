@@ -47,7 +47,8 @@ UART2: TX=PA2, RX=PA3
 
 1=300bps, 2=1200bps, 3=2400bps, 4=4800bps, 5=9600bps,
 6=19200bps,7=38400bps,8=57600bps,9=115200bps, 10=31250bps,
-manual up to 10.5mbps
+
+manual up to 10.5mbps (just write the baudrate required)
 
 **Parity:**
 
