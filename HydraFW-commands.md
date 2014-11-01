@@ -33,40 +33,15 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 ####2-1) Mode supported (with command `m`):
     1=HiZ, 2=SPI, 3=UART, 4=I2C
 
+>Note: When a mode is fully configured you can use "Protocol Interaction" commands.
+
 ####2-1-1) Mode HiZ options supported (with command `m 1`):
     This mode is just a safe mode (all I/O are set in HiZ)
     This mode can be also use to test protocol interaction commands.
 
 ####2-1-2) Mode SPI options supported (with command `m 2`):
-    SPI device number: 1=SPI1, 2=SPI2
-    SPI Mode: 1=Slave, 2=Master
-    SPI Freq depending on device number:
-        SPI1 Freq: 1=0.32MHz, 2=0.65MHz, 3=1.31MHz, 4=2.62MHz, 5=5.25MHz, 6=10.5MHz, 7=21MHz, 8=42MHz
-        SPI2 Freq: 1=0.16MHz, 2=0.32MHz, 3=0.65MHz, 4=1.31MHz, 5=2.62MHz, 6=5.25MHz, 7=10.5MHz, 8=21MHz
-    SPI Clock Polarity(POL)/Phase(PHA): 1=POL0/PHA0, 2=POL0/PHA1, 3=POL1/PHA0, 4=POL1/PHA1
-    SPI LSB/MSB Transmitted First: 1=MSB Tx first, 2=LSB Tx first
 
-Hardware Info:
-Pins=SPI1 CS=PA15, SCK=PB3, MISO=PB4, MOSI=PB5
-Pins=SPI2 CS=PC1(SW), SCK=PB10, MISO=PC2, MOSI=PC3
-
-Example for SPI1:
-
-`m` **2 1 2 8 4 1**
-
-1. SPI mode: **2**
-
-1. SPI device number: **1**=SPI1,
-
-1. SPI Mode: **2**=Master,
-
-1. SPI1 Freq: **8**=42MHz,
-
-1. SPI Clock Polarity(POL)/Phase(PHA): **4**=POL1/PHA1,
-
-1. SPI LSB/MSB Transmitted First: **1**=MSB Tx first
-
-When a mode is fully configured you can use "Protocol Interaction" commands.
+See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
 ####2-1-3) Mode UART options supported (with command `m 3`):
     UART device number: 1=UART1, 2=UART2
@@ -92,13 +67,13 @@ The syntax/usage is compatible with Bus Pirate I2C for more details see:
 http://dangerousprototypes.com/bus-pirate-manual/i2c-guide/
 
 ####2-2) Protocol Interaction
-`[` Start (for SPI means Enable Chip Select)
+`[` Start
 
-`]` Stop (for SPI means Disable Chip Select)
+`]` Stop 
 
-`{` Start with Read (for SPI means Enable Chip Select)
+`{` Start with Read
 
-`}` Stop (for SPI means Enable Chip Select)
+`}` Stop
 
 `:` Repeat (e.g. `r:10`)
 
