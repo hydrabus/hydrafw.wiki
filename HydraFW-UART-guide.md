@@ -3,7 +3,8 @@
 ```
 Bus: UART, MIDI (universal asynchronous receiver transmitter).
 Connections: two pins (RX/TX) and ground.
-Output types: 3.3volt normal output, or open drain (pull-up/pull-down resistors integrated in MCU or external).
+Output types: 3.3volt normal output, or open drain
+(pull-up/pull-down resistors integrated in MCU or external).
 Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 
