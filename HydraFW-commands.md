@@ -48,15 +48,8 @@ See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
 ####2-1-4) Mode I2C options supported (with command `m 4`):
-    I2C Freq: 1=50KHz, 2=100KHz, 3=400KHz
-    This mode support only Master I2C.
 
-Hardware Info:
-Pins=I2C1 SCL=PB6, SDA=PB7
-
-The syntax/usage is compatible with Bus Pirate I2C for more details see:
-
-http://dangerousprototypes.com/bus-pirate-manual/i2c-guide/
+See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 ####2-2) Protocol Interaction
 `[` Start
