@@ -57,8 +57,12 @@ SPI2: CS=PC1(SW), SCK=PB10, MISO=PC2, MOSI=PC3
 
 **Frequency depending on device number:**
 
-    SPI1 Freq: 1=0.32MHz, 2=0.65MHz, 3=1.31MHz, 4=2.62MHz, 5=5.25MHz, 6=10.5MHz, 7=21MHz, 8=42MHz
-    SPI2 Freq: 1=0.16MHz, 2=0.32MHz, 3=0.65MHz, 4=1.31MHz, 5=2.62MHz, 6=5.25MHz, 7=10.5MHz, 8=21MHz
+    SPI1 Freq:
+        1=0.32MHz, 2=0.65MHz, 3=1.31MHz, 4=2.62MHz,
+        5=5.25MHz, 6=10.5MHz, 7=21MHz, 8=42MHz
+    SPI2 Freq:
+        1=0.16MHz, 2=0.32MHz, 3=0.65MHz, 4=1.31MHz
+        5=2.62MHz, 6=5.25MHz, 7=10.5MHz, 8=21MHz
 
 **Clock Polarity(POL)/Phase(PHA):**
 
