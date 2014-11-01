@@ -80,7 +80,7 @@ UART1 Speed:5=9600bps Parity:1=8/none Nb Stop Bit:1=1 stop
 **Detailed configuration informations:**
 ```
 uart1> i
-Mode Info: m 3 1 2 5 1 1
+Mode Info: m 3 1 5 1 1
 Name=UART
 Settings=UART1 Speed:5=9600bps Parity:1=8/none Nb Stop Bit:1=1 stop
 Pins=UART1 TX=PA9, RX=PA10
