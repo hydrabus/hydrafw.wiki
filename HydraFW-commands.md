@@ -44,16 +44,8 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
 ####2-1-3) Mode UART options supported (with command `m 3`):
-    UART device number: 1=UART1, 2=UART2
-    UART Freq:
-        1=300bps, 2=1200bps, 3=2400bps, 4=4800bps, 5=9600bps,
-        6=19200bps,7=38400bps,8=57600bps,9=115200bps, 10=31250bps,
-        manual up to 10.5mbps
-    UART Parity: 1=8/none, 2=8/even, 3=8/odd
-    UART Nb Stop Bit: 1=1 stop, 2=2 stop
 
-Hardware Info:
-Pins=UART1 TX=PA9, RX=PA10
+See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
 ####2-1-4) Mode I2C options supported (with command `m 4`):
     I2C Freq: 1=50KHz, 2=100KHz, 3=400KHz
