@@ -26,9 +26,7 @@ I2C is a common 2-wire bus for low speed interfaces.
 
 `0-255` Write this decimal value, check ACK. Any number not preceded by 0x or 0b is interpreted as a decimal value. 
 
-`space` Value delimiter.
-
-Use a space to separate numbers.
+`space` Value delimiter. Use a space to separate numbers.
 
 Any combination is fine, no delimiter is required between non-number values: {0x1 0xff 0 10 0b11}
 
