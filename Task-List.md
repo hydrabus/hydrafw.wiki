@@ -4,7 +4,9 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first freenode channel #hydrabus, then email.
 
 ### Work In Progress HydraBus Only (bvernoux):
-- TBD
+- Add p/P Pullup resistors (off/ON) in different modes SPI, I2C.
+- F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
+- G Frequency generator/PWM
 
 ### TODO microrl:
 - Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "" => maybe in that case add parameter argv_type[] to know the type of argument like string, val ...
@@ -21,10 +23,7 @@ Try IRC first freenode channel #hydrabus, then email.
 
 ### TODO HydraBus Only:
 - Add utilities (like BusPirate):
-  - p/P Pullup resistors (off/ON)
   - V Power supply voltage report
-  - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
-  - G Frequency generator/PWM
   - a/A/@ Control axillary pin (low/HIGH/read)
 - Add new utilities:
   - v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
