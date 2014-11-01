@@ -87,6 +87,10 @@ Pins=UART1 TX=PA9, RX=PA10
 Hardware Info:
 Pins=I2C1 SCL=PB6, SDA=PB7
 
+The syntax/usage is compatible with Bus Pirate I2C for more details see:
+
+http://dangerousprototypes.com/bus-pirate-manual/i2c-guide/
+
 ####2-2) Protocol Interaction
 `[` Start (for SPI means Enable Chip Select)
 
@@ -106,7 +110,8 @@ Pins=I2C1 SCL=PB6, SDA=PB7
 
 `r` Read (support optional repeat `:`)
 
-During a blocking read or write which wait for data(for example Slave mode) you can abort the wait by pressing HydraBus UBTN, else you can also wait timeout which is about 10s.
+> Note: 
+> During a blocking read or write which wait for data(for example Slave mode) you can abort the wait by pressing HydraBus UBTN, else you can also wait timeout which is about 10s.
 
 ###3) Additional commands for HydraBus+HydraNFC:
 
