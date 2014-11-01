@@ -26,32 +26,40 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
     sd_rperfo      - sd read performance test
     erase          - erase sd
 
-###2) HydraBus only:
+###2) Additional commands for HydraBus+HydraNFC:
+
+    nfc_mifare     - NFC read Mifare/ISO14443A UID
+    nfc_vicinity   - NFC read Vicinity UID
+    nfc_dump       - NFC dump registers
+    nfc_sniff      - NFC start sniffer ISO14443A
+    nfc_sniff can be started by K3 and stopped by K4 buttons
+
+###3) HydraBus only:
     m              - Change mode
     i              - Mode information
 
-####2-1) Mode supported (with command `m`):
+####3-1) Mode supported (with command `m`):
     1=HiZ, 2=SPI, 3=UART, 4=I2C
 
 >Note: When a mode is fully configured you can use "Protocol Interaction" commands.
 
-####2-1-1) Mode HiZ options supported (with command `m 1`):
+####3-1-1) Mode HiZ options supported (with command `m 1`):
     This mode is just a safe mode (all I/O are set in HiZ)
     This mode can be also use to test protocol interaction commands.
 
-####2-1-2) Mode SPI options supported (with command `m 2`):
+####3-1-2) Mode SPI options supported (with command `m 2`):
 
 See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
-####2-1-3) Mode UART options supported (with command `m 3`):
+####3-1-3) Mode UART options supported (with command `m 3`):
 
 See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
-####2-1-4) Mode I2C options supported (with command `m 4`):
+####3-1-4) Mode I2C options supported (with command `m 4`):
 
 See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
-####2-2) Protocol Interaction
+####3-2) Protocol Interaction
 `[` Start
 
 `]` Stop 
@@ -72,11 +80,3 @@ See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 > Note: 
 > During a blocking read or write which wait for data(for example Slave mode) you can abort the wait by pressing HydraBus UBTN, else you can also wait timeout which is about 10s.
-
-###3) Additional commands for HydraBus+HydraNFC:
-
-    nfc_mifare     - NFC read Mifare/ISO14443A UID
-    nfc_vicinity   - NFC read Vicinity UID
-    nfc_dump       - NFC dump registers
-    nfc_sniff      - NFC start sniffer ISO14443A
-    nfc_sniff can be started by K3 and stopped by K4 buttons
