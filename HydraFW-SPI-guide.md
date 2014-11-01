@@ -2,12 +2,15 @@
 
 ```
 Connections: four pins (MOSI/MISO/CLOCK/CS) and ground.
-Output type: 3.3volt normal, or open drain (pull-up/pull-down resistors integrated in MCU or external).
+Output type: 3.3volt normal, or open drain
+(pull-up/pull-down resistors integrated in MCU or external).
 Pull-up resistors: required for open drain output mode (2K – 10K).
 Maximum voltage: 5.5volts (5volt safe).
 
-Output type - open drain/open collector (high=Hi-Z, low=ground) , normal (high=3.3volts, low=ground).
-Use open drain/open collector output types with pull-up resistors for multi-voltage interfacing.
+Output type - open drain/open collector (high=Hi-Z, low=ground),
+ normal (high=3.3volts, low=ground).
+Use open drain/open collector output types with pull-up resistors
+for multi-voltage interfacing.
 ```
 
 ##Protocol Interaction, syntax description:
