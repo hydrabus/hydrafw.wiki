@@ -38,6 +38,12 @@ Any combination is fine, no delimiter is required between non-number values: {0x
 
 ##Configuration options:
 
+**Hardware Info:**
+
+SPI1: CS=PA15, SCK=PB3, MISO=PB4, MOSI=PB5
+
+SPI2: CS=PC1(SW), SCK=PB10, MISO=PC2, MOSI=PC3
+
 **Device number:**
 
     1=SPI1, 2=SPI2
