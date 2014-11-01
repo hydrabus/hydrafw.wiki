@@ -65,6 +65,21 @@ SPI2: CS=PC1(SW), SCK=PB10, MISO=PC2, MOSI=PC3
 
     1=MSB Tx first, 2=LSB Tx first
 
+**Example for SPI1:**
+
+`m` **2 1 2 8 4 1**
+
+1. SPI mode: **2**
+
+1. SPI device number: **1**=SPI1,
+
+1. SPI Mode: **2**=Master,
+
+1. SPI1 Freq: **8**=42MHz,
+
+1. SPI Clock Polarity(POL)/Phase(PHA): **4**=POL1/PHA1,
+
+1. SPI LSB/MSB Transmitted First: **1**=MSB Tx first
 
 ##Configuration Example:
 
