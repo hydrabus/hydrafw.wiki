@@ -7,7 +7,7 @@ For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
 ##HydraFW (HydraBus/HydraNFC) v0.3-beta a1c311e 2014-10-31 supported commands:
-###1) HydraBus AND/OR HydraNFC:
+###1) HydraBus AND/OR HydraNFC generic commands:
 
     ? or h         - Help
     clear          - clear screen
