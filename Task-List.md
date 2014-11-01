@@ -4,12 +4,11 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first freenode channel #hydrabus, then email.
 
 ### Work In Progress HydraBus Only (bvernoux):
-- Add p/P Pullup resistors (off/ON) in different modes SPI, I2C.
+- p/P Pullup resistors (off/ON) in different modes SPI, I2C.
 - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
 - G Frequency generator/PWM
-- v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255)
-- Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in realtime.
+- v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
 
 ### TODO microrl:
 - Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "" => maybe in that case add parameter argv_type[] to know the type of argument like string, val ...
@@ -32,6 +31,7 @@ Try IRC first freenode channel #hydrabus, then email.
   - SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - I2C for non intrusive sniffer for SDA line (with support of /CS)
   - I2C to search I2C device(s) address
+  - Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in realtime.
 - Protocol interaction 'm' new commands:
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
