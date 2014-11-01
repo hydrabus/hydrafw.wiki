@@ -7,6 +7,9 @@ Try IRC first freenode channel #hydrabus, then email.
 - Add p/P Pullup resistors (off/ON) in different modes SPI, I2C.
 - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
 - G Frequency generator/PWM
+- v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
+- d Generate DAC output from 0 to 3.3V (value from 0 to 255)
+- Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in realtime.
 
 ### TODO microrl:
 - Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "" => maybe in that case add parameter argv_type[] to know the type of argument like string, val ...
@@ -26,9 +29,6 @@ Try IRC first freenode channel #hydrabus, then email.
   - V Power supply voltage report
   - a/A/@ Control axillary pin (low/HIGH/read)
 - Add new utilities:
-  - v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
-  - d Generate DAC output from 0 to 3.3V (value from 0 to 255)
-  - Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in realtime.
   - SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - I2C for non intrusive sniffer for SDA line (with support of /CS)
   - I2C to search I2C device(s) address
