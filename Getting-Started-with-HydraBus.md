@@ -10,7 +10,8 @@ If you have just received your HydraBus, you have a test firmware and the first 
 
 ###Prerequisites for Windows:
     - Putty Terminal to communicate with HydraBus board through USB (Serial Port Emulation).
-    - git to clone the repository else you can also download the latest release https://github.com/bvernoux/hydrafw/releases.
+    - git to clone the repository else you can also download the latest release:
+      https://github.com/bvernoux/hydrafw/releases
     git clone https://github.com/bvernoux/hydrafw.git hydrafw
     cd hydrafw/
 
