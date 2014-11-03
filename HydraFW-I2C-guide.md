@@ -22,7 +22,7 @@ I2C is a common 2-wire bus for low speed interfaces.
 
 `0b` Write this binary value, check ACK. Format is 0b00000000 for a byte, but partial bytes are also fine: 0b1001. 
 
-`0x` Write this HEX value, check ACK. Format is 0×01. Partial bytes are fine: 0xA. A-F can be lower-case or capital letters. 
+`0x` Write this HEX value, check ACK. Format is 0x01. Partial bytes are fine: 0xA. A-F can be lower-case or capital letters. 
 
 `0-255` Write this decimal value, check ACK. Any number not preceded by 0x or 0b is interpreted as a decimal value. 
 
