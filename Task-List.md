@@ -11,7 +11,7 @@ Try IRC first freenode channel #hydrabus, then email.
 - v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
 
 ### TODO microrl:
-- Add management/split of command which include "" to enter string in command line and retrieve them in argv[] without "" => maybe in that case add parameter argv_type[] to know the type of argument like string, val ...
+- complete rewrite in progress (Bert)
 
 ### TODO common (HydraBus/HydraNFC):
 - Cleanup whole source code using linux coding style
