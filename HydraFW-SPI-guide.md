@@ -31,6 +31,8 @@ for multi-voltage interfacing.
 
 `0-255` Write this decimal value. Any number not preceded by 0x, or 0b is interpreted as a decimal value.
 
+Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same value 10 in this example)
+
 `space` Value delimiter.
 Use a space to separate numbers.
 Any combination is fine, no delimiter is required between non-number values: {0x1 0xff 0 10 0b11}
