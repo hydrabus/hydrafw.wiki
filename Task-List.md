@@ -10,8 +10,8 @@ Try IRC first freenode channel #hydrabus, then email.
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255)
 - v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
 
-### TODO microrl:
-- complete rewrite in progress (Bert)
+### Work in progress microrl:
+- Convert to https://github.com/biot/tokenline (Bert)
 
 ### TODO common (HydraBus/HydraNFC):
 - Cleanup whole source code using linux coding style
