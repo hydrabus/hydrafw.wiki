@@ -6,7 +6,9 @@ mount, umount, ls, cat & erase work only when a micro SD card is inserted in Hyd
 For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
-##HydraFW (HydraBus/HydraNFC) v0.3-beta a1c311e 2014-10-31 supported commands:
+Thos comands are updated towards firmware [release HydraFW v0.3 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.3-beta): **HydraFW (HydraBus/HydraNFC) v0.3-beta a1c311e 2014-10-31** 
+
+##HydraFW (HydraBus/HydraNFC) supported commands:
 ###1) HydraBus AND/OR HydraNFC generic commands:
 
     ? or h         - Help
