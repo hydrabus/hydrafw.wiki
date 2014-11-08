@@ -12,6 +12,8 @@ Maximum voltage: 5.5volts (5volt safe)
 I2C is a common 2-wire bus for low speed interfaces.
 ```
 
+This guide is updated towards firmware [release HydraFW v0.3 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.3-beta): **HydraFW (HydraBus/HydraNFC) v0.3-beta a1c311e 2014-10-31** 
+
 ##Protocol Interaction, syntax description:
 
 `[` or `{` Send I2C Start or Re-Start condition.
