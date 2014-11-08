@@ -9,9 +9,11 @@ Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 
 UART is also known as the common PC serial port.
-The PC serial port operates at full RS232 voltage levels (-13volts to +13volts) though,
-which are not compatible with the HydraBus.
+The PC serial port operates at full RS232 voltage levels
+(-13volts to +13volts) though, which are not compatible with the HydraBus.
 ```
+
+This guide is updated towards firmware [release HydraFW v0.3 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.3-beta): **HydraFW (HydraBus/HydraNFC) v0.3-beta a1c311e 2014-10-31** 
 
 ##Protocol Interaction, syntax description:
 
