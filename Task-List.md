@@ -12,6 +12,11 @@ Try IRC first freenode channel #hydrabus, then email.
 ### Work in progress microrl:
 - Convert to https://github.com/biot/tokenline (Bert)
 
+### Development Environment:
+- Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
+- Tutorial for EmBlocks to load project and debug it (Windows only)
+- Tutorial for Eclipse to load project and debug it (Linux)
+
 ### TODO common (HydraBus/HydraNFC):
 - Cleanup whole source code using linux coding style
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
