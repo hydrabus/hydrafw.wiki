@@ -4,11 +4,10 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first freenode channel #hydrabus, then email.
 
 ### Work In Progress HydraBus Only (bvernoux):
-- p/P Pullup resistors (off/ON) in different modes SPI, I2C.
-- F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
-- G Frequency generator/PWM
-- d Generate DAC output from 0 to 3.3V (value from 0 to 255)
-- v/V Measure from voltage probe (once/CONTINUOUS) (12bits)
+- Pull resistors (PullUp/PullDown/NoPull) in different modes SPI, I2C (done test in progress).
+- v/V Measure from voltage probe (once/CONTINUOUS) (12bits) (work in progress)
+- G Frequency generator/PWM (todo)
+- d Generate DAC output from 0 to 3.3V (value from 0 to 255) (todo)
 
 ### Work in progress microrl:
 - Convert to https://github.com/biot/tokenline (Bert)
@@ -27,6 +26,7 @@ Try IRC first freenode channel #hydrabus, then email.
 - Add utilities (like BusPirate):
   - V Power supply voltage report
   - a/A/@ Control axillary pin (low/HIGH/read)
+  - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
 - Add new utilities:
   - SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - I2C for non intrusive sniffer for SDA line (with support of /CS)
