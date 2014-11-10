@@ -4,7 +4,6 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first freenode channel #hydrabus, then email.
 
 ### Work In Progress HydraBus Only (bvernoux):
-- Pull resistors (PullUp/PullDown/NoPull) in different modes SPI, I2C (done test in progress).
 - v/V Measure from voltage probe (once/CONTINUOUS) (12bits) (work in progress)
 - G Frequency generator/PWM (todo)
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255) (todo)
@@ -18,7 +17,6 @@ Try IRC first freenode channel #hydrabus, then email.
 - Tutorial for Eclipse to load project and debug it (Linux)
 
 ### TODO common (HydraBus/HydraNFC):
-- Cleanup whole source code using linux coding style
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 - SD commands:
   - New commands: "rm", "mkdir"
