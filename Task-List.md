@@ -27,9 +27,8 @@ Try IRC first freenode channel #hydrabus, then email.
 
 ### TODO HydraBus Only:
 - Add utilities (like BusPirate):
-  - V Power supply voltage report
-  - a/A/@ Control axillary pin (low/HIGH/read)
-  - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too ...)
+  - a/A/@ Control auxillary pin (low/HIGH/read)
+  - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
 - Add new utilities:
   - SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - I2C for non intrusive sniffer for SDA line (with support of /CS)
