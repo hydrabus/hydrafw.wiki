@@ -12,8 +12,8 @@ Try IRC first freenode channel #hydrabus, then email.
 - Convert to https://github.com/biot/tokenline (Bert)
 
 ### Development Environment:
-- Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - Tutorial for EmBlocks to load project and debug it (Windows only)
+- Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - Tutorial for Eclipse to load project and debug it (Linux)
 
 ### TODO common (HydraBus/HydraNFC):
@@ -37,7 +37,6 @@ Try IRC first freenode channel #hydrabus, then email.
 - Protocol interaction 'm' new commands:
   - CAN, GPIO, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
-  - Basic Multimeter up to 3.3V
   - Basic Scope up to 3.3V and up to 7.2MSPS/12bits
 - USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback)
 - Other commands as defined in BusPirate menu (with some extensions/new features) (depending on feedback)
