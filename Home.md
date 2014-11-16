@@ -13,5 +13,4 @@ For project status and information about HydraBus, visit the main HydraBus page 
 ## How to Help
 
 * [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
-* Coding Style of the project: Linux Kernel coding style see:
- https://www.kernel.org/doc/Documentation/CodingStyle
+* Coding Style of the project: See https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md
