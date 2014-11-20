@@ -60,7 +60,7 @@ Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 ###Flash hydrafw on Linux:
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
 
-Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example build_HydraFW.v0.2_Beta_HydraBus_HydraNFC.7z and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
+Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example build_HydraFW.v0.3_Beta_HydraBus_HydraNFC.7z and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 
     cd ~/hydrafw
