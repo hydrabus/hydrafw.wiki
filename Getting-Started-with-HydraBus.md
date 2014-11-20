@@ -9,11 +9,10 @@ If you have just received your HydraBus, you have a test firmware and the first 
 ##Flash and use hydrafw on Windows
 
 ###Prerequisites for Windows:
-    - Putty Terminal to communicate with HydraBus board through USB (Serial Port Emulation).
-    - git to clone the repository else you can also download the latest release:
-      https://github.com/bvernoux/hydrafw/releases
-    git clone https://github.com/bvernoux/hydrafw.git hydrafw
-    cd hydrafw/
+
+* Putty Terminal to communicate with HydraBus board through USB called USB communications device class (or USB CDC).
+* Download the latest release (.7z archive): https://github.com/bvernoux/hydrafw/releases
+* To build from source code see https://github.com/bvernoux/hydrafw/blob/master/README.md
 
 ###Flash hydrafw on Windows:
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
