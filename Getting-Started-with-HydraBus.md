@@ -18,7 +18,7 @@ If you have just received your HydraBus, you have a test firmware and the first 
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
 
 ######1) PowerOff HydraBus board (disconnect all USB)
-######2) Connect HydraBus pin BOOT0 to 3V3 & BOOT1 to GND (using two dual female splittable jumper wire) to enter USB DFU
+######2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU
 ######3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
 If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer and windows version.
 ######4) Install the USB DFU driver
@@ -33,7 +33,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 ######5) Launch from current directory update_fw_usb_dfu_hydrabus.bat (will flash latest firmware during about 10s)
 Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example build_HydraFW.v0.3_Beta_HydraBus_HydraNFC.7z and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
-######6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3"
+######6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3" and "BOOT1 to GND"
 ######7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started.
  When hydrafw is running and connected on a Windows XP, Vista, 7 & 8, 
  you need to install HydraBus Virtual COM Port Driver (only the first time) from: 
@@ -63,9 +63,9 @@ Before this step you shall build the firmware or extract a prebuilt firmware fro
 Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 
     cd ~/hydrafw
-    read -p "`echo -e '\nConnect HydraBus pin BOOT0 to 3V3 (using a dual female splittable jumper wire) to enter USB DFU then\nPress [Enter] key to start flashing HydraBus Firmware...'`"
+    read -p "`echo -e '\nConnect HydraBus pins BOOT0 to 3V3 and BOOT1 to GND (using two dual female splittable jumper wire) to enter USB DFU then\nPress [Enter] key to start flashing HydraBus Firmware...'`"
     sudo dfu-util -a 0 -d 0483:df11 -D ./build/hydrafw.dfu
-    read -p "`echo -e '\nDisconnect MicroUsb cable from HydraBus and Disconnect 'BOOT0 to 3V3' and Reconnect microUSB to PC then\nPress [Enter] key to start using HydraBus with Putty or Screen'`"
+    read -p "`echo -e '\nDisconnect MicroUsb cable from HydraBus and Disconnect 'BOOT0 to 3V3', 'BOOT1 to GND' and Reconnect microUSB to PC then\nPress [Enter] key to start using HydraBus with Putty or Screen'`"
     sudo cp 09-hydrabus.rules /etc/udev/rules.d/09-hydrabus.rules
     sudo udevadm trigger
 
