@@ -9,8 +9,9 @@ Try IRC first freenode channel #hydrabus, then email.
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255) (todo)
 
 ### Work In Progress / Planning (bvernoux):
-- Implement proper stack protection with canaries between each stack
-- Use Cortex M4F MPU to avoid stack overflow/underflow
+- Implement basic stack overflow/underflow check with canaries between each stack
+(probably need chibios patch)
+- Implement advanced stack overflow/underflow  protection using M4F MPU
 - Implement a good core dump in case of crash
 
 ### Work in progress microrl:
