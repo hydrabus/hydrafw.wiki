@@ -8,6 +8,11 @@ Try IRC first freenode channel #hydrabus, then email.
 - G Frequency generator/PWM (todo)
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255) (todo)
 
+### Work In Progress / Planning (bvernoux):
+- Implement proper stack protection with canaries between each stack
+- Use Cortex M4F MPU to avoid stack overflow/underflow
+- Implement a good core dump in case of crash
+
 ### Work in progress microrl:
 - Convert to https://github.com/biot/tokenline (Bert)
 
