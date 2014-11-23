@@ -30,6 +30,8 @@ Try IRC first freenode channel #hydrabus, then email.
   - New feature: "logon [filename]" & "logoff" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff"
 - SD driver:
   - Implement correct detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz) => To be done in chibios driver or use stm32cube sdcard driver which have such feature.
+  - Implement support of EEPROM extension detection with same hw & content as Beagle bone defined here
+https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 
 ### TODO HydraBus Only:
 - Add binary mode for SPI, I2C, UART on USB2 (dedicated to binary mode)
