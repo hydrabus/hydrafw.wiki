@@ -22,16 +22,11 @@ If you have just received your HydraBus, you have a test firmware and the first 
 ######3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
 If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer and windows version.
 ######4) Install the USB DFU driver
-1. Download and Extract archive STSW-STM32080 from URL: [http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916](http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916)
-* When archive STSW-STM32080 is extracted follow readme.txt (in root dir) to install USB DFU driver and other tools.
+1. Download and Extract archive `stlinknucleodriversigned.zip` from URL: [http://developer.mbed.org/media/uploads/dan/stlinknucleodriversigned.zip](http://developer.mbed.org/media/uploads/dan/stlinknucleodriversigned.zip)
+* When archive stlinknucleodriversigned is extracted launch `dpinst_amd64.exe` for Windows 64bits or `dpinst_x86.exe` for Windows 32bits.
 
-* Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB DFU Driver is impossible.
-  * Step by step tutorial to disable signed driver on Win8.x:
-[https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
-  * Then repeat previous step to install USB DFU driver and other tools.
-
-######5) Launch from current directory update_fw_usb_dfu_hydrabus.bat (will flash latest firmware during about 10s)
-Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example build_HydraFW.v0.3_Beta_HydraBus_HydraNFC.7z and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
+######5) Launch from current directory `update_fw_usb_dfu_hydrabus.bat` (will flash latest firmware during about 10s)
+Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example `build_HydraFW.v0.3_Beta_HydraBus_HydraNFC.7z` and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 ######6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3" and "BOOT1 to GND"
 ######7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started.
