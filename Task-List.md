@@ -52,6 +52,7 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - Other commands as defined in BusPirate menu (with some extensions/new features) (depending on feedback)
 
 ### TODO HydraNFC Only:
+- Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - Sniffer:
   - real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
   - add optional timestamp global and relative(between data) with at least 73.75ns resolution(for 13.56MHz)
