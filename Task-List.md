@@ -3,25 +3,25 @@ The first place to look for open tasks that you can help with is the Issues List
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first freenode channel #hydrabus, then email.
 
-### Work In Progress HydraBus Only (bvernoux):
+###Work In Progress HydraBus Only (bvernoux):
 - G Frequency generator/PWM (todo)
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255) (todo)
 
-### Work In Progress / Planning (bvernoux):
+###Work In Progress / Planning (bvernoux):
 - Implement basic stack overflow/underflow check with canaries between each stack
 (probably need chibios patch)
 - Implement advanced stack overflow/underflow  protection using M4F MPU
 - Implement a good core dump in case of crash
 
-### Work in progress microrl:
+###Work in progress microrl:
 - Convert to https://github.com/biot/tokenline (Bert)
 
-### Development Environment:
+###Development Environment:
 - Tutorial for EmBlocks to load project and debug it (Windows only)
 - Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - Tutorial for Eclipse to load project and debug it (Linux)
 
-### TODO common (HydraBus/HydraNFC):
+###TODO common (HydraBus/HydraNFC):
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
 - SD commands:
   - New commands: "rm", "mkdir"
@@ -33,11 +33,7 @@ Try IRC first freenode channel #hydrabus, then email.
   - Implement support of EEPROM extension detection with same hw & content as Beagle bone defined here
 https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 
-###DONE HydraBus Only:
-- SPI, UART, I2C modes
-- v/V Measure from voltage probe (once/CONTINUOUS) (12bits) (work in progress)
-
-### TODO HydraBus Only:
+###TODO HydraBus Only:
 - Add binary mode for SPI, I2C, UART on USB2 (dedicated to binary mode)
 - Add utilities (like BusPirate):
   - a/A/@ Control auxillary pin (low/HIGH/read)
@@ -54,7 +50,7 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback)
 - Other commands as defined in BusPirate menu (with some extensions/new features) (depending on feedback)
 
-### TODO HydraNFC Only:
+###TODO HydraNFC Only:
 - Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - Sniffer:
   - real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
@@ -62,4 +58,9 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
   - Mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode)
 - Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz)
 
+###DONE common (HydraBus/HydraNFC):
+- Exceptions management with stack dump and information on crash
 
+###DONE HydraBus Only:
+- SPI, UART, I2C modes
+- v/V Measure from voltage probe (once/CONTINUOUS) (12bits) (work in progress)
