@@ -4,7 +4,6 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first freenode channel #hydrabus, then email.
 
 ### Work In Progress HydraBus Only (bvernoux):
-- v/V Measure from voltage probe (once/CONTINUOUS) (12bits) (work in progress)
 - G Frequency generator/PWM (todo)
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255) (todo)
 
@@ -33,6 +32,10 @@ Try IRC first freenode channel #hydrabus, then email.
 - Extension using EEPROM for detection:
   - Implement support of EEPROM extension detection with same hw & content as Beagle bone defined here
 https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
+
+###DONE HydraBus Only:
+- SPI, UART, I2C modes
+- v/V Measure from voltage probe (once/CONTINUOUS) (12bits) (work in progress)
 
 ### TODO HydraBus Only:
 - Add binary mode for SPI, I2C, UART on USB2 (dedicated to binary mode)
