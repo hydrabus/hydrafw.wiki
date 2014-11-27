@@ -11,7 +11,6 @@ Try IRC first freenode channel #hydrabus, then email.
 - Implement basic stack overflow/underflow check with canaries between each stack
 (probably need chibios patch)
 - Implement advanced stack overflow/underflow  protection using M4F MPU
-- Implement a good core dump in case of crash
 
 ###Work in progress microrl:
 - Convert to https://github.com/biot/tokenline (Bert)
@@ -60,6 +59,7 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 
 ###DONE common (HydraBus/HydraNFC):
 - Exceptions management with stack dump and information on crash
+  - Implement a good core dump in case of crash
 
 ###DONE HydraBus Only:
 - SPI, UART, I2C modes
