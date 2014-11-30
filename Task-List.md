@@ -22,6 +22,7 @@ Try IRC first freenode channel #hydrabus, then email.
 
 ###TODO common (HydraBus/HydraNFC):
 - "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
+- Implement Ctrl-C Abort which work like UBTN press to stop waiting.
 - SD commands:
   - New commands: "rm", "mkdir"
   - New feature: Replay some terminal commands from a specified sd file, command name TBD
