@@ -22,20 +22,20 @@ Try IRC first freenode channel #hydrabus, then email.
   - TODO display full help when "Tab" is pressed (instead of minimal keyword)
   - TODO add help syntax for each group of command
     - For ADC example:
-        Configuration: adc <adctype (adc1 tempsensor vrefint vbat)> [<period (nb ms)>]
-        Interaction: adc [<samples> <nb samples>] [<continuous>]
+        - Configuration: `adc <adctype (adc1 tempsensor vrefint vbat)> [<period (nb ms)>]`
+        - Interaction: `adc [<samples> <nb samples>] [<continuous>]`
     - For GPIO example:
-        Configuration: gpio <string (gpio port)> [<mode (in/out/open-drain)>] [<pull (up/down/floating)>] [<period (nb ms)>]
-        Interaction: gpio [continuous] [<on/off>] <read value:repeat> [<continuous>]
+        - Configuration: `gpio <string (gpio port)> [<mode (in/out/open-drain)>] [<pull (up/down/floating)>] [<period (nb ms)>]`
+        - Interaction: `gpio [continuous] [<on/off>] <read value:repeat> [<continuous>]`
     - For SPI example:
-        Configuration: spi [<device (1/2)] [<pull (up/down/floating)>] [<frequency (value hz/khz/mhz)>]
-        Interaction: spi [<cs (on) OR "[">] [<cs (off) OR "]">] <read or write (value:repeat)>
+        - Configuration: `spi [<device (1/2)] [<pull (up/down/floating)>] [<frequency (value hz/khz/mhz)>]`
+        - Interaction: `spi [<cs (on) OR "[">] [<cs (off) OR "]">] <read or write (value:repeat)>`
     - For I2C example:
-        Configuration: i2c [<pull (up/down/floating)>] [<frequency (value hz/khz/mhz)>]
-        Interaction: i2c [<start>] [<stop>] <read or write (value:repeat)>
+        - Configuration: `i2c [<pull (up/down/floating)>] [<frequency (value hz/khz/mhz)>]`
+        - Interaction: `i2c [<start>] [<stop>] <read or write (value:repeat)>`
     - For UART example:
-        Configuration: uart [<device (1/2)] [<speed (value in bauds)>] [<parity (none/even/odd)>] [<stop-bits (1/2)>]
-        Interaction: uart <read or write (value:repeat)>
+        - Configuration: `uart [<device (1/2)] [<speed (value in bauds)>] [<parity (none/even/odd)>] [<stop-bits (1/2)>]`
+        - Interaction: `uart <read or write (value:repeat)>`
     - For NFC TBD
   - TODO add wildcard "*" to read a group of ADC channels
 
