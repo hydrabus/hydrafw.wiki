@@ -12,8 +12,32 @@ Try IRC first freenode channel #hydrabus, then email.
 (probably need chibios patch)
 - Implement advanced stack overflow/underflow  protection using M4F MPU
 
-###Work in progress microrl:
+###Work in progress microrl replacement by tokenline:
 - Convert to https://github.com/biot/tokenline (Bert)
+- Before to merge in trunk:
+  - optional parameter ":" does not work for all modes (tested with 10:2 or write 10:2 in spi, i2c, uart)
+  - TODO i2c missing command "stop" remove command "restart" as it is same as "start" for I2C
+
+- After merge in trunk:
+  - TODO display full help when "Tab" is pressed (instead of minimal keyword)
+  - TODO add help syntax for each group of command
+    - For ADC example:
+        Configuration: adc <adctype (adc1 tempsensor vrefint vbat)> [<period (nb ms)>]
+        Interaction: adc [<samples> <nb samples>] [<continuous>]
+    - For GPIO example:
+        Configuration: gpio <string (gpio port)> [<mode (in/out/open-drain)>] [<pull (up/down/floating)>] [<period (nb ms)>]
+        Interaction: gpio [continuous] [<on/off>] <read value:repeat> [<continuous>]
+    - For SPI example:
+        Configuration: spi [<device (1/2)] [<pull (up/down/floating)>] [<frequency (value hz/khz/mhz)>]
+        Interaction: spi [<cs (on) OR "[">] [<cs (off) OR "]">] <read or write (value:repeat)>
+    - For I2C example:
+        Configuration: i2c [<pull (up/down/floating)>] [<frequency (value hz/khz/mhz)>]
+        Interaction: i2c [<start>] [<stop>] <read or write (value:repeat)>
+    - For UART example:
+        Configuration: uart [<device (1/2)] [<speed (value in bauds)>] [<parity (none/even/odd)>] [<stop-bits (1/2)>]
+        Interaction: uart <read or write (value:repeat)>
+    - For NFC TBD
+  - TODO add wildcard "*" to read a group of ADC channels
 
 ###Development Environment:
 - Tutorial for EmBlocks to load project and debug it (Windows only)
@@ -21,7 +45,7 @@ Try IRC first freenode channel #hydrabus, then email.
 - Tutorial for Eclipse to load project and debug it (Linux)
 
 ###TODO common (HydraBus/HydraNFC):
-- "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage
+- "Smart" completion depending on command when TAB is pressed to simplify/speedup commands usage => see Bert work on tokenline to be merged soon in trunk
 - Implement Ctrl-C Abort which work like UBTN press to stop waiting.
 - SD commands:
   - New commands: "rm", "mkdir"
