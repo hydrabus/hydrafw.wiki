@@ -12,14 +12,8 @@ Try IRC first freenode channel #hydrabus, then email.
 (probably need chibios patch)
 - Implement advanced stack overflow/underflow  protection using M4F MPU
 
-###Work in progress microrl replacement by tokenline:
-- Convert to https://github.com/biot/tokenline (Bert)
-- Before to merge in trunk:
-  - ~~optional parameter ":" does not work for all modes (tested with 10:2 or write 10:2 in spi, i2c, uart)~~
-
-- After merge in trunk:
-  - TODO display full help when "Tab" is pressed (instead of minimal keyword)
-  - TODO add help syntax for each group of command
+- TODO display full help when "Tab" is pressed (instead of minimal keyword)
+- TODO add help syntax for each group of command
     - For ADC example:
         - Configuration: `adc <adctype (adc1 tempsensor vrefint vbat)> [<period (nb ms)>]`
         - Interaction: `adc [<samples> <nb samples>] [<continuous>]`
