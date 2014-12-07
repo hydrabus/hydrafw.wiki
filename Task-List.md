@@ -16,7 +16,6 @@ Try IRC first freenode channel #hydrabus, then email.
 - Convert to https://github.com/biot/tokenline (Bert)
 - Before to merge in trunk:
   - ~~optional parameter ":" does not work for all modes (tested with 10:2 or write 10:2 in spi, i2c, uart)~~
-  - TODO i2c missing command "stop" remove command "restart" as it is same as "start" for I2C
 
 - After merge in trunk:
   - TODO display full help when "Tab" is pressed (instead of minimal keyword)
