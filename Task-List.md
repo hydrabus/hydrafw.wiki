@@ -59,6 +59,13 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 
 ###TODO HydraBus Only:
 - Add binary mode for SPI, I2C, UART on USB2 (dedicated to binary mode)
+- All modes:
+  - Use freeform string as byte sequence, instead of freeform integers
+- i2c:
+  - Slave mode
+  - Number of bits (7, 8, 10)
+- spi:
+  - Number of bits (any number)
 - Add utilities (like BusPirate):
   - a/A/@ Control auxillary pin (low/HIGH/read)
   - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
