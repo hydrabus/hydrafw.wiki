@@ -9,6 +9,12 @@ Try IRC first freenode channel #hydrabus, then email.
 - New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (Bert)
 
 ###TODO
+- Add official OpenMoko USB ID => HydraBus USB VID/PID see https://github.com/bvernoux/hydrafw/wiki
+  - bootloader idea:
+    - Firmware flash option (if for example keep UBTN pressed during power ON)
+    - Could also read a configuration file from SDcard(if present) and boot a custom fw from SDcard(execution in SRAM).
+  - hydrafw idea:
+    - Implement USB Composite with USB CDC(for terminal) + USB Bulk IN/OUT(for raw mode)
 - Implement basic stack overflow/underflow check with canaries between each stack
 (probably need chibios patch)
 - Implement advanced stack overflow/underflow  protection using M4F MPU
