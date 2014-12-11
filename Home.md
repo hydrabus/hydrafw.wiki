@@ -10,6 +10,12 @@ For project status and information about HydraBus, visit the main HydraBus page 
 * [HydraFW UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
 * [HydraFW I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
 
+## HydraBus USB
+0x1d50 	0x60a6 	[HydraBus/HydraNFC (bootloader)]
+0x1d50 	0x60a7 	[HydraBus/HydraNFC (hydrafw)] 
+Thanks to Harald Welte and OpenMoko USB Products ID http://wiki.openmoko.org/wiki/USB_Product_IDs
+Those ID are not implemented, WIP.
+
 ## How to Help
 
 * [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
