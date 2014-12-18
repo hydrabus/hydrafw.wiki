@@ -3,7 +3,10 @@ The first place to look for open tasks that you can help with is the Issues List
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first freenode channel #hydrabus, then email.
 
-###Work In Progress:
+###Work In Progress for v0.4:
+- Fix UART reconfiguration & display "show" (parameters) when entering uart mode.
+
+###Work In Progress for v0.5:
 - G Frequency generator/PWM (bvernoux)
 - d Generate DAC output from 0 to 3.3V (value from 0 to 255) (bvernoux)
 - New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (Bert)
