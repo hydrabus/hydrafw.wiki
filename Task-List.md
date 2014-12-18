@@ -7,8 +7,8 @@ Try IRC first freenode channel #hydrabus, then email.
 - Fix UART reconfiguration & display "show" (parameters) when entering uart mode.
 
 ###Work In Progress for v0.5:
-- G Frequency generator/PWM (bvernoux)
-- d Generate DAC output from 0 to 3.3V (value from 0 to 255) (bvernoux)
+- Frequency generator/PWM (bvernoux)
+- Generate DAC output from 0 to 3.3V (value from 0 to 255) (bvernoux)
 - New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (Bert)
 
 ###TODO
@@ -54,8 +54,7 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
   - Number of bits (7, 8, 10)
 - spi:
   - Number of bits (any number)
-- Add utilities (like BusPirate):
-  - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
+- Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
 - New modes:
   - CAN, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
@@ -83,5 +82,4 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - Exceptions management with stack dump and information on crash
   - Implement a good core dump in case of crash
 - SPI, UART, I2C modes
-- v/V Measure from voltage probe (once/CONTINUOUS) (12bits) (work in progress)
 - New "sd" commands: "rm", "mkdir"
