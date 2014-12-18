@@ -55,7 +55,6 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - spi:
   - Number of bits (any number)
 - Add utilities (like BusPirate):
-  - a/A/@ Control auxillary pin (low/HIGH/read)
   - F Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
 - New modes:
   - CAN, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
