@@ -6,10 +6,11 @@ Try IRC first freenode channel #hydrabus, then email.
 ###Work In Progress for v0.4:
 - Fix UART reconfiguration & display "show" (parameters) when entering uart mode.
 
-###Work In Progress for v0.5:
+###TODO v0.5:
 - Frequency generator/PWM (bvernoux)
 - Generate DAC output from 0 to 3.3V (value from 0 to 255) (bvernoux)
 - New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (Bert)
+- Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use.
 
 ###TODO
 - Add official OpenMoko USB ID => HydraBus USB VID/PID see https://github.com/bvernoux/hydrafw/wiki
@@ -78,8 +79,7 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - Tutorial for Eclipse to load project and debug it (Linux)
 
-###DONE common (please test):
+###DONE (please test):
 - Exceptions management with stack dump and information on crash
   - Implement a good core dump in case of crash
-- SPI, UART, I2C modes
 - New "sd" commands: "rm", "mkdir"
