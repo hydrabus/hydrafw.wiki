@@ -4,13 +4,14 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first freenode channel #hydrabus, then email.
 
 ###Work In Progress for v0.4:
-- Fix UART reconfiguration & display "show" (parameters) when entering uart mode.
+
 
 ###TODO v0.5:
 - Frequency generator/PWM (bvernoux)
 - Generate DAC output from 0 to 3.3V (value from 0 to 255) (bvernoux)
 - New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (Bert)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use.
+- uart: show actual hardware bitrate after setting it.
 
 ###TODO
 - Add official OpenMoko USB ID => HydraBus USB VID/PID see https://github.com/bvernoux/hydrafw/wiki
