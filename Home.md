@@ -17,7 +17,7 @@ For project status and information about HydraBus, visit the main HydraBus page 
 |0x1d50|0x60a7|HydraBus (hydrafw)|
 
 Thanks to Harald Welte and OpenMoko USB Products ID http://wiki.openmoko.org/wiki/USB_Product_IDs
-Those ID are not implemented, WIP.
+Those ID are not implemented in actual HydraFW v0.4 and are planned for v0.5 (bootloader will come later).
 
 ## How to Help
 
