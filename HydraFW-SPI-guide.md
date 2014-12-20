@@ -16,15 +16,15 @@ for multi-voltage interfacing.
 
 This guide is updated towards firmware [release HydraFW v0.4 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta): **HydraFW (HydraBus) v0.4-beta 86abbd5 2014-12-19** 
 
-##Protocol Configuration description:
+##Protocol configuration syntax description:
 
 - `show` Show SPI parameters or `show pins` Show pins used in this mode
 
 - `device` with parameter `1` or `2` to choose SPI device (1 or 2)
 
-- `pull` with parameter `up` or `down` or `floating`(default) to choose internal MCU pull up/down or no pull/external
+- `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
-- `mode` with parameter `master`(default) or `slave` to choose master or slave SPI mode
+- `mode` with parameter `master` or `slave` to choose master or slave SPI mode
 
 - `frequency` with frequency value (support `khz`, `mhz` suffix or no suffix)
     - Frequencies available for SPI1: `320khz`, `650khz`, `1.31mhz`, `2.62mhz`, `5.25mhz`, `10.5mhz`, `21mhz`, `42mhz`
@@ -63,37 +63,9 @@ Phase: 0
 Bit order: MSB first
 ```
 
-##Protocol Interaction description:
+###Configuration options:
 
-`cs on` or `[` Chip select (CS) active (low).
-
-`cs off` or `]` CS disable (high).
-
-`r or read` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads)
-
-`w or write` Followed by values to write byte(s). (w:1…255 for bulk writes)
-
-`0` Write this Octal value. Format is prefixed by a 0 (values from 000 to 077)
-
-`0b` Write this Binary value. Format is 0b00000000 for a byte, but partial bytes are also fine: 0b1001
-
-`0x` Write this Hexadecimal value. Format is 0h01 or 0×01. Partial bytes are fine: 0xA. A-F can be lower-case or capital letters
-
-`0-255` Write this decimal value. Any number not preceded by 0x, or 0b is interpreted as a decimal value
-
-Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same value 10 in this example)
-
-`space` Value delimiter.
-Use a space to separate numbers/commands.
-Any combination is fine, delimiter is required between non-number values: [ 0x1 0xff 0 10 0b11 077 ]
-
-`&` Delay 1uS. (&:1…1000000 for multiple delays)
-
-`%` Delay 1mS. (%:1…1000000 for multiple delays)
-
-##Configuration options:
-
-**Hardware Info:**
+**Hardware Informations:**
 ```
 spi1> show pins
 CS:   PA15
@@ -108,7 +80,7 @@ MISO: PC2
 MOSI: PC3
 ```
 
-##Configuration Example:
+###Protocol configuration example:
 
 **Configuration of SPI1 650KHz(using internal MCU pull down):**
 ```
@@ -132,7 +104,35 @@ Phase: 0
 Bit order: MSB first
 ```
 
-**Example usage SPI1 write/read:**
+##Protocol interaction description syntax:
+
+`cs on` or `[` Chip select(CS) enable/active (low=state 0/GND).
+
+`cs off` or `]` Chip select(CS) disable (high=state +3.3V).
+
+`r or read` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads)
+
+`w or write` Followed by values to write byte(s). (w:1…255 for bulk writes)
+
+`0` Write this Octal value. Format is prefixed by a 0 (values from 000 to 077)
+
+`0b` Write this Binary value. Format is 0b00000000 for a byte, but partial bytes are also fine: 0b1001
+
+`0x` Write this Hexadecimal value. Format is 0h01 or 0×01. Partial bytes are fine: 0xA. A-F can be lower-case or capital letters
+
+`0-255` Write this decimal value. Any number not preceded by 0x, or 0b is interpreted as a decimal value
+
+Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same value 10 in this example)
+
+`space` Value delimiter.
+Use a space to separate numbers/commands.
+Any combination is fine, delimiter is required between non-number values: [ 0x1 0xff 0 10 0b11 077 ]
+
+`&` Delay 1uS. (&:1…1000000 for multiple delays)
+
+`%` Delay 1mS. (%:1…1000000 for multiple delays)
+
+###**Protocol interaction example usage SPI1 write/read:**
 ```
 spi1> [ 0xFF r ] [ 0 r ] [ 1 r ] [ 0x80 r ] [ 0x55 r 0xAA r 0xFF r 0x11:4 r:4 ]
 /CS ENABLED
