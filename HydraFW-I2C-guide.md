@@ -5,22 +5,63 @@ Bus: I2C (Inter-Integrated Circuit)
 Connections: two pins (SDA/SCL) and ground
 Output types: open drain/open collector
 Pull-up resistors: pull-ups always required (2K - 10K ohms)
-(pull-up/pull-down resistors integrated in MCU or external).
-
+Pull-up/down resistors Integrated in MCU: Between 30 to 50K (Typical 40K).
 Maximum voltage: 5.5volts (5volt safe)
 
 I2C is a common 2-wire bus for low speed interfaces.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.3 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.3-beta): **HydraFW (HydraBus/HydraNFC) v0.3-beta a1c311e 2014-10-31** 
+This guide is updated towards firmware [release HydraFW v0.4 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta): **HydraFW (HydraBus) v0.4-beta 86abbd5 2014-12-19** 
 
-##Protocol Interaction, syntax description:
+##Protocol configuration syntax description:
 
-`[` or `{` Send I2C Start or Re-Start condition.
+- `show` Show I2C parameters or `show pins` Show pins used in this mode
 
-`]` or `}` Send I2C Stop condition.
+- `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
-`r` Read one byte, send ACK. (r:1…255 for bulk reads)
+- `frequency` with frequency value (support `khz`, `mhz` suffix or no suffix)
+    - Frequencies available: `50khz`, `100khz`, `400khz`, `1mhz`
+
+- `exit` to exit I2C mode
+
+```
+Note default value: 
+> i2c
+GPIO resistor: pull-up
+Frequency: 100.00khz (50.00khz, 400.00khz, 1000.00khz)
+```
+
+###Configuration options:
+
+**Hardware Informations:**
+```
+i2c1> show pins
+SCL: PB6
+SDA: PB7
+```
+
+###Protocol configuration example:
+
+**Configuration of I2C1 400KHz(using internal MCU pull up):**
+```
+> i2c
+GPIO resistor: pull-up
+Frequency: 100.00khz (50.00khz, 400.00khz, 1000.00khz)
+
+i2c1> frequency 400khz show
+GPIO resistor: pull-up
+Frequency: 400.00khz (50.00khz, 100.00khz, 1000.00khz)
+```
+
+##Protocol interaction syntax description:
+
+`[` Send I2C Start or Re-Start condition.
+
+`]` Send I2C Stop condition.
+
+`r or read` Read one byte, send ACK. (r:1…255 for bulk reads)
+
+`0` Write this Octal value, check ACK. Format is prefixed by a 0 (values from 000 to 077)
 
 `0b` Write this binary value, check ACK. Format is 0b00000000 for a byte, but partial bytes are also fine: 0b1001. 
 
@@ -30,68 +71,25 @@ This guide is updated towards firmware [release HydraFW v0.3 Beta](https://githu
 
 Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same value 10 in this example)
 
-`space` Value delimiter. Use a space to separate numbers.
+`space` Value delimiter.
+Use a space to separate numbers/commands.
+Any combination is fine, delimiter is required between non-number values: [ 0x1 0xff 0 10 0b11 077 ]
 
-Any combination is fine, no delimiter is required between non-number values: {0x1 0xff 0 10 0b11}
+`&` Delay 1uS. (&:1…1000000 for multiple delays)
 
-`&` Delay 1uS. (&:1…10000 for multiple delays)
+`%` Delay 1mS. (%:1…1000000 for multiple delays)
 
-`%` Delay 1mS. (%:1…10000 for multiple delays)
-
-##Configuration options:
-
-**Hardware Info:**
-
-I2C1(Software Bit-Banging): SCL=PB6, SDA=PB7
-
-
-**Frequency:**
-
-    I2C1 Freq: 1=50KHz, 2=100KHz, 3=400KHz
-
-**Example for I2C1 400KHz:**
-
-`m` **4 3**
-
-1. I2C mode: **4**
-
-1. I2C1 Freq: **3**=400KHz,
-
-##Configuration Example:
-
-**Configuration of I2C1 400KHz:**
+###**Protocol interaction example usage I2C1 write/read:**
 ```
-> m 4 3
-I2C1 Speed:3=400KHz
-```
-**Detailed configuration informations:**
-```
-i2c1> i
-Mode Info: m 4 3
-Name=I2C
-Settings=I2C1 Speed:3=400KHz
-Pins=I2C1 SCL=PB6, SDA=PB7
-```
-
-**Example usage I2C1 write/read:**
-```
-i2c1> [0x01 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4[0x00 r:4]
+i2c1> [ 0x01 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4 [ 0x00 r:4 ]
 I2C START
-WRITE: 0x01 NACK
-WRITE: 0xFF NACK
-WRITE: 0x00 NACK
-WRITE: 0x01 NACK
-WRITE: 0x80 NACK
-WRITE: 0x55 NACK
-WRITE: 0xAA NACK
-WRITE: 0xFF NACK
-WRITE: 0x11 NACK 0x11 NACK 0x11 NACK 0x11 NACK
+WRITE: 0x01 ACK 0xFF ACK 0x00 ACK 0x01 ACK 0x80 ACK 0x55 ACK 0xAA ACK 0xFF ACK 0x11 ACK 0x11 ACK 0x11 ACK 0x11 ACK
 I2C START
-WRITE: 0x00 NACK
-READ: 0xFF ACK
-READ: 0xFF ACK
-READ: 0xFF ACK
-READ: 0xFF NACK
+WRITE: 0x00 ACK
+READ: 0x00 ACK
+READ: 0x00 ACK
+READ: 0x00 ACK
+READ: 0x00 NACK
 I2C STOP
 ```
 
