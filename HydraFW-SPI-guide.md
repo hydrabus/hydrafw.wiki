@@ -63,7 +63,7 @@ Phase: 0
 Bit order: MSB first
 ```
 
-##Protocol Interaction, syntax description:
+##Protocol Interaction description:
 
 `cs on` or `[` Chip select (CS) active (low).
 
