@@ -1,17 +1,17 @@
 The first place to look for open tasks that you can help with is the Issues List.
 
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
-Try IRC first freenode channel #hydrabus, then email.
-
-###Work In Progress for v0.4:
+Try IRC first (freenode channel #hydrabus), then email.
 
 
 ###TODO v0.5:
-- Frequency generator/PWM (bvernoux)
-- Generate DAC output from 0 to 3.3V (value from 0 to 255) (bvernoux)
-- New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (Bert)
+- Frequency generator/PWM (_bvernoux_)
+- Generate DAC output from 0 to 3.3V (value from 0 to 255) (_bvernoux_)
+- New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (_Bert_)
+- i2c scan functionality (_Bert_)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use.
 - uart: show actual hardware bitrate after setting it.
+- Use Openmoko VID/PID
 
 ###TODO
 - Add official OpenMoko USB ID => HydraBus USB VID/PID see https://github.com/bvernoux/hydrafw/wiki
