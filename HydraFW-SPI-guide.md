@@ -16,7 +16,7 @@ for multi-voltage interfacing.
 
 This guide is updated towards firmware [release HydraFW v0.4 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta): **HydraFW (HydraBus) v0.4-beta 86abbd5 2014-12-19** 
 
-##Protocol Configuration/Info, syntax description:
+##Protocol Configuration description:
 
 - `show` Show SPI parameters or `show pins` Show pins used in this mode
 
