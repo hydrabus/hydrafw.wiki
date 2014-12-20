@@ -104,7 +104,7 @@ Phase: 0
 Bit order: MSB first
 ```
 
-##Protocol interaction description syntax:
+##Protocol interaction syntax description:
 
 `cs on` or `[` Chip select(CS) enable/active (low=state 0/GND).
 
