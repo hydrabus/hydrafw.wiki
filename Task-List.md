@@ -9,7 +9,6 @@ Try IRC first (freenode channel #hydrabus), then email.
 - Generate DAC output from 0 to 3.3V (value from 0 to 255) (_bvernoux_)
 - New feature: "logging [filename]" & "logging off" to log everything from the terminal in & out to a sd card file (automatic name like logX.txt with X=0 at start incremented each time a new logon is called) log is stopped/flushed when calling "logoff" (_Bert_)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use.
-- uart: show actual hardware bitrate after setting it.
 - Use Openmoko VID/PID
 
 ###TODO
@@ -84,3 +83,4 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
   - Implement a good core dump in case of crash
 - New "sd" commands: "rm", "mkdir"
 - i2c scan functionality (_Bert_)
+- uart: show actual hardware bitrate after setting it. (bvx: Tested with oscilloscope+logic analyzer)
