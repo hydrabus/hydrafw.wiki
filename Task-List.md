@@ -5,7 +5,8 @@ Try IRC first (freenode channel #hydrabus), then email.
 
 
 ###TODO v0.5:
-- Frequency generator/PWM (_bvernoux_)
+- Waveform generator (_bert_)
+- PWM
 - Generate DAC output from 0 to 3.3V (value from 0 to 255) (_bvernoux_)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use.
 - Use Openmoko VID/PID
