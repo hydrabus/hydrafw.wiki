@@ -22,8 +22,8 @@ This guide is updated towards firmware [release HydraFW v0.4 Beta](https://githu
 - `device` with parameter `1` or `2` to choose UART device (1 or 2)
 
 - `speed` with baudrate value
-    - Baudrate from 300 and up to 10.5M (tested up to 5.2Mbauds)
-    - Standard UART baudrate: 300, 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200, 31250
+    - Baudrate from 1281 and up to 10.5M (tested up to 5.2Mbauds)
+    - Standard UART baudrate: 2400, 4800, 9600, 19200, 38400, 57600, 115200, 31250
     - Other UART baudrate tested(extreme cases): 230400, 460800, 921600, 1843200, 3686400
 
 - `parity` with parameter `none` or `even` or `odd` for parity value 
