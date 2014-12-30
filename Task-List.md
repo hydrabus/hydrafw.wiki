@@ -3,12 +3,10 @@ The first place to look for open tasks that you can help with is the Issues List
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel #hydrabus), then email.
 
-
 ###TODO v0.5:
 - Waveform generator (_bert_)
 - PWM
-- Generate DAC output from 0 to 3.3V (value from 0 to 255) (_bvernoux_)
-- Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use.
+- Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - Use Openmoko VID/PID
 
 ###TODO
@@ -85,3 +83,4 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - i2c scan functionality
 - uart: show actual hardware bitrate after setting it. (bvx: Tested with oscilloscope+logic analyzer)
 - "logging [sd filename] [on]" & "logging off" to log everything from the terminal in & out to a sd card file.
+- Generate DAC output from 0 to 3.3V (value from 0 to 4095 or 0 to 3.3V and also Triangle 3.3V Amplitude)
