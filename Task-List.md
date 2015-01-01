@@ -10,6 +10,8 @@ Try IRC first (freenode channel #hydrabus), then email.
 - Use Openmoko VID/PID
 
 ###TODO
+- Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
+  - Add Offset and Frequency parameter for waveforms.
 - Add official OpenMoko USB ID => HydraBus USB VID/PID see https://github.com/bvernoux/hydrafw/wiki
   - bootloader idea:
     - Firmware flash option (if for example keep UBTN pressed during power ON)
