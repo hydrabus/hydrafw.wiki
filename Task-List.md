@@ -5,7 +5,7 @@ Try IRC first (freenode channel #hydrabus), then email.
 
 ###TODO v0.5:
 - Waveform generator (_bert_)
-- PWM
+- PWM PB11 using 32bits Timer TIM2_CH4 freq from less than 1Hz to 21MHz or even more (_bvernoux_)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - Use Openmoko VID/PID
 
