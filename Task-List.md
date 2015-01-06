@@ -7,7 +7,8 @@ Try IRC first (freenode channel #hydrabus), then email.
 - Waveform generator (_bert_)
 - Cleanup DAC commands  (to be more simple to use, any feedback is welcome)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
-- Use Openmoko VID/PID
+- Use Openmoko VID/PID for hydrafw:
+    - Implement USB Composite with USB CDC(for terminal) + USB Bulk IN/OUT(for raw mode)
 
 ###TODO
 - Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
@@ -16,8 +17,6 @@ Try IRC first (freenode channel #hydrabus), then email.
   - bootloader idea:
     - Firmware flash option (if for example keep UBTN pressed during power ON)
     - Could also read a configuration file from SDcard(if present) and boot a custom fw from SDcard(execution in SRAM).
-  - hydrafw idea:
-    - Implement USB Composite with USB CDC(for terminal) + USB Bulk IN/OUT(for raw mode)
 - Implement basic stack overflow/underflow check with canaries between each stack
 (probably need chibios patch)
 - Implement advanced stack overflow/underflow  protection using M4F MPU
