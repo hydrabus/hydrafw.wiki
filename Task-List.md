@@ -5,7 +5,6 @@ Try IRC first (freenode channel #hydrabus), then email.
 
 ###TODO v0.5:
 - Waveform generator (_bert_)
-- PWM PB11 using 32bits Timer TIM2_CH4 freq from less than 1Hz to 21MHz or even more (_bvernoux_)
 - Cleanup DAC commands  (to be more simple to use, any feedback is welcome)
 - DAC exit shall reconfigure DAC2/PA4 as Output for the LED function (_bvernoux_)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
@@ -86,5 +85,6 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - New "sd" commands: "rm", "mkdir"
 - i2c scan functionality
 - uart: show actual hardware bitrate after setting it. (bvx: Tested with oscilloscope+logic analyzer)
-- "logging [sd filename] [on]" & "logging off" to log everything from the terminal in & out to a sd card file.
+- "logging [sd filename] [on]" & "logging off" to log everything from the terminal in & out to a sd card file
 - Generate DAC output from 0 to 3.3V (value from 0 to 4095 or 0 to 3.3V and also Triangle 3.3V Amplitude)
+- PWM PB11 using 32bits Timer TIM2_CH4 freq from less than 1Hz to 42MHz
