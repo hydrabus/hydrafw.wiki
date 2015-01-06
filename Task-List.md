@@ -6,7 +6,6 @@ Try IRC first (freenode channel #hydrabus), then email.
 ###TODO v0.5:
 - Waveform generator (_bert_)
 - Cleanup DAC commands  (to be more simple to use, any feedback is welcome)
-- DAC exit shall reconfigure DAC2/PA4 as Output for the LED function (_bvernoux_)
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - Use Openmoko VID/PID
 
