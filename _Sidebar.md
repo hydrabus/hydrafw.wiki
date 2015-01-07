@@ -1,0 +1,11 @@
+* [Home](https://github.com/bvernoux/hydrafw/wiki)
+* [Getting-Started-with-HydraBus](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus)
+* Hardware
+  * [HydraBus Basic Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Basic_PinAssignment.pdf)
+  * [HydraBus Default Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Default_PinAssignment_A4.pdf)
+* Firmware (hydrafw)
+  * [HydraFW native firmware commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
+  * [HydraFW SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide)
+  * [HydraFW UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
+  * [HydraFW I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
+* [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
