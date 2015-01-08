@@ -2,7 +2,9 @@ Welcome to the HydraBus/HydraFW wiki !
 
 The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https://github.com/bvernoux/hydrafw) are used as an open source multi-tool for anyone interested in learning/developping/debugging/hacking basic or advanced embedded hardware.
 
-For project status and information about HydraBus, visit the main HydraBus page at https://github.com/bvernoux/hydrabus or on official web site http://hydrabus.com
+* For NFC support you can plug on top of HydraBus an optional open source hardware shield [HydraNFC](https://github.com/bvernoux/hydranfc) for more details on HydraNFC see http://hydrabus.com/
+
+* For project status and information about HydraBus, visit the main HydraBus page at https://github.com/bvernoux/hydrabus or on official web site http://hydrabus.com
 
 ## User Documentation
 
@@ -15,7 +17,7 @@ For project status and information about HydraBus, visit the main HydraBus page 
 |0x1d50|0x60a7|HydraBus (hydrafw)|
 
 Thanks to Harald Welte and OpenMoko USB Products ID http://wiki.openmoko.org/wiki/USB_Product_IDs
-Those ID are not implemented in actual HydraFW v0.4 and are planned for v0.5 (bootloader will come later).
+Those IDs are not implemented in actual HydraFW v0.4 and are planned for v0.5 (bootloader will come later).
 
 ## How to Help
 
