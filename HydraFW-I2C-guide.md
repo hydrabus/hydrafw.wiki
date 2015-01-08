@@ -59,9 +59,9 @@ Frequency: 400.00khz (50.00khz, 100.00khz, 1000.00khz)
 
 `stop` or `]` Send I2C Stop condition.
 
-`r or read` Read one byte, send ACK. (r:1…255 for bulk reads)
+`r` or `read` Read one byte, send ACK. (r:1…255 for bulk reads)
 
-`w or write` Followed by values to write byte(s). (w:1…255 for bulk writes)
+`w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
 `0` Write this Octal value, check ACK. Format is prefixed by a 0 (values from 000 to 077)
 
