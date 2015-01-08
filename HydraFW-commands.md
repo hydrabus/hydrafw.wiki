@@ -1,9 +1,8 @@
-I recommend Putty for terminal to be used with HydraBus hydrafw connected with USB1 or 2
-When connected type h for help and use TAB key for completion,
-you can also use arrow up or down for history.
-mount, umount, ls, cat & erase work only when a micro SD card is inserted in HydraBus.
+I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(firmware) connected with USB1 or 2.
 
-For microSD read performance test results (command sd_rperfo) see:
+* When connected type h for help and use TAB key for completion, you can also use arrow up or down for history.
+
+* For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
 Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta): **HydraFW (HydraBus) v0.4-beta 86abbd5 2014-12-19** 
@@ -134,6 +133,5 @@ See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 Note:
 1) All commands shall be separated by a space.
 2) During a blocking read or write which wait for data(for example Slave mode),
-   you can abort the wait by pressing HydraBus UBTN, 
-   else you can also wait timeout which is about 10s.
+   you can abort the wait by pressing HydraBus UBTN.
 ```
