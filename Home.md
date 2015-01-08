@@ -24,3 +24,4 @@ Those IDs are not implemented in actual HydraFW v0.4 and are planned for v0.5 (b
 * [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
 * [Coding Style of the project](https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md)
 * [Firmware Issues/Remarks or ask new features](https://github.com/bvernoux/hydrafw/issues)
+* Update/add guide/tutorial/video... in this wiki
