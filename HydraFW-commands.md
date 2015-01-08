@@ -7,8 +7,16 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
 Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta): **HydraFW (HydraBus) v0.4-beta 86abbd5 2014-12-19** 
 
-##HydraFW (HydraBus/HydraNFC) supported commands:
-###1) Commands:
+##HydraFW (HydraBus/HydraNFC) supported commands
+
+```
+Note:
+* All commands shall be separated by a space.
+* During a blocking read or write which wait for data(for example Slave mode),
+  you can abort the wait by pressing HydraBus UBTN.
+```
+
+##All Commands
     > help
     help           Available commands
     history        Command history
@@ -23,7 +31,7 @@ Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://
     nfc            NFC mode
     debug          Debug mode
 
-###1-1) SD Card commands:
+###SD Card commands
     > help sd
     SD card management
     mount          Mount SD card
@@ -38,23 +46,7 @@ Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://
     rm             Remove file or directory
     mkdir          Create new directory
 
-###2) Additional commands for HydraBus+HydraNFC:
-    > help nfc
-    NFC mode
-    mifare         MIFARE (ISO14443A)
-    vicinity       Vicinity (ISO/IEC 15693)
-
-###3) HydraBus only main commands:
-    > help
-    adc            Read analog values
-    gpio           Get or set GPIO pins
-    spi            SPI mode
-    i2c            I2C mode
-    uart           UART mode
-    nfc            NFC mode
-    debug          Debug mode
-
-####3-1) ADC commands:
+###ADC commands
     > help adc
     Read analog values
     adc1           ADC1 (PA1)
@@ -67,7 +59,7 @@ Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
 
-####3-2) GPIO commands:
+###GPIO commands
     > help gpio
     Get or set GPIO pins
     <string>       One or more GPIO pins (PA0-15, PB0-11, PC0-15, PA* ...)
@@ -81,7 +73,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
 
-####3-3) Protocol SPI commands:
+###Protocol SPI commands
     > help spi
     SPI mode
     device         SPI device (1 or 2)
@@ -95,7 +87,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
-####3-4) Protocol I2C commands:
+###Protocol I2C commands
     > help i2c
     I2C mode
     pull           GPIO pull
@@ -103,7 +95,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
-####3-5) Protocol UART commands:
+###Protocol UART commands
     > help uart
     UART mode
     device         UART device (1 or 2)
@@ -113,9 +105,10 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
-```
-Note:
-1) All commands shall be separated by a space.
-2) During a blocking read or write which wait for data(for example Slave mode),
-   you can abort the wait by pressing HydraBus UBTN.
-```
+###Additional commands for HydraBus+HydraNFC:
+    > help nfc
+    NFC mode
+    mifare         MIFARE (ISO14443A)
+    vicinity       Vicinity (ISO/IEC 15693)
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide
