@@ -16,3 +16,4 @@
 * How to Help
   * [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
   * [Coding style](https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md)
+  * [Report Issues/Features](https://github.com/bvernoux/hydrafw/issues)
