@@ -126,7 +126,7 @@ Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same va
 
 `space` Value delimiter.
 Use a space to separate numbers/commands.
-Any combination is fine, delimiter is required between each number/command: [ 0x1 0xff 0 10 0b11 077 ]
+Any combination is fine, delimiter is required between each number/command, example: `[ 0x1 0xff 0 10 0b11 077 ]`
 
 `&` Delay 1uS. (&:1…1000000 for multiple delays)
 
