@@ -22,8 +22,8 @@ This guide is updated towards firmware [release HydraFW v0.4 Beta](https://githu
 - `device` with parameter `1` or `2` to choose UART device (1 or 2)
 
 - `speed` with baudrate value
-    - UART1 Baudrate from 1281 and up to 10.5M
-    - UART2 Baudrate from 640 and up to 5.25M
+    - UART1 Baudrate from `1281` and up to `10.5M`
+    - UART2 Baudrate from `640` and up to `5.25M`
     - Standard UART baudrate: 2400, 4800, 9600, 19200, 38400, 57600, 115200, 31250
 
 - `parity` with parameter `none` or `even` or `odd` for parity value 
@@ -78,9 +78,9 @@ Stop bits: 1
 
 ##Protocol interaction syntax description:
 
-`r or read` Read one byte. (r:1…255 for bulk reads)
+`r` or `read` Read one byte. (r:1…255 for bulk reads)
 
-`w or write` Followed by values to write byte(s). (w:1…255 for bulk writes)
+`w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
 `0` Write this Octal value. Format is prefixed by a 0 (values from 000 to 077)
 
