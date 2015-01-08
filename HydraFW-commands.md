@@ -65,6 +65,8 @@ Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://
     period         Delay between samples (msec)
     continuous     Read continuously
 
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
+
 ####3-2) GPIO commands:
     > help gpio
     Get or set GPIO pins
@@ -76,6 +78,8 @@ Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://
     on             Set GPIO pin
     off            Clear GPIO pin
     read           Read GPIO values
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
 
 ####3-3) Protocol SPI commands:
     > help spi
@@ -89,8 +93,7 @@ Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://
     msb-first      Send/receive MSB first
     lsb-first      Send/receive LSB first
 
-####3-3-1) Mode SPI options supported:
-See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
 ####3-4) Protocol I2C commands:
     > help i2c
@@ -98,9 +101,7 @@ See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
     pull           GPIO pull
     frequency      Read/write frequency
 
-####3-4-1) Mode I2C options supported:
-
-See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 ####3-5) Protocol UART commands:
     > help uart
@@ -110,24 +111,7 @@ See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
     parity         Parity (none/even/odd)
     stop-bits      Stop bits (1 or 2)
 
-####3-5-1) Mode UART options supported:
-
-See Wiki: https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
-
-####3-6) Protocol Interaction (SPI/I2C/UART)
-`[` Start (for I2C/SPI)
-
-`]` Stop (for I2C/SPI)
-
-`:` Repeat (e.g. `r:10`)
-
-`&` DELAY us (support optional repeat `:`)
-
-`%` DELAY ms (support optional repeat `:`)
-
-`123` `0x12` `0b110`  Send 8bits val (support optional repeat `:`)
-
-`r` Read (support optional repeat `:`)
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
 ```
 Note:
