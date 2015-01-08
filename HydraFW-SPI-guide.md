@@ -110,9 +110,9 @@ Bit order: MSB first
 
 `cs off` or `]` Chip select(CS) disable (high=state +3.3V).
 
-`r or read` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads)
+`r` or `read` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads)
 
-`w or write` Followed by values to write byte(s). (w:1…255 for bulk writes)
+`w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
 `0` Write this Octal value. Format is prefixed by a 0 (values from 000 to 077)
 
