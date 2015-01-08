@@ -1,14 +1,12 @@
-Welcome to the hydrafw wiki!
+Welcome to the HydraBus/HydraFW wiki !
+
+The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https://github.com/bvernoux/hydrafw) are used as an open source multi-tool for anyone interested in learning/developping/debugging/hacking basic or advanced embedded hardware.
+
 For project status and information about HydraBus, visit the main HydraBus page at https://github.com/bvernoux/hydrabus or on official web site http://hydrabus.com
 
 ## User Documentation
 
 * [Getting Started with HydraBus/HydraNFC and native firmware HydraFW](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus)
-* [HydraBus / HydraFW default Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Default_PinAssignment_A4.pdf)
-* [HydraFW native firmware commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
-* [HydraFW SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide)
-* [HydraFW UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
-* [HydraFW I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
 
 ## HydraBus USB VID/PID
 | Vendor ID|Product ID|Description|
