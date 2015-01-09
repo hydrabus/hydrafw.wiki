@@ -4,6 +4,7 @@
   * [HydraBus Basic Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Basic_PinAssignment.pdf)
   * [HydraBus Default Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Default_PinAssignment_A4.pdf)
 * Firmware (hydrafw)
+  * [CHANGELOG](https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md)
   * [Native commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
   * [`ADC guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide)
   * [`DAC guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide)
