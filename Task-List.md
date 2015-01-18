@@ -4,13 +4,12 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first (freenode channel #hydrabus), then email.
 
 ###TODO v0.5:
-- Waveform generator (_bert_)
 - Cleanup DAC commands  (to be more simple to use, any feedback is welcome)
-- Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - Use Openmoko VID/PID for hydrafw:
-    - Implement USB Composite with USB CDC(for terminal) + USB Bulk IN/OUT(for raw mode)
+    - Implement for USB1 & USB2: USB Composite with USB CDC(for terminal)
 
 ###TODO
+- Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - Add Offset and Frequency parameter for waveforms.
 - Add official OpenMoko USB ID => HydraBus USB VID/PID see https://github.com/bvernoux/hydrafw/wiki
@@ -54,6 +53,7 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - spi:
   - Number of bits (any number)
 - Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
+- Waveform generator
 - New modes:
   - CAN, Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
