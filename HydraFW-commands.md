@@ -106,8 +106,9 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
 ###Additional commands for HydraBus+HydraNFC:
-    > help nfc
-    NFC mode
+    > nfc
+    NFC> help
+    show           Show NFC parameters
     mifare         MIFARE (ISO14443A)
     vicinity       Vicinity (ISO/IEC 15693)
     scan           Scan
