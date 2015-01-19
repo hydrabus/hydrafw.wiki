@@ -110,5 +110,8 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
     NFC mode
     mifare         MIFARE (ISO14443A)
     vicinity       Vicinity (ISO/IEC 15693)
+    scan           Scan
+    sniff          Sniff (ISO14443A only)
+    exit           Exit NFC mode
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide
