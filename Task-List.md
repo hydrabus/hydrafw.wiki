@@ -4,7 +4,6 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first (freenode channel #hydrabus), then email.
 
 ###TODO v0.5:
-- Cleanup DAC commands  (to be more simple to use, any feedback is welcome)
 - Use Openmoko VID/PID for hydrafw:
     - Implement for USB1 & USB2: USB Composite with USB CDC(for terminal)
 
@@ -84,5 +83,5 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - i2c scan functionality
 - uart: show actual hardware bitrate after setting it. (bvx: Tested with oscilloscope+logic analyzer)
 - "logging [sd filename] [on]" & "logging off" to log everything from the terminal in & out to a sd card file
-- Generate DAC output from 0 to 3.3V (value from 0 to 4095 or 0 to 3.3V and also Triangle 3.3V Amplitude)
+- Generate DAC output (DAC1 or DAC2) from 0 to 3.3V (value from 0 to 4095 or 0 to 3.3V and also Triangle/Noise 3.3V Amplitude)
 - PWM PB11 using 32bits Timer TIM2_CH4 freq from less than 1Hz to 42MHz
