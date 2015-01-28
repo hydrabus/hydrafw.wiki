@@ -66,10 +66,10 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
   - SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - I2C for non intrusive sniffer for SDA line (with support of /CS)
   - Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
-Protection/Debug features:
-- Implement basic stack overflow/underflow check with canaries between each stack
-(probably need chibios patch)
-- Implement advanced stack overflow/underflow  protection using M4F MPU
+
+- Protection/Debug features(for developer):
+  - Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
+  - Implement advanced stack overflow/underflow protection using M4F MPU
 
 ###Development Environment:
 - Tutorial for EmBlocks to load project and debug it (Windows only)
