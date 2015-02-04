@@ -12,7 +12,6 @@ If you have just received your HydraBus, you have a test firmware and the first 
 
 * Putty Terminal to communicate with HydraBus board through USB called USB communications device class (or USB CDC).
 * Download the latest release (.zip archive): https://github.com/bvernoux/hydrafw/releases
-* Clone hydrafw repository (in order to have tools to flash the firmware) https://github.com/bvernoux/hydrafw.git or download it https://github.com/bvernoux/hydrafw/archive/master.zip (if you do not want to clone it with git)
 * Optionally you can also build the firmware from source code see https://github.com/bvernoux/hydrafw/blob/master/README.md
 
 ###Flash hydrafw on Windows:
@@ -32,7 +31,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
   * Then repeat previous step to install USB DFU driver and other tools.
 
 ######5) Launch from current directory update_fw_usb_dfu_hydrafw.bat (will flash latest firmware during about 10s)
-Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example `build_HydraFW.v0.4_Beta_40-gf8a5e58_HydraBus_HydraNFC.zip` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
+Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example `build_HydraFW.xxx.zip` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 
 _Note: If you have error to update the firmware, change USB port or try with an USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry this step._
