@@ -30,7 +30,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
   * Then repeat previous step to install USB DFU driver and other tools.
 
-######5) Launch from current directory update_fw_usb_dfu_hydrabus.bat (will flash latest firmware during about 10s)
+######5) Launch from current directory update_fw_usb_dfu_hydrafw.bat (will flash latest firmware during about 10s)
 Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example `build_HydraFW.v0.4_Beta_HydraBus_HydraNFC.7z` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 
