@@ -4,8 +4,8 @@ Work In Progress ...
 
 ###Launch NFC sniffer from console
 * Using console type `nfc sniff` + Enter (or press K3 to start the sniffer, sniff ISO14443A)
-* Press K4 to stop the sniffer
-* In both mode (console or autonomous/stand-alone) If a MicroSD is present, it will automatically save the trace in a txt file when sniffer is stopped (K4 is pressed & released).
+* Press K4 to stop the sniffer and display in console all sniffed data.
+  * If a MicroSD is present, it will automatically save the trace in a txt file when sniffer is stopped (K4 is pressed & released).
 
 ###Autonomous/stand-alone sniffer mode
 1) The hardware:
