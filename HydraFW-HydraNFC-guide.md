@@ -3,8 +3,9 @@ Work In Progress ...
 **HydraNFC must be plugged on the front side of HydraBus! (PowerOff the HydraBus before to plug HydraNFC)**
 
 ###Launch NFC sniffer from console
-* Using console type `nfc sniff` + Enter (or press K3 to start the sniffer, sniff ISO14443A)
-* Press K4 to stop the sniffer and display in console all sniffed data.
+* Using console type `nfc sniff` + Enter (or pressing & releasing HydraNFC `K3 button` to start the sniffer, sniff ISO14443A)
+* Stop the sniffer by pressing & releasing HydraNFC `K4 button` 
+  * All sniffed data are displayed in console
   * If a MicroSD is present, it will automatically save the trace in a txt file when sniffer is stopped (K4 is pressed & released).
 
 ###Autonomous/stand-alone sniffer mode
@@ -20,7 +21,7 @@ Work In Progress ...
    * Power the board
    * Start NFC sniffer by pressing & releasing HydraNFC `K3 button`
    * Place the HydraNFC Antenna between the TAG & the Reader.
-   * When you have sniffed enough data stop it by pressing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
+   * When you have sniffed enough data stop it by pressing & releasing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
 
 4) Read/Analyze sniffed data:
    * Power Off the board extract the microSD and read it with your computer/tablet...
