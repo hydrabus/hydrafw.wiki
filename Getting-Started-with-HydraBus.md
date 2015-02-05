@@ -10,8 +10,8 @@ If you have just received your HydraBus, you have a test firmware and the first 
 
 ###Prerequisites for Windows:
 
-* Putty Terminal to communicate with HydraBus board through USB called USB communications device class (or USB CDC).
-* Download the latest release (.zip archive): https://github.com/bvernoux/hydrafw/releases
+* [Putty Terminal](http://www.putty.org) or other terminal to communicate with HydraBus board through USB called USB communications device class (or USB CDC).
+* Download the latest release (.zip archive example build_HydraFW.xxx.zip): https://github.com/bvernoux/hydrafw/releases
 * Optionally you can also build the firmware from source code see https://github.com/bvernoux/hydrafw/blob/master/README.md
 
 ###Flash hydrafw on Windows:
@@ -47,7 +47,7 @@ _Note: If you have error to update the firmware, change USB port or try with an 
  * Retry to install USB CDC driver (from https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc)
 
 ###Using HydraBus with Putty Terminal on Windows:
-1. In order to communicate with HydraBus (Through USB Virtual COM Port), I recommend the use of Putty Terminal see http://www.putty.org
+1. In order to communicate with HydraBus (Through USB Virtual COM Port), I recommend the use of [Putty Terminal](http://www.putty.org)
 1. HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
 
 ***
