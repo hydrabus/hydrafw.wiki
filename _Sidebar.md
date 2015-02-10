@@ -17,7 +17,7 @@
   * [I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
   * [UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
   * [`NFC/HydraNFC guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide)
-  * [`Tutorial HydraNFC WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-tuto)
+  * [`Tutorial HydraNFC`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-tuto)
 * How to Help
   * [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
   * [Coding style](https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md)
