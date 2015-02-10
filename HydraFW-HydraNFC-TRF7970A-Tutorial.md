@@ -302,6 +302,22 @@ See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) "Table 6-11 Address
 | B1  | Address/Command bit 1   |                     | Adr 1   | Cmd 1   |
 | B0  | Address/Command bit 0   |                     | Adr 0   | Cmd 0   |
 
+Communication is initialized by a start condition, which is expected to be followed by an
+Address/Command word (Adr/Cmd). The Adr/Cmd word is 8 bits long
+
+The MSB (bit 7) determines if the word is to be used as a command or as an address. The last two
+columns of Table 6-11 show the function of the separate bits if either address or command is written. Data
+is expected once the address word is sent. In continuous-address mode (Cont. mode = 1), the first data
+that follows the address is written (or read) to (from) the given address. For each additional data, the
+address is incremented by one. Continuous mode can be used to write to a block of control registers in a
+single stream without changing the address; for example, setup of the predefined standard control
+registers from the MCU non-volatile memory to the reader. In non-continuous address mode (simple
+addressed mode), only one data word is expected after the address.
+Address Mode is used to write or read the configuration registers or the FIFO. When writing more than 12
+bytes to the FIFO, the Continuous Address Mode should be set to 1.
+The Command Mode is used to enter a command resulting in reader action (for example, initialize
+transmission, enable reader, and turn reader on or off).
+
 ## Example commands:
 * SpiDirectCommand:
  * 1stByte = ((0x80 | CommandCode)) & 0x9f
