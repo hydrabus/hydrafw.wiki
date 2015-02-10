@@ -1,5 +1,7 @@
 All the following commands shall be executed with [firmware HydraFW_v0.4-beta-56 or more](https://github.com/bvernoux/hydrafw/releases) with an HydraBus and an HydraNFC(which include TRF7970A chipset) plugged on top of HydraBus and using a terminal (on Virtual Serial COM port) like putty.
 
+If you want to easily Read UID for Mifare/Vicinity NFC tags see https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide as this tutorial is mainly to understand lowlevel/commands of TRF7970A using spi.
+
 # Initialize GPIO & SPI to communicate with TRF7970A
 This step is mandatory to communicate with TRF7970A and later read Tag.
 
