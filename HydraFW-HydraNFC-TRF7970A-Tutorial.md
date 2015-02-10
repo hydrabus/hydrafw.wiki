@@ -87,6 +87,74 @@ First move an ISO15693/Vicinity Tag on the TRF7970A Antenna then do following st
 ```
 If you want to read the Tag UID multiple times you can repeat only the step "Read UID of ISO15693/Vicinity Tag".
 
+For more details on ISO15693 (especially Inventory, Read/Write block ...) see [ISO/IEC FCD 15693-3](http://en.wikipedia.org/wiki/ISO/IEC_15693)
+
+**Example output Init + Read UID of ISO15693 Tag:**
+```
+spi2> [ 0x83 ] % [ 0x09 0x31 ] [ 0x49 r ]
+/CS ENABLED
+WRITE: 0x83
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x09 0x31
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x49
+READ: 0x31
+/CS DISABLED
+spi2> [ 0x01 0x02 ] [ 0x40 r ] [ 0x00 0x20 ] [ 0x40 r ]
+/CS ENABLED
+WRITE: 0x01 0x02
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x40
+READ: 0x01
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x00 0x20
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x40
+READ: 0x20
+/CS DISABLED
+spi2>
+
+spi2> [ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ] %:3 [ 0x6C r:2 0x6C r:2 ] %:10 [ 0x5C r ] [ 0x7F r:10 ] %:10
+/CS ENABLED
+WRITE: 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x6C
+READ: 0xC0 0x3E
+WRITE: 0x6C
+READ: 0x5D 0x00
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x5C
+READ: 0x0A
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x7F
+READ: 0x00 0x00 0x6A 0x15 0x3A 0x18 0x00 0x00 0x07 0xE0
+/CS DISABLED
+spi2> [ 0x6C r:2 ] [ 0x5C r ] [ 0x8F ] [ 0x4F r ]
+/CS ENABLED
+WRITE: 0x6C
+READ: 0x40 0x3E
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x5C
+READ: 0x00
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x8F
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x4F
+READ: 0x7E
+/CS DISABLED
+```
+
 # Initialize & read ISO14443A/Mifare Tag
 First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do following steps.
 
@@ -131,6 +199,96 @@ First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do followi
 [ 0x5C r ] [ 0x7F r:5 ] %:10 [ 0x6C r:2 ] [ 0x8F ] [ 0x4F r ]
 ```
 If you want to read the Tag UID multiple times you shall repeat "All commands" because the Anticollision is not fully terminated in this example.
+
+BCC calculated as exclusive-or over the 4 previous bytes which is wrong this example)
+The last data READ: 0x7F correspond to RSSI levels.
+
+For more details on ISO14443 (especially Initialization and anticollision) see [ISO/IEC FCD 14443-3](http://en.wikipedia.org/wiki/ISO/IEC_14443)
+
+**Example output Init + Read UID of Mifare One Tag:**
+```
+spi2> [ 0x83 ] % [ 0x09 0x31 ] [ 0x49 r ]
+/CS ENABLED
+WRITE: 0x83
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x09 0x31
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x49
+READ: 0x31
+/CS DISABLED
+
+spi2> [ 0x01 0x88 ] [ 0x41 r ] [ 0x00 0x20 ] [ 0x40 r ]
+/CS ENABLED
+WRITE: 0x01 0x88
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x41
+READ: 0x88
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x00 0x20
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x40
+READ: 0x20
+/CS DISABLED
+spi2> [ 0x01 0x88 ] [ 0x8F 0x90 0x3D 0x00 0x0F 0x26 ] %:10 [ 0x6C r:2 ] [ 0x5C r ] [ 0x7F r:2 ]
+/CS ENABLED
+WRITE: 0x01 0x88
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x8F 0x90 0x3D 0x00 0x0F 0x26
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x6C
+READ: 0xC0 0x3E
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x5C
+READ: 0x02
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x7F
+READ: 0x04 0x00
+/CS DISABLED
+spi2> [ 0x8F ] [ 0x4F r ] %:20 [ 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20 ] %:5 [ 0x6C r:2 ]
+/CS ENABLED
+WRITE: 0x8F
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x4F
+READ: 0x7F
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x6C
+READ: 0xC0 0x3E
+/CS DISABLED
+spi2> [ 0x5C r ] [ 0x7F r:5 ] %:10 [ 0x6C r:2 ] [ 0x8F ] [ 0x4F r ]
+/CS ENABLED
+WRITE: 0x5C
+READ: 0x05
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x7F
+READ: 0xCD 0x81 0x5F 0x76 0x65
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x6C
+READ: 0x00 0x3E
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x8F
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x4F
+READ: 0x7F
+/CS DISABLED
+```
 
 # TRF7970A commands (SLOS743K – August 2011 – revised April 2014 )
 See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) "Table 6-11 Address and Command Word Bit Distribution" for more details.
