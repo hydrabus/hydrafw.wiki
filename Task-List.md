@@ -60,11 +60,4 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - Tutorial for Eclipse to load project and debug it (Linux)
 
 ###DONE (please test):
-- Exceptions management with stack dump and information on crash
-  - Implement a good core dump in case of crash
-- New "sd" commands: "rm", "mkdir"
-- i2c scan functionality
-- uart: show actual hardware bitrate after setting it. (bvx: Tested with oscilloscope+logic analyzer)
-- "logging [sd filename] [on]" & "logging off" to log everything from the terminal in & out to a sd card file
-- Generate DAC output (DAC1 or DAC2) from 0 to 3.3V (value from 0 to 4095 or 0 to 3.3V and also Triangle/Noise 3.3V Amplitude)
-- PWM PB11 using 32bits Timer TIM2_CH4 freq from less than 1Hz to 42MHz
+- TBD
