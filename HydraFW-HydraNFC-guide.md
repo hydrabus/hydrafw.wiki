@@ -1,5 +1,7 @@
 **HydraNFC must be plugged on the front side of HydraBus! (PowerOff the HydraBus before to plug HydraNFC)**
 
+This guide is updated towards firmware release [HydraFW_v0.4-beta-56-g09d47ac](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta)
+
 ###Launch NFC sniffer from console
 * Using console type `nfc sniff` + Enter (or pressing & releasing HydraNFC `K3 button` to start the sniffer, sniff ISO14443A)
 * Stop the sniffer by pressing & releasing HydraNFC `K4 button` 
