@@ -2,7 +2,7 @@
 
 This guide is updated towards firmware release [HydraFW_v0.4-beta-56-g09d47ac](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta)
 
-###Read UID Mifare NFC
+#Read UID Mifare NFC
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * To read Mifare UID type following commands:
 ```
@@ -12,8 +12,9 @@ ATQA: 04 00
 UID:  CD 81 5F 76 (BCC 65 ok)
 SAK:  08
 ```
+You can also define `period` (in millisecond) and/or `continuous` mode for the scan.
 
-###Read UID Vicinity (ISO/IEC 15693)
+#Read UID Vicinity (ISO/IEC 15693)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * To read Vicinity UID type following commands:
 ```
@@ -21,14 +22,15 @@ NFC> vicinity
 NFC> scan
 UID: 0x00 0x00 0x6A 0x15 0x3A 0x18 0x00 0x00 0x07 0xE0
 ```
+You can also define `period` (in millisecond) and/or `continuous` mode for the scan.
 
-###Launch NFC sniffer from console
+#Launch NFC sniffer from console
 * Using console type `nfc sniff` + **Enter** (or pressing & releasing HydraNFC `K3 button` to start the sniffer, sniff ISO14443A)
 * Stop the sniffer by pressing & releasing HydraNFC `K4 button` 
   * All sniffed data are displayed in console
   * If a MicroSD is present, it will automatically save the trace in a txt file when sniffer is stopped (K4 is pressed & released).
 
-###Autonomous/stand-alone sniffer mode
+#Autonomous/stand-alone sniffer mode
 1) The hardware:
 - 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
 - 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
