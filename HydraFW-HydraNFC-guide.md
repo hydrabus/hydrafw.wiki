@@ -12,7 +12,7 @@ ATQA: 04 00
 UID:  CD 81 5F 76 (BCC 65 ok)
 SAK:  08
 ```
-You can also define `period` (in millisecond) and/or `continuous` mode for the scan.
+You can also define options for `scan` like `continuous` mode and its `period` (in millisecond) (default period is 1000ms).
 
 #Read UID Vicinity (ISO/IEC 15693)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
@@ -22,7 +22,7 @@ NFC> vicinity
 NFC> scan
 UID: 0x00 0x00 0x6A 0x15 0x3A 0x18 0x00 0x00 0x07 0xE0
 ```
-You can also define `period` (in millisecond) and/or `continuous` mode for the scan.
+You can also define options for `scan` like `continuous` mode and its `period` (in millisecond) (default period is 1000ms).
 
 #Launch NFC sniffer from console
 * Using console type `nfc sniff` + **Enter** (or pressing & releasing HydraNFC `K3 button` to start the sniffer, sniff ISO14443A)
