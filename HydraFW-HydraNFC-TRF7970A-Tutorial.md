@@ -174,7 +174,7 @@ First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do followi
 1. Read ATQA (Read Continuous FIFO from 0x1F to 0x1F+1(0x1F/0x7F)) `[ 0x7F r:2 ]`
 1. Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
 1. Read RSSI levels and oscillator status(0x0F/0x4F) `[ 0x4F r ]`
-1. Wait 20ms to receive all data `%:20`
+1. Wait 20ms `%:20`
 1. Send Raw AntiColl(0x93 0x20) `[ 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20 ]`
 1. Wait 5ms `%:5`
 1. Read/Clear IRQ Status(0x0C=>0x6C)+dummy read `[ 0x6C r:2 ]`
