@@ -18,7 +18,7 @@
   * [SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide)
   * [I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
   * [UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
-  * [`NFC/HydraNFC guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide)
+  * [NFC/HydraNFC guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide)
   * [Tutorial HydraNFC](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
     * [Init GPIO/SPI](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize-gpio--spi-to-communicate-with-trf7970a)
     * [Read ISO15693 Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize--read-iso15693vicinity-tag)
