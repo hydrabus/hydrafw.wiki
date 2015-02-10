@@ -1,0 +1,192 @@
+All the following commands shall be executed with HydraFW_v0.4-beta-56 or more with an HydraBus and an HydraNFC(which include TRF7970A chipset) plugged on top of HydraBus and using a terminal (on Virtual Serial COM port) like putty.
+
+# Initialize GPIO & SPI to communicate with TRF7970A
+This step is mandatory to communicate with TRF7970A and later read Tag.
+
+###Configure NFC/TRF7970A in SPI mode with Chip Select
+ * TRF7970A IO0 / HydraBus PA3 (To set to "0" for SPI) 
+ * TRF7970A IO1 / HydraBus PA2 (To set to "1" for SPI)
+ * TRF7970A IO0 / HydraBus PC0 (To set to "1" for SPI)
+ * TRF7970A NSS / HydraBus PC1 (To set to "1" for SPI)
+ * TRF7970A EN / HydraBus PB11
+   * Set to "0" wait 2ms or more then set to "1"(To set to "0" for SPI)
+ * Read all GPIO states
+```
+gpio pa3 mode out off
+gpio pa2 mode out on
+gpio pc0 mode out on
+gpio pc1 mode out on
+gpio pb11 mode out off
+
+gpio pb11 mode out on
+gpio pa2-3 pc0-1 pb11 r
+```
+If all GPIOs are set correctly, last command result shall be:
+```
+PA2     1
+PA3     0
+PB11    1
+PC0     1
+PC1     1
+```
+
+###Configure HydraBus SPI2 to communicate with TRF7970A
+```
+spi device 2 frequency 1.31mhz polarity 0 phase 1
+```
+
+* Trf797xInitialSettings (check TRF7970A is alive)
+```
+[ 0x83 0x83 ] % [ 0x80 0x80 ] %
+[ 0x49 r ]
+```
+Last command(`[ 0x49 r ]`) shall return
+```
+/CS ENABLED
+WRITE: 0x49
+READ: 0x91
+/CS DISABLED
+```
+
+# Initialize & read ISO15693/Vicinity Tag
+First move an ISO15693/Vicinity Tag on the TRF7970A Antenna then do following steps.
+
+### Initialize the chipset in ISO15693
+1. Reset & Wait 1ms
+`[ 0x83 ] %`
+1. Write & Read Modulator and SYS_CLK Control Register (0x09) (13.56Mhz SYS_CLK and default Clock 13.56Mhz))
+`[ 0x09 0x31 ] [ 0x49 r ]`
+1. Configure Mode ISO Control Register (0x01) to 0x02 (ISO15693 high bit rate, one subcarrier, 1 out of 4)
+`[ 0x01 0x02 ]`
+1. Turn RF ON (Chip Status Control Register (0x00))
+`[ 0x40 r ] [ 0x00 0x20 ] [ 0x40 r ]`
+
+### Read UID of ISO15693/Vicinity Tag
+1. Send Inventory(0x26 0x01 0x00) `[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ]`
+1. Wait 3ms after send inventory `%:3`
+1. Read/Clear IRQ Status(0x0C=>0x6C)+dummy read `[ 0x6C r:2 ]`
+1. Wait 10ms to receive all data `%:10`
+1. Read FIFO Status Register(0x1C/0x5C) `[ 0x5C r ]`
+1. Read UID (Read Continuous FIFO from 0x1F to 0x1F+0x0A(0x1F/0x7F)) `[ 0x7F r:10 ]`
+  * UID is only 8 bytes (2 bytes at start are 0x00 0x00) and shall be read from right to left
+1. Read/Clear IRQ Status(0x0C=>0x6C)+dummy read `[ 0x6C r:2 ]`
+1. Read FIFO Status Register(0x1C/0x5C) `[ 0x5C r ]`
+1. Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
+1. Read RSSI levels and oscillator status(0x0F/0x4F) `[ 0x4F r ]`
+
+###**All commands:**
+**Initialize chipset in ISO15693**
+```
+[ 0x83 ] % [ 0x09 0x31 ] [ 0x49 r ]
+[ 0x01 0x02 ] [ 0x40 r ] [ 0x00 0x20 ] [ 0x40 r ]
+```
+**Read UID of ISO15693/Vicinity Tag**
+```
+[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ] %:3 [ 0x6C r:2 0x6C r:2 ] %:10 [ 0x5C r ] [ 0x7F r:10 ] %:10
+[ 0x6C r:2 ] [ 0x5C r ] [ 0x8F ] [ 0x4F r ]
+```
+If you want to read the Tag UID multiple times you can repeat only the step "Read UID of ISO15693/Vicinity Tag".
+
+# Initialize & read ISO14443A/Mifare Tag
+First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do following steps.
+
+### Initialize the chipset in ISO14443A (Mifare One)
+1. Reset & Wait 1ms `[0x83] %`
+1. Write & Read Modulator and SYS_CLK Control Register(0x09) (13.56Mhz SYS_CLK and default Clock 13.56Mhz))
+`[0x09 0x31] [0x49 r]`
+1. Configure & Read Mode ISO Control Register (0x01) to 0x88 (ISO14443A RX bit rate, 106 kbps) and no RX CRC (CRC is not present in the response)) `[0x01 0x88] [0x41 r]`
+1. Turn RF ON and Read It `[0x00 0x20] [0x40 r]`
+
+### Read UID (REQA & WUPA command (Anticollision))
+1. Disable CRC Calc `[0x01 0x88]`
+1. Send Raw REQA(0x26) no CRC `[ 0x8F 0x90 0x3D 0x00 0x0F 0x26 ]`
+1. Wait 10ms to receive all data `%:10`
+1. Read/Clear IRQ Status(0x0C=>0x6C) + dummy read `[ 0x6C r:2 ]`
+1. Read FIFO Status Register(0x1C/0x5C) `[0x5C r]`
+1. Read ATQA (Read Continuous FIFO from 0x1F to 0x1F+1(0x1F/0x7F)) `[ 0x7F r:2 ]`
+1. Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
+1. Read RSSI levels and oscillator status(0x0F/0x4F) `[ 0x4F r ]`
+1. Wait 20ms to receive all data `%:20`
+1. Send Raw AntiColl(0x93 0x20) `[ 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20 ]`
+1. Wait 5ms `%:5`
+1. Read/Clear IRQ Status(0x0C=>0x6C)+dummy read `[ 0x6C r:2 ]`
+1. Read FIFO Status Register(0x1C/0x5C) `[ 0x5C r ]`
+1. Read UID (Read Continuous FIFO from 0x1F to 0x1F+0x05(0x1F/0x7F) `[ 0x7F r:5 ]`
+  * UID is only 4 bytes and last byte is BCC
+1. Wait 10ms `%:10`
+1. Read/Clear IRQ Status(0x0C=>0x6C)+dummy read `[ 0x6C r:2 ]`
+1. Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
+1. Read RSSI levels and oscillator status(0x0F/0x4F) `[ 0x4F r ]`
+
+###**All commands:**
+**Initialize the chipset in ISO14443A (Mifare One)**
+```
+[ 0x83 ] % [ 0x09 0x31 ] [ 0x49 r ]
+```
+**Read UID (REQA & WUPA command (Anticollision))**
+```
+[ 0x01 0x88 ] [ 0x41 r ] [ 0x00 0x20 ] [ 0x40 r ]
+[ 0x01 0x88 ] [ 0x8F 0x90 0x3D 0x00 0x0F 0x26 ] %:10 [ 0x6C r:2 ] [ 0x5C r ] [ 0x7F r:2 ]
+[ 0x8F ] [ 0x4F r ] %:20 [ 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20 ] %:5 [ 0x6C r:2 ]
+[ 0x5C r ] [ 0x7F r:5 ] %:10 [ 0x6C r:2 ] [ 0x8F ] [ 0x4F r ]
+```
+If you want to read the Tag UID multiple times you shall repeat "All commands" because the Anticollision is not fully terminated in this example.
+
+# TRF7970A commands (SLOS743K – August 2011 – revised April 2014 )
+See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) "Table 6-11 Address and Command Word Bit Distribution" for more details.
+
+| Bit | Description             | Bit Function        | Address | Command |
+|-----|-------------------------|---------------------|---------|---------|
+| B7  | Command control bit     | 0=address 1=command | 0       | 1       |
+| B6  | Read/Write              | 0=write 1=read      | R/W     | 0       |
+| B5  | Continuous address mode | 1=Continuous mode   | R/W     | 0       |
+| B4  | Address/Command bit 4   |                     | Adr 4   | Cmd 4   |
+| B3  | Address/Command bit 3   |                     | Adr 3   | Cmd 3   |
+| B2  | Address/Command bit 2   |                     | Adr 2   | Cmd 2   |
+| B1  | Address/Command bit 1   |                     | Adr 1   | Cmd 1   |
+| B0  | Address/Command bit 0   |                     | Adr 0   | Cmd 0   |
+
+## Example commands:
+* SpiDirectCommand:
+ * 1stByte = ((0x80 | CommandCode)) & 0x9f
+* Software Initialization (0x03): 1stByte = 0x83 `[ 0x83 ]`
+* Reset 0x09 (Reset FIFO): `[ 0x89 ]`
+
+***
+
+* SpiReadSingle (Read Register Addr):
+  * RegisterAddr=0x1A (TestRegister R/W)
+  * 1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A
+* SpiWriteSingle (Write Register Addr): 
+ * RegisterAddr=0x1A (TestRegister R/W)
+ * 1stByte = AddressCommand (0x1F&RegisterAddr) = 0x1A
+
+***
+
+* Read Register 0x1A: `[ 0x5A r ]`
+* Write Register 0x1A with value 0x12:
+ * 1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A
+ * `[ 0x1A 0x12 ]`
+* Read Register 0x1B: `[ 0x5B r ]`
+* Write Register 0x1B with value 0x13:
+1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A `[ 0x1B 0x13 ]`
+* Read Chip Status Control Register (0x00)(Default Value 0x01): `[ 0x40 r ]`
+* Read ISO Control Register (0x01)(Default Value 0x02): `[ 0x41 r ]`
+* Read Modulator and SYS_CLK Control Register (0x09): `[ 0x49 r ]`
+* Write Modulator and SYS_CLK Control Register (0x09) (13.56Mhz SYS_CLK and default Clock 13.56Mhz)): `[ 0x09 0x31 ]`
+* Read Regulator and I/O Control Register (0x0B): `[ 0x4B r ]`
+* Write Regulator and I/O Control Register (0x0B): `[ 0x0B 0x00 ]`
+* Read FIFO Status Register (0x1C): `[ 0x5C r ]`
+* RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
+* Continuous Read and Clear IRQ Status (0x0C) (required a dummy read) `[ 0x6C r:2 ]`
+* Continuous Read from Addr 0x00 to addr 0x05: `[ 0x60 r:6 ]`
+* Continuous Read from Fifo Addr 0x1F: `[ 0x7F r:9 ]`
+* Send Data in Fifo:
+`[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ]`
+ * 0x8F = Reset FIFO
+ * 0x91 = Send With CRC
+ * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
+ * 0x00 0x30 = Number of Bytes to be sent (0x30 = 3bytes @0x1D & 0x1E)
+ * 0x26 = Request Flags (FIFO TX 1st Data @0x1F)
+ * 0x01 = Inventory Command (FIFO TX 2nd Data @0x20)
+ * 0x00 = Mask (FIFO TX 3rd Data @0x21)
