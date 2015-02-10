@@ -1,4 +1,4 @@
-All the following commands shall be executed with HydraFW_v0.4-beta-56 or more with an HydraBus and an HydraNFC(which include TRF7970A chipset) plugged on top of HydraBus and using a terminal (on Virtual Serial COM port) like putty.
+All the following commands shall be executed with [firmware HydraFW_v0.4-beta-56 or more](https://github.com/bvernoux/hydrafw/releases) with an HydraBus and an HydraNFC(which include TRF7970A chipset) plugged on top of HydraBus and using a terminal (on Virtual Serial COM port) like putty.
 
 # Initialize GPIO & SPI to communicate with TRF7970A
 This step is mandatory to communicate with TRF7970A and later read Tag.
