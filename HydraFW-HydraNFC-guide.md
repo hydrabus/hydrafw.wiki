@@ -1,5 +1,3 @@
-Work In Progress ...
-
 **HydraNFC must be plugged on the front side of HydraBus! (PowerOff the HydraBus before to plug HydraNFC)**
 
 ###Launch NFC sniffer from console
