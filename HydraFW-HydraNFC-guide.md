@@ -1,6 +1,6 @@
 **HydraNFC must be plugged on the front side of HydraBus! (PowerOff the HydraBus before to plug HydraNFC)**
 
-This guide is updated towards firmware release [HydraFW_v0.5](https://github.com/bvernoux/hydrafw/releases/tag/v0.5-beta)
+This guide is updated towards firmware [release HydraFW v0.5 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.5-beta): **HydraFW (HydraBus) v0.5-beta-0-gc0bc1f0 2015-02-11**
 
 #Read UID Mifare NFC
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
