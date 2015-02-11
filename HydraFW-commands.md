@@ -5,7 +5,7 @@ I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(fi
 * For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
-Those commands are updated towards firmware [release HydraFW v0.4 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta): **HydraFW (HydraBus) v0.4-beta 86abbd5 2014-12-19** 
+Those commands are updated towards firmware [release HydraFW v0.5 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.5-beta): **HydraFW (HydraBus) v0.5-beta-0-gc0bc1f0 2015-02-11** 
 
 ##HydraFW (HydraBus/HydraNFC) supported commands
 
@@ -22,8 +22,11 @@ Note:
     history        Command history
     clear          Clear screen
     show           Show information
+    logging        Turn logging on or off
     sd             SD card management
     adc            Read analog values
+    dac            Write analog values
+    pwm            Write PWM
     gpio           Get or set GPIO pins
     spi            SPI mode
     i2c            I2C mode
@@ -48,60 +51,63 @@ Note:
 
 ###ADC commands
     > help adc
-    Read analog values
-    adc1           ADC1 (PA1)
-    tempsensor     Temperature sensor
-    vrefint        Internal reference voltage
-    vbat           VBAT voltage
-    samples        Number of samples
-    period         Delay between samples (msec)
-    continuous     Read continuously
+    Usage: adc <adc1/tempsensor/vrefint/vbat> [period (nb ms)] [samples (nb sample)/continuous]
+       adc1           ADC1 (PA1)
+       tempsensor     Temperature sensor
+       vrefint        Internal reference voltage
+       vbat           VBAT voltage
+       period         Delay between samples (msec)
+       samples        Number of samples
+       continuous     Read continuously
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
 
 ###GPIO commands
     > help gpio
-    Get or set GPIO pins
-    <string>       One or more GPIO pins (PA0-15, PB0-11, PC0-15, PA* ...)
-    mode           Configure as input, output or open drain
-    pull           GPIO pull up, down or floating
-    period         Delay between reads, in milliseconds
-    continuous     Read continuously
-    on             Set GPIO pin
-    off            Clear GPIO pin
-    read           Read GPIO values
+    Configuration: gpio <PA0-15, PB0-11, PC0-15, PA*> <mode (in/out/open-drain)> [pull (up/down/floating)]
+    Interaction: gpio <PA0-15, PB0-11, PC0-15, PA*> [period (nb ms)] <read/continuous> or <on/off>
+       <string>       One or more GPIO pins (PA0-15, PB0-11, PC0-15, PA* ...)
+       mode           Mode (in/out/open-drain)
+       pull           GPIO pull (up/down/floating)
+       period         Delay between reads, in milliseconds
+       read           Read GPIO values
+       continuous     Read continuously
+       on             Set GPIO pin
+       off            Clear GPIO pin
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
 
 ###Protocol SPI commands
     > help spi
-    SPI mode
-    device         SPI device (1 or 2)
-    pull           GPIO pull
-    mode           Master or slave mode
-    frequency      Read/write frequency
-    polarity       Clock polarity (0 or 1)
-    phase          Clock phase (0 or 1)
-    msb-first      Send/receive MSB first
-    lsb-first      Send/receive LSB first
+    Configuration: spi [device (1/2)] [pull (up/down/floating)] [mode (master/slave)] [frequency (value hz/khz/mhz)] [polarity 0/1] [phase 0/1] [msb-first/lsb-first]
+    Interaction: [cs-on/cs-off] <read/write (value:repeat)> [exit]
+       device         SPI device (1/2)
+       pull           GPIO pull (up/down/floating)
+       mode           Mode (master/slave)
+       frequency      Bus frequency
+       polarity       Clock polarity (0/1)
+       phase          Clock phase (0/1)
+       msb-first      Send/receive MSB first
+       lsb-first      Send/receive LSB first
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
 ###Protocol I2C commands
     > help i2c
-    I2C mode
-    pull           GPIO pull
-    frequency      Read/write frequency
+    Configuration: i2c [pull (up/down/floating)] [frequency (value hz/khz/mhz)]
+    Interaction: [<start>] [<stop>] <read/write (value:repeat)>
+    pull           GPIO pull (up/down/floating)
+    frequency      Bus frequency
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 ###Protocol UART commands
     > help uart
     UART mode
-    device         UART device (1 or 2)
-    speed          Bitrate
+    device         UART device (1/2)
+    speed          Bus bitrate
     parity         Parity (none/even/odd)
-    stop-bits      Stop bits (1 or 2)
+    stop-bits      Stop bits (1/2)
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
