@@ -2,7 +2,7 @@ Welcome to the HydraBus/HydraFW wiki !
 
 The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https://github.com/bvernoux/hydrafw) are used as an open source multi-tool for anyone interested in learning/developping/debugging/hacking basic or advanced embedded hardware.
 
-* For NFC support you can plug on top of HydraBus an optional open source hardware shield [HydraNFC](https://github.com/bvernoux/hydranfc) for more details on HydraNFC see http://hydrabus.com/
+* For NFC support you can plug on top of HydraBus an optional open source hardware shield [HydraNFC](https://github.com/bvernoux/hydranfc) for more details on HydraNFC see http://hydrabus.com/hydranfc-1-0-specifications/
 
 * For project status and information about HydraBus, visit the main HydraBus page at https://github.com/bvernoux/hydrabus or on official web site http://hydrabus.com
 
