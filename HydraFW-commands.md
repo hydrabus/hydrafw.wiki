@@ -37,6 +37,7 @@ Note:
 ###SD Card commands
     > help sd
     SD card management
+    show           Show SD information
     mount          Mount SD card
     umount         Unmount SD card
     erase          Erase and reformat SD card
