@@ -96,18 +96,19 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
     > help i2c
     Configuration: i2c [pull (up/down/floating)] [frequency (value hz/khz/mhz)]
     Interaction: [<start>] [<stop>] <read/write (value:repeat)>
-    pull           GPIO pull (up/down/floating)
-    frequency      Bus frequency
+       pull           GPIO pull (up/down/floating)
+       frequency      Bus frequency
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 ###Protocol UART commands
     > help uart
-    UART mode
-    device         UART device (1/2)
-    speed          Bus bitrate
-    parity         Parity (none/even/odd)
-    stop-bits      Stop bits (1/2)
+    Configuration: uart [device (1/2)> [speed (value in bauds)] [parity (none/even/odd)] [stop-bits (1/2)]
+    Interaction: <read/write (value:repeat)>
+       device         UART device (1/2)
+       speed          Bus bitrate
+       parity         Parity (none/even/odd)
+       stop-bits      Stop bits (1/2)
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
