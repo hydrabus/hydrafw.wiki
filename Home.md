@@ -19,7 +19,7 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 |0x1d50|0x60a7|HydraBus (hydrafw)|
 
 Thanks to Harald Welte and OpenMoko USB Products ID http://wiki.openmoko.org/wiki/USB_Product_IDs
-Those IDs are not implemented in actual HydraFW v0.4 and are planned for v0.5 (bootloader will come later).
+HydraBus (hydrafw) is implemented since HydraFW v0.5 Beta(bootloader will come later).
 
 ## How to Help
 
