@@ -11,7 +11,7 @@ Maximum voltage: 5.5volts (5volt safe)
 I2C is a common 2-wire bus for low speed interfaces.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.4 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.4-beta): **HydraFW (HydraBus) v0.4-beta 86abbd5 2014-12-19** 
+This guide is updated towards firmware [release HydraFW v0.5 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.5-beta): **HydraFW (HydraBus) v0.5-beta-0-gc0bc1f0 2015-02-11**
 
 ##Protocol configuration syntax description:
 
@@ -22,13 +22,15 @@ This guide is updated towards firmware [release HydraFW v0.4 Beta](https://githu
 - `frequency` with frequency value (support `khz`, `mhz` suffix or no suffix)
     - Frequencies available: `50khz`, `100khz`, `400khz`, `1mhz`
 
+- `scan` search I2C device(s) from address 0x01 to address 0x77
+
 - `exit` to exit I2C mode
 
 ```
 Note default value: 
 > i2c
 GPIO resistor: pull-up
-Frequency: 100.00khz (50.00khz, 400.00khz, 1000.00khz)
+Frequency: 100khz (50khz, 400khz, 1mhz)
 ```
 
 ###Configuration options:
@@ -46,11 +48,11 @@ SDA: PB7
 ```
 > i2c
 GPIO resistor: pull-up
-Frequency: 100.00khz (50.00khz, 400.00khz, 1000.00khz)
+Frequency: 100khz (50khz, 400khz, 1mhz)
 
 i2c1> frequency 400khz show
 GPIO resistor: pull-up
-Frequency: 400.00khz (50.00khz, 100.00khz, 1000.00khz)
+Frequency: 400khz (50khz, 100khz, 1mhz)
 ```
 
 ##Protocol interaction syntax description:
