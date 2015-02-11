@@ -3,9 +3,10 @@ The first place to look for open tasks that you can help with is the Issues List
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel #hydrabus), then email.
 
-###TODO v0.5:
-- Use Openmoko VID/PID for hydrafw:
-    - Implement for USB1 & USB2: USB Composite with USB CDC(for terminal)
+###TODO v0.6:
+- Implement new USB stack based on ST USB Host/Device
+   - Implement for USB1: USB Composite with USB CDC(for terminal) + Raw Bulk IN/OUT
+   - Implement for USB2: USB Composite with USB CDC(for terminal) + Raw Bulk IN/OUT + MassStorage (SD card)
 
 ###TODO
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
