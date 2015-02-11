@@ -46,7 +46,7 @@ Note: SPI parameters have been reset to default values.
 Device: SPI1
 GPIO resistor: floating
 Mode: master
-Frequency: 320.00khz (650.00khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21.00mhz, 42.00mhz)
+Frequency: 320khz (650khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz, 42mhz)
 Polarity: 0
 Phase: 0
 Bit order: MSB first
@@ -57,7 +57,7 @@ Note: SPI parameters have been reset to default values.
 Device: SPI2
 GPIO resistor: floating
 Mode: master
-Frequency: 160.00khz (320.00khz, 650.00khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21.00mhz)
+Frequency: 160khz (320khz, 650khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz)
 Polarity: 0
 Phase: 0
 Bit order: MSB first
@@ -89,7 +89,7 @@ Note: SPI parameters have been reset to default values.
 Device: SPI1
 GPIO resistor: floating
 Mode: master
-Frequency: 320.00khz (650.00khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21.00mhz, 42.00mhz)
+Frequency: 320khz (650khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz, 42mhz)
 Polarity: 0
 Phase: 0
 Bit order: MSB first
@@ -98,7 +98,7 @@ spi1> pull down frequency 650khz show
 Device: SPI1
 GPIO resistor: pull-down
 Mode: master
-Frequency: 650.00khz (320.00khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21.00mhz, 42.00mhz)
+Frequency: 650khz (320khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz, 42mhz)
 Polarity: 0
 Phase: 0
 Bit order: MSB first
