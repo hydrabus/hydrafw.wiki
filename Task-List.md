@@ -4,9 +4,21 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first (freenode channel #hydrabus), then email.
 
 ###TODO v0.6:
-- Implement new USB stack based on ST USB Host/Device
-   - Implement for USB1: USB Composite with USB CDC(for terminal) + Raw Bulk IN/OUT
-   - Implement for USB2: USB Composite with USB CDC(for terminal) + Raw Bulk IN/OUT + MassStorage (SD card)
+- Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
+   - Implement for USB1, USB Composite with:
+     - USB CDC(for terminal)
+     - Raw Bulk IN/OUT(used for binary mode)
+   - Implement for USB2, USB Composite with:
+     - USB CDC(for terminal)
+     - Raw Bulk IN/OUT(used for binary mode)
+     - Mass Storage (using microSD card)
+   - Implement Ctrl-C Abort which work like UBTN press to stop waiting.
+- Implement new SD card driver(replace the one from chibios) based on [STM32Cube HAL](http://www.st.com/web/en/catalog/tools/PF259243)
+   - Implement detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz).
+   - Check possibility to avoid IRQ and use DMA for microSD access in order to use microSD to read/write during real-time task (SPI/UART/I2C sniffer, read ADC, read GPIO, NFC sniffer/log...)
+- Add binary mode:
+   - In Firmware for USB1 and USB2(using Raw Bulk IN/OUT dedicated to binary mode) supporting SPI, I2C, UART.
+   - In Host tools(Windows/Linux...) to communicate with binary mode SPI, I2C, UART.
 
 ###TODO
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
@@ -16,15 +28,8 @@ Try IRC first (freenode channel #hydrabus), then email.
   - bootloader idea:
     - Firmware flash option (if for example keep UBTN pressed during power ON)
     - Could also read a configuration file from SDcard(if present) and boot a custom fw from SDcard(execution in SRAM).
-- Implement Ctrl-C Abort which work like UBTN press to stop waiting.
 - SD commands:
   - New feature: Replay some terminal commands from a specified sd file, command name TBD
-- SD driver:
-  - Implement correct detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz) => To be done in chibios driver or use stm32cube sdcard driver which have such feature.
-- Extension using EEPROM for detection:
-  - Implement support of EEPROM extension detection with same hw & content as Beagle bone defined here
-https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
-- Add binary mode for SPI, I2C, UART on USB2 (dedicated to binary mode)
 - All modes:
   - Use freeform string as byte sequence, instead of freeform integers
 - i2c:
@@ -54,6 +59,10 @@ https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md
 - Protection/Debug features(for developer):
   - Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
   - Implement advanced stack overflow/underflow protection using M4F MPU
+
+###Hardware Extension/Shield
+- Extension using EEPROM:
+  - Implement support of EEPROM extension detection with same hw & content as Beagle bone defined [here](https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md)
 
 ###Development Environment:
 - Tutorial for EmBlocks to load project and debug it (Windows only)
