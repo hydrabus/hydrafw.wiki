@@ -24,10 +24,6 @@ Try IRC first (freenode channel #hydrabus), then email.
 - Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - Add Offset and Frequency parameter for waveforms.
-- Add official OpenMoko USB ID => HydraBus USB VID/PID see https://github.com/bvernoux/hydrafw/wiki
-  - bootloader idea:
-    - Firmware flash option (if for example keep UBTN pressed during power ON)
-    - Could also read a configuration file from SDcard(if present) and boot a custom fw from SDcard(execution in SRAM).
 - SD commands:
   - New feature: Replay some terminal commands from a specified sd file, command name TBD
 - All modes:
@@ -55,6 +51,11 @@ Try IRC first (freenode channel #hydrabus), then email.
   - SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - I2C for non intrusive sniffer for SDA line (with support of /CS)
   - Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
+
+- Bootloader idea [using official OpenMoko USB ID](https://github.com/bvernoux/hydrafw/wiki):
+  - USB DFU boot like implemented in actual firmware by keeping UBTN pressed during power ON.
+  - Read a configuration file from SDcard(if present) and boot a custom firmware from SDcard(execution in SRAM).
+  - other idea TBD.
 
 - Protection/Debug features(for developer):
   - Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
