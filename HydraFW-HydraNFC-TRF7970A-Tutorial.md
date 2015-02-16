@@ -87,7 +87,7 @@ First move an ISO15693/Vicinity Tag on the TRF7970A Antenna then do following st
 [ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ] %:3 [ 0x6C r:2 0x6C r:2 ] %:10 [ 0x5C r ] [ 0x7F r:10 ] %:10
 [ 0x6C r:2 ] [ 0x5C r ] [ 0x8F ] [ 0x4F r ]
 ```
-If you want to read the Tag UID multiple times you can repeat only the step "Read UID of ISO15693/Vicinity Tag".
+If you want to read the Tag UID multiple times you can repeat only the step "Read UID of ISO15693 Tag".
 
 For more details on ISO15693 (especially Inventory, Read/Write block ...) see [ISO/IEC FCD 15693-3](http://en.wikipedia.org/wiki/ISO/IEC_15693)
 
