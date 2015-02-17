@@ -106,6 +106,40 @@ uart1> 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4
 WRITE: 0xFF 0x00 0x01 0x80 0x55 0xAA 0xFF 0x11 0x11 0x11 0x11
 ```
 
+##UART baudrate and error
+
+Example of baudrates and related error:
+
+|baudrate      |1,000,000|
+|--------------|---------|
+|Error %       |0.000  |
+	
+|baudrate      |460,800|
+|--------------|-------|
+|Final baudrate|461538 |
+|Error %       |0.160  |
+	
+|baudrate      |250,000|
+|--------------|-------|
+|Error %       |0.000  |
+	
+|baudrate      |230,400|
+|--------------|-------|
+|Final baudrate|230452 |
+|Error %       |0.023  |
+	
+|baudrate      |115,200|
+|--------------|-------|
+|Final baudrate|115226 |
+|Error %       |0.023  |
+
+|baudrate      |57,600|
+|--------------|------|
+|Final baudrate|57,613|
+|Error %       |0.023  |
+
+baudrate from 38,400 to 640 bauds 0% error
+
 ##Additional informations about UART
 
 For more details on UARTprotocol see:
