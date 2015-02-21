@@ -157,6 +157,10 @@ READ: 0x7E
 /CS DISABLED
 ```
 
+* UID: In this example line `READ: 0x00 0x00 0x6A 0x15 0x3A 0x18 0x00 0x00 0x07 0xE0` corresponds to NFC Tag ID to be read from right 0xE0 to left, up to 0x6A, the first 2 bytes 0x00 0x00 are not used.
+* The last data line `READ: 0x7E` correspond to RSSI levels.
+  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description?search=RSSI#SLOS7438025
+
 # Initialize & read ISO14443A/Mifare Tag
 First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do following steps.
 
@@ -199,9 +203,6 @@ First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do followi
 [ 0x5C r ] [ 0x7F r:5 ] [ 0x6C r:2 ] [ 0x8F ] [ 0x4F r ]
 ```
 If you want to read the Tag UID multiple times you shall repeat "All commands" because the Anticollision is not fully terminated in this example.
-
-BCC calculated as exclusive-or over the 4 previous bytes which is wrong this example)
-The last data READ: 0x7F correspond to RSSI levels.
 
 For more details on ISO14443 (especially Initialization and anticollision) see [ISO/IEC FCD 14443-3](http://en.wikipedia.org/wiki/ISO/IEC_14443)
 
@@ -289,6 +290,13 @@ WRITE: 0x4F
 READ: 0x7F
 /CS DISABLED
 ```
+
+* UID: In this example line `READ: 0xCD 0x81 0x5F 0x76 0x65` corresponds to NFC Tag ID (4Bytes)+BCC
+* BCC is calculated as exclusive-or over the 4 previous bytes.
+ * In this example line `READ: 0xCD 0x81 0x5F 0x76 0x65`
+ * 0xCD **xor** 0x81 **xor** 0x5F **xor** 0x76 = 0x65 (BCC) so UID is correct
+* The last data line `READ: 0x7F` correspond to RSSI levels.
+  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description?search=RSSI#SLOS7438025
 
 # TRF7970A commands (SLOS743K – August 2011 – revised April 2014 )
 See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) "Table 6-11 Address and Command Word Bit Distribution" for more details.
