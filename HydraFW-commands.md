@@ -9,12 +9,10 @@ Those commands are updated towards firmware [release HydraFW v0.5 Beta](https://
 
 ##HydraFW (HydraBus/HydraNFC) supported commands
 
-```
 Note:
 * All commands shall be separated by a space.
 * During a blocking read or write which wait for data(for example Slave mode),
-  you can abort the wait by pressing HydraBus UBTN.
-```
+  you can abort the wait by pressing HydraBus `UBTN` button.
 
 ##All Commands
     > help
