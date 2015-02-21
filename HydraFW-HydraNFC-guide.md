@@ -51,5 +51,9 @@ To stop a `scan continuous` just press `UBTN`.
    * When you have sniffed enough data stop it by pressing & releasing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
 
 4) Read/Analyze sniffed data:
-   * Power Off the board extract the microSD and read it with your computer/tablet...
+   * With PC microSD reader:
+     * Power Off the board extract the microSD and read it with your computer/tablet...
+   * With HydraBus:
+     * Connect HydraBus to PC and start VT100 Terminal(like putty) using USB Serial COM and use [sd commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands#sd-card-commands) (sd ls, sd cat myfile.txt ...)
+
    * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
