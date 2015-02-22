@@ -389,7 +389,7 @@ transmission, enable reader, and turn reader on or off).
 
 ### Send Data (multiple command):
 **ISO15693 Tag** 
-* Send Inventory(0x26 0x01 0x00)
+* Transmit Inventory(0x26 0x01 0x00)
  * `[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ]`
  * 0x8F = Reset FIFO
  * 0x91 = RX CRC (CRC is present in the response)
@@ -400,7 +400,7 @@ transmission, enable reader, and turn reader on or off).
  * 0x00 = Mask (FIFO TX 3rd Data @0x21)
 
 **ISO14443A/Mifare Tag**
-* Send Raw REQA(0x26)
+* Transmit Raw REQA(0x26)
  * `[ 0x8F 0x90 0x3D 0x00 0x0F 0x26 ]`
  * 0x8F = Reset FIFO
  * 0x90 = no RX CRC (CRC is not present in the response)
@@ -408,7 +408,7 @@ transmission, enable reader, and turn reader on or off).
  * 0x00 0x0F = Number of Byte to be sent (0x0F = Broken byte number of bits => 7bits)
  * 0x26 = REQA 7bits (FIFO TX 1st Data @0x1F)
 
-* Send Raw AntiColl(0x93 0x20)
+* Transmit Raw AntiColl(0x93 0x20)
  * `[ 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20 ]`
  * 0x8F = Reset FIFO
  * 0x90 = no RX CRC (CRC is not present in the response)
