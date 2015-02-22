@@ -329,13 +329,14 @@ The Command Mode is used to enter a command resulting in reader action (for exam
 transmission, enable reader, and turn reader on or off).
 
 ## Example commands:
-
-[Register Description](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7437224)
+[Direct Command description](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7435399)
 
 * SpiDirectCommand:
  * 1stByte = ((0x80 | CommandCode)) & 0x9f
 * Software Initialization (0x03): 1stByte = 0x83 `[ 0x83 ]`
 * Reset 0x09 (Reset FIFO): `[ 0x89 ]`
+
+[Register description](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7437224)
 
 ### Read/Write Test register 0x1A/0x1B
 
@@ -375,9 +376,6 @@ transmission, enable reader, and turn reader on or off).
 * Read Regulator and I/O Control Register (0x0B): `[ 0x4B r ]`
 * Write Regulator and I/O Control Register (0x0B): `[ 0x0B 0x00 ]`
 
-### Reset FIFO register (0x0F)
-* Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
-
 ### Read FIFO I/O register (0x1C)
 * Read FIFO Status register (0x1C): `[ 0x5C r ]`
 
@@ -399,3 +397,6 @@ transmission, enable reader, and turn reader on or off).
 
 ### Read RSSI levels and oscillator status register (0x0F)
 * Read RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
+
+### Reset FIFO direct command (0x0F)
+* Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
