@@ -329,12 +329,15 @@ The Command Mode is used to enter a command resulting in reader action (for exam
 transmission, enable reader, and turn reader on or off).
 
 ## Example commands:
+
+[Register Description](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7437224)
+
 * SpiDirectCommand:
  * 1stByte = ((0x80 | CommandCode)) & 0x9f
 * Software Initialization (0x03): 1stByte = 0x83 `[ 0x83 ]`
 * Reset 0x09 (Reset FIFO): `[ 0x89 ]`
 
-***
+### Read/Write Test register 0x1A/0x1B
 
 * SpiReadSingle (Read Register Addr):
   * RegisterAddr=0x1A (TestRegister R/W)
@@ -343,29 +346,49 @@ transmission, enable reader, and turn reader on or off).
  * RegisterAddr=0x1A (TestRegister R/W)
  * 1stByte = AddressCommand (0x1F&RegisterAddr) = 0x1A
 
-***
+* Read Test Register 0x1A: `[ 0x5A r ]`
+* Write Test Register 0x1A with value 0x12:
+  * 1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A
+  * `[ 0x1A 0x12 ]`
+* Read Test Register 0x1B: `[ 0x5B r ]`
+* Write Test Register 0x1B with value 0x13: 
+  * 1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A
+  * `[ 0x1B 0x13 ]`
 
-* Read Register 0x1A: `[ 0x5A r ]`
-* Write Register 0x1A with value 0x12:
- * 1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A
- * `[ 0x1A 0x12 ]`
-* Read Register 0x1B: `[ 0x5B r ]`
-* Write Register 0x1B with value 0x13:
-1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A `[ 0x1B 0x13 ]`
+### Read/Write Chip Status Control register (0x00)
 * Read Chip Status Control Register (0x00)(Default Value 0x01): `[ 0x40 r ]`
-* Turn RF ON (Chip Status Control Register (0x00)) `[ 0x40 r ] [ 0x00 0x20 ] [ 0x40 r ]`
-* Read ISO Control Register (0x01)(Default Value 0x02): `[ 0x41 r ]`
+* Turn RF ON (Chip Status Control Register (0x00)) `[ 0x00 0x20 ]`
+* Turn RF OFF (Chip Status Control Register (0x00)) `[ 0x00 0x00 ]`
+
+### Read/Write ISO Control register (0x01)
+* Read ISO Control register (0x01)(Default Value 0x02): `[ 0x41 r ]`
+* Write ISO Control register (0x01) to 0x02
+  * ISO15693 high bit rate, one subcarrier, 1 out of 4: `[ 0x01 0x02 ]`
+* Write ISO Control register (0x01) to 0x88
+  * ISO14443A RX bit rate, 106 kbps and no RX CRC: `[0x01 0x88]`
+
+### Read/Write Modulator and SYS_CLK control register (0x09)
 * Read Modulator and SYS_CLK Control Register (0x09): `[ 0x49 r ]`
 * Write Modulator and SYS_CLK Control Register (0x09) (13.56Mhz SYS_CLK and default Clock 13.56Mhz)): `[ 0x09 0x31 ]`
+
+### Read/Write Regulator and I/O control register (0x0B)
 * Read Regulator and I/O Control Register (0x0B): `[ 0x4B r ]`
 * Write Regulator and I/O Control Register (0x0B): `[ 0x0B 0x00 ]`
-* Read FIFO Status Register (0x1C): `[ 0x5C r ]`
-* Read RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
+
+### Reset FIFO register (0x0F)
+* Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
+
+### Read FIFO I/O register (0x1C)
+* Read FIFO Status register (0x1C): `[ 0x5C r ]`
+
+### Continuous Read
 * Continuous Read and Clear IRQ Status (0x0C) (required a dummy read) `[ 0x6C r:2 ]`
 * Continuous Read from Addr 0x00 to addr 0x05: `[ 0x60 r:6 ]`
 * Continuous Read from Fifo Addr 0x1F: `[ 0x7F r:9 ]`
-* Send Data in Fifo:
-`[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ]`
+
+### Send Data in Fifo:
+* ISO15693 Tag Send Inventory(0x26 0x01 0x00) 
+* `[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ]`
  * 0x8F = Reset FIFO
  * 0x91 = Send With CRC
  * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
@@ -373,3 +396,6 @@ transmission, enable reader, and turn reader on or off).
  * 0x26 = Request Flags (FIFO TX 1st Data @0x1F)
  * 0x01 = Inventory Command (FIFO TX 2nd Data @0x20)
  * 0x00 = Mask (FIFO TX 3rd Data @0x21)
+
+### Read RSSI levels and oscillator status register (0x0F)
+* Read RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
