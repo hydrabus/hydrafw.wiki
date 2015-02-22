@@ -379,12 +379,15 @@ transmission, enable reader, and turn reader on or off).
 ### Read FIFO I/O register (0x1C)
 * Read FIFO Status register (0x1C): `[ 0x5C r ]`
 
-### Continuous Read
+### Continuous Read register
 * Continuous Read and Clear IRQ Status (0x0C) (required a dummy read) `[ 0x6C r:2 ]`
 * Continuous Read from Addr 0x00 to addr 0x05: `[ 0x60 r:6 ]`
 * Continuous Read from Fifo Addr 0x1F: `[ 0x7F r:9 ]`
 
-### Send Data in Fifo:
+### Read RSSI levels and oscillator status register (0x0F)
+* Read RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
+
+### Send Data in Fifo (multiple direct command):
 * ISO15693 Tag Send Inventory(0x26 0x01 0x00) 
 * `[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ]`
  * 0x8F = Reset FIFO
@@ -394,9 +397,6 @@ transmission, enable reader, and turn reader on or off).
  * 0x26 = Request Flags (FIFO TX 1st Data @0x1F)
  * 0x01 = Inventory Command (FIFO TX 2nd Data @0x20)
  * 0x00 = Mask (FIFO TX 3rd Data @0x21)
-
-### Read RSSI levels and oscillator status register (0x0F)
-* Read RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
 
 ### Reset FIFO direct command (0x0F)
 * Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
