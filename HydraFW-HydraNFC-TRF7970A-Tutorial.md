@@ -159,7 +159,7 @@ READ: 0x7E
 
 * UID: In this example line `READ: 0x00 0x00 0x6A 0x15 0x3A 0x18 0x00 0x00 0x07 0xE0` corresponds to NFC Tag ID to be read from right 0xE0 to left, up to 0x6A, the first 2 bytes 0x00 0x00 are not used.
 * The last data line `READ: 0x7E` correspond to RSSI levels.
-  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description?search=RSSI#SLOS7438025
+  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7438025
 
 # Initialize & read ISO14443A/Mifare Tag
 First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do following steps.
@@ -296,10 +296,10 @@ READ: 0x7F
  * In this example line `READ: 0xCD 0x81 0x5F 0x76 0x65`
  * 0xCD **xor** 0x81 **xor** 0x5F **xor** 0x76 = 0x65 (BCC) so UID is correct
 * The last data line `READ: 0x7F` correspond to RSSI levels.
-  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description?search=RSSI#SLOS7438025
+  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7438025
 
 # TRF7970A commands (SLOS743K – August 2011 – revised April 2014 )
-See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) "Table 6-11 Address and Command Word Bit Distribution" for more details.
+See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) ["Table 6-11 Address and Command Word Bit Distribution"](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7438262) for more details.
 
 | Bit | Description             | Bit Function        | Address | Command |
 |-----|-------------------------|---------------------|---------|---------|
@@ -353,13 +353,14 @@ transmission, enable reader, and turn reader on or off).
 * Write Register 0x1B with value 0x13:
 1stByte = AddressCommand (0x40|RegisterAddr) | (0x5F&RegisterAddr) = 0x5A `[ 0x1B 0x13 ]`
 * Read Chip Status Control Register (0x00)(Default Value 0x01): `[ 0x40 r ]`
+* Turn RF ON (Chip Status Control Register (0x00)) `[ 0x40 r ] [ 0x00 0x20 ] [ 0x40 r ]`
 * Read ISO Control Register (0x01)(Default Value 0x02): `[ 0x41 r ]`
 * Read Modulator and SYS_CLK Control Register (0x09): `[ 0x49 r ]`
 * Write Modulator and SYS_CLK Control Register (0x09) (13.56Mhz SYS_CLK and default Clock 13.56Mhz)): `[ 0x09 0x31 ]`
 * Read Regulator and I/O Control Register (0x0B): `[ 0x4B r ]`
 * Write Regulator and I/O Control Register (0x0B): `[ 0x0B 0x00 ]`
 * Read FIFO Status Register (0x1C): `[ 0x5C r ]`
-* RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
+* Read RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
 * Continuous Read and Clear IRQ Status (0x0C) (required a dummy read) `[ 0x6C r:2 ]`
 * Continuous Read from Addr 0x00 to addr 0x05: `[ 0x60 r:6 ]`
 * Continuous Read from Fifo Addr 0x1F: `[ 0x7F r:9 ]`
