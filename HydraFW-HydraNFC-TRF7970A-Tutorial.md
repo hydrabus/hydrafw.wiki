@@ -402,7 +402,7 @@ transmission, enable reader, and turn reader on or off).
 * Send Raw REQA(0x26)
  * `[ 0x8F 0x90 0x3D 0x00 0x0F 0x26 ]`
  * 0x8F = Reset FIFO
- * 0x90 = no RX CRC (CRC is not present in the response))
+ * 0x90 = no RX CRC (CRC is not present in the response)
  * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
  * 0x00 0x0F = Number of Byte to be sent (0x0F = Broken byte number of bits => 7bits)
  * 0x26 = REQA 7bits (FIFO TX 1st Data @0x1F)
@@ -410,7 +410,7 @@ transmission, enable reader, and turn reader on or off).
 * Send Raw AntiColl(0x93 0x20)
  * `[ 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20 ]`
  * 0x8F = Reset FIFO
- * 0x90 = no RX CRC (CRC is not present in the response))
+ * 0x90 = no RX CRC (CRC is not present in the response)
  * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
  * 0x00 0x20 = Number of Bytes to be sent (0x20 = 2bytes @0x1D & 0x1E)
  * 0x93 0x20 = AntiColl (FIFO TX 1st & 2nd Data @0x1F,0x20)
