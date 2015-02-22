@@ -393,10 +393,27 @@ transmission, enable reader, and turn reader on or off).
  * 0x8F = Reset FIFO
  * 0x91 = Send With CRC
  * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
- * 0x00 0x30 = Number of Bytes to be sent (0x30 = 3bytes @0x1D & 0x1E)
+ * 0x00 0x30 = Number of Bytes to be sent (0x30 = 3bytes)
  * 0x26 = Request Flags (FIFO TX 1st Data @0x1F)
  * 0x01 = Inventory Command (FIFO TX 2nd Data @0x20)
  * 0x00 = Mask (FIFO TX 3rd Data @0x21)
+
+* ISO14443A/Mifare Tag
+* Send Raw REQA(0x26) no CRC
+* `[ 0x8F 0x90 0x3D 0x00 0x0F 0x26 ]`
+ * 0x8F = Reset FIFO
+ * 0x90 = Send Without CRC
+ * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
+ * 0x00 0x0F = Number of Bytes to be sent (0x0F = 7bits)
+ * 0x26 = REQA 7bits (FIFO TX 1st Data @0x1F)
+
+* Send Raw AntiColl(0x93 0x20)
+* `[ 0x8F 0x90 0x3D 0x00 0x20 0x93 0x20 ]`
+ * 0x8F = Reset FIFO
+ * 0x90 = Send Without CRC
+ * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
+ * 0x00 0x20 = Number of Bytes to be sent (0x20 = 2bytes @0x1D & 0x1E)
+ * 0x93 0x20 = AntiColl (FIFO TX 1st & 2nd Data @0x1F,0x20)
 
 ### Reset FIFO direct command (0x0F)
 * Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
