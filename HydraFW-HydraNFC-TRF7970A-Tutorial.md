@@ -414,6 +414,3 @@ transmission, enable reader, and turn reader on or off).
  * 0x3D = Write Continuous (Start at 0x1D => TX Length Byte1 & Byte2)
  * 0x00 0x20 = Number of Bytes to be sent (0x20 = 2bytes @0x1D & 0x1E)
  * 0x93 0x20 = AntiColl (FIFO TX 1st & 2nd Data @0x1F,0x20)
-
-### Reset FIFO direct command (0x0F)
-* Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
