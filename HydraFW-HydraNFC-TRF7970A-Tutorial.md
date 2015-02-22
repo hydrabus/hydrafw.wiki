@@ -387,7 +387,7 @@ transmission, enable reader, and turn reader on or off).
 ### Read RSSI levels and oscillator status register (0x0F)
 * Read RSSI levels and oscillator status (0x0F): `[ 0x4F r ]`
 
-### Send Data in Fifo (multiple direct command):
+### Send Data in Fifo (multiple command):
 * ISO15693 Tag Send Inventory(0x26 0x01 0x00) 
 * `[ 0x8F 0x91 0x3D 0x00 0x30 0x26 0x01 0x00 ]`
  * 0x8F = Reset FIFO
