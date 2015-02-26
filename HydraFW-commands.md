@@ -31,6 +31,22 @@ Note:
     uart           UART mode
     nfc            NFC mode
     debug          Debug mode
+ 
+###show command
+- `show system` Display system Info (MCU, Flash, Kernel, Compiler ...)
+- `show memory` Display chibios memory informations
+- `show threads` Display chibios thread informations
+- `show sd` Display SD card informations
+
+###logging command
+- Usage: `logging [sd <file>] <on/off>`
+
+Example logging all in/out text from terminal in SD card file test.txt in root dir:
+- Start logging:
+  - `logging sd test.txt on`
+
+- Stop logging:
+  - `logging off`
 
 ###SD Card commands
     > help sd
