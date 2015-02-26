@@ -40,7 +40,6 @@ Try IRC first (freenode channel #hydrabus), then email.
   - 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
   - Basic Scope up to 3.3V and up to 7.2MSPS/12bits
 - USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback)
-- Other commands as defined in BusPirate menu (with some extensions/new features) (depending on feedback)
 - Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - Sniffer:
   - real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
