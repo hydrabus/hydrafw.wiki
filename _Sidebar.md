@@ -14,7 +14,7 @@
   * [`ADC guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide)
   * [`DAC guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide)
   * [`PWM guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-PWM-guide)
-  * [`GPIO guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide)
+  * [GPIO guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide)
   * [SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide)
   * [I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
   * [UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
