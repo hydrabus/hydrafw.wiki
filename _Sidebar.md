@@ -11,7 +11,7 @@
     * [`show guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-native-show-guide)
     * [`logging guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-native-logging-guide)
     * [`sd guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-native-sd-guide)
-  * [`ADC guide WIP`](https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide)
+  * [ADC guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide)
   * [DAC guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide)
   * [PWM guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-PWM-guide)
   * [GPIO guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide)
