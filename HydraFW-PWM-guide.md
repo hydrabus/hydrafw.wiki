@@ -8,11 +8,10 @@ This guide is updated towards firmware [release HydraFW v0.5 Beta](https://githu
 
 ##PWM configuration syntax description:
 
-`Usage: pwm <frequency (1Hz to 42MHz)> [duty-cycle (0 to 100%)] [exit]`
+- `Usage: pwm <frequency (1Hz to 42MHz)> [duty-cycle (0 to 100%)] [exit]`
+- PWM1 is mapped on PB11 pin
 
 Syntax:
-- `help` PWM1 (PB11)
-
 - `frequency` PWM frequency in Hz <value 1Hz to 42MHz>
   - Returns real frequency depending on Hardware (for frequency >10KHz error increase)
 
