@@ -3,7 +3,6 @@
 ```
 Output: 0 to 3.3V
 Resolution: 12bits
-Speed: up to 1MSPS
 ```
 
 This guide is updated towards firmware [release HydraFW v0.5 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.5-beta): **HydraFW (HydraBus) v0.5-beta-0-gc0bc1f0 2015-02-11**
