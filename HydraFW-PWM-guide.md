@@ -13,7 +13,7 @@ This guide is updated towards firmware [release HydraFW v0.5 Beta](https://githu
 Syntax:
 - `help` PWM1 (PB11)
 
-- `frequency` PWM frequency <value 1Hz to 42MHz>
+- `frequency` PWM frequency in Hz <value 1Hz to 42MHz>
   - Returns real frequency depending on Hardware (for frequency >10KHz error increase)
 
 - `duty-cycle` Duty Cycle in % <value 0 to 100>
