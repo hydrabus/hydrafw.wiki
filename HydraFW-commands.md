@@ -61,6 +61,20 @@ Note:
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
 
+###DAC commands
+    > help dac
+    Usage: dac <dac1/dac2> <raw (0 to 4095)/volt (0 to 3.3V)/triangle/noise> [exit]
+       help           DAC1, DAC2 (12bits DAC 0 to 4095/3.3V)
+       dac1           DAC1 (PA4 used by ULED)
+       dac2           DAC2 (PA5)
+       raw            Raw value <0 to 4095>
+       volt           Volt <0 to 3.3v>
+       triangle       Triangle output (5Hz and amplitude 3.3V)
+       noise          Noise output (amplitude 3.3V)
+       exit           Exit DAC mode (reinit DAC1&2 pins to safe mode/in)
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide
+
 ###GPIO commands
     > help gpio
     Configuration: gpio <PA0-15, PB0-11, PC0-15, PA*> <mode (in/out/open-drain)> [pull (up/down/floating)]
