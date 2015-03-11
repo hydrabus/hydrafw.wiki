@@ -2,7 +2,7 @@
 * [Getting-Started-with-HydraBus](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus)
   * [Windows](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus#flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus#flash-and-use-hydrafw-on-linux)
-* How to Build/Flash/Use HydraFW
+* [How to Build/Flash/Use HydraFW](https://github.com/bvernoux/hydrafw#how-to-build-flash-and-use-hydrafw-on-windows)
   * [Windows](https://github.com/bvernoux/hydrafw#how-to-build-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/bvernoux/hydrafw#how-to-build-flash-and-use-hydrafw-on-linux-debianubuntu)
 * Hardware
