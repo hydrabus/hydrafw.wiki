@@ -6,7 +6,7 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 
 * For project status and information about HydraBus, visit the main HydraBus page at https://github.com/bvernoux/hydrabus or on official web site http://hydrabus.com
 
-* ChangeLog see https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md
+* For HydraFW native HydraBus/HydraNFC firmware changeLog see https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md
 
 ## User Documentation
 
