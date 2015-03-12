@@ -28,6 +28,21 @@ You can also define options for `scan` like `continuous` mode and its `period` (
 
 To stop a `scan continuous` just press `UBTN`.
 
+#Unique NFC sniffer design
+
+HydraNFC firmware (requires HydraBus) can sniff ISO14443A PICC and PCD both sides in real-time without any loss (with an ultra optimized synchronization, LUT and asm optimization and of course with the help of TI TRF7970A special raw mode with data sampled @3.39MHz using SPI slave with DMA circular buffer).
+
+The whole process take less than 1µs with code execution from flash memory (checked with oscilloscope worst case):
+
+1. NFC RX stream synchronization (by counting leading zero or reverse)
+1. Downsampling by 4 + filtering of raw data (32bits IN => 8bits OUT for 848KHz)
+1. Detection of protocol (Miller Modified/PCD or Manchester/PICC)
+1. Conversion of final decoded data PICC or PCD (8bits IN => 1bit OUT) in ASCII hex stored in SRAM with same syntax as proxmark.
+
+So there is room to decode/encode any protocol at up to 1MHz (when NFC is limited to 848KHz).
+
+Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to encode anything at 13.56MHz (limited by NFC) and define/create custom NFC encoder/decoder.
+
 #Launch NFC sniffer from console
 * Using console type `nfc sniff` + **Enter** (or pressing & releasing HydraNFC `K3 button` to start the sniffer, sniff ISO14443A)
 * Stop the sniffer by pressing & releasing HydraNFC `K4 button` 
