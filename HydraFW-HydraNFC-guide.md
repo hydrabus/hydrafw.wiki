@@ -35,9 +35,15 @@ HydraNFC firmware (requires HydraBus) can sniff ISO14443A PICC and PCD both side
 The whole process take less than 1µs with code execution from flash memory (checked with oscilloscope worst case):
 
 1. NFC RX stream synchronization (by counting leading zero or reverse)
-1. Downsampling by 4 + filtering of raw data (32bits IN => 8bits OUT for 848KHz)
-1. Detection of protocol (Miller Modified/PCD or Manchester/PICC)
-1. Conversion of final decoded data PICC or PCD (8bits IN => 1bit OUT) in ASCII hex stored in SRAM with same syntax as proxmark.
+1. Downsampling by 4 + filtering of raw data
+ * 32bits IN (@3.39MHz) => 8bits OUT (848KHz)
+1. Detection of protocol
+ * Miller Modified [PCD](http://en.wikipedia.org/wiki/ISO/IEC_14443#Types) (Card Reader)
+ * Manchester [PICC](http://en.wikipedia.org/wiki/ISO/IEC_14443#Types) (Tag)
+1. Conversion of final decoded data
+ * Choose the corresponding Look-Up Table for PICC or PCD
+ * 8bits IN (848KHz) => 1bit OUT (106KHz) in ASCII hex stored in SRAM with same syntax as proxmark.
+* The NFC sniffer can be programmed also to decode and reply in real-time.
 
 So there is room to decode/encode any protocol at up to 1MHz (when NFC is limited to 848KHz).
 
