@@ -30,7 +30,7 @@ To stop a `scan continuous` just press `UBTN`.
 
 #Unique NFC sniffer design
 
-HydraNFC firmware (requires HydraBus) can sniff ISO14443A PICC and PCD both sides in real-time without any loss (with an ultra optimized synchronization, LUT and asm optimization and of course with the help of TI TRF7970A special raw mode with data sampled @3.39MHz using SPI slave with DMA circular buffer).
+HydraNFC firmware called HydraFW (requires HydraBus) can sniff ISO14443A PICC and PCD both sides in real-time without any loss (with an ultra optimized synchronization, LUT and asm optimization and of course with the help of TI TRF7970A special raw mode with data sampled @3.39MHz using SPI slave with DMA circular buffer).
 
 The whole process take less than 1µs with code execution from flash memory (checked with oscilloscope worst case):
 
