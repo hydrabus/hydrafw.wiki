@@ -19,6 +19,8 @@ If you have just received your HydraBus, you have a test firmware and the first 
 
 ######1) PowerOff HydraBus board (disconnect all USB)
 ######2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU
+> Note: If your board firmware HydraFW v0.5 or more, you can just keep pressing UBTN button at PowerON/Reset in order to enter USB DFU and you do not need any jumper wire.
+
 ######3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
 If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer and windows version.
 ######4) Install the USB DFU driver
