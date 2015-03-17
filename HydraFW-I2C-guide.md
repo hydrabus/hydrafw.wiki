@@ -108,3 +108,5 @@ http://en.wikipedia.org/wiki/I%C2%B2C
 I2C Pull-up Resistors:
 It is recommended to use external Pull-Up resistors (for I2C > 100KHz, like 10K for 100Khz and 2.2K for 400KHz/1MHz)
 http://dsscircuits.com/articles/effects-of-varying-i2c-pull-up-resistors
+http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications
+
