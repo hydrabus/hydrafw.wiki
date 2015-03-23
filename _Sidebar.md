@@ -2,9 +2,9 @@
 * [Getting-Started-with-HydraBus](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus)
   * [Windows](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus#flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus#flash-and-use-hydrafw-on-linux)
-* [How to Build/Flash/Use HydraFW](https://github.com/bvernoux/hydrafw#how-to-build-flash-and-use-hydrafw-on-windows)
-  * [Windows](https://github.com/bvernoux/hydrafw#how-to-build-flash-and-use-hydrafw-on-windows)
-  * [Linux](https://github.com/bvernoux/hydrafw#how-to-build-flash-and-use-hydrafw-on-linux-debianubuntu)
+* How to Build/Flash/Use HydraFW
+  * [Windows](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
+  * [Linux](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 * Hardware
   * [HydraBus Basic Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Basic_PinAssignment.pdf)
   * [HydraBus Default Pin Assignment](https://github.com/bvernoux/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Default_PinAssignment_A4.pdf)
