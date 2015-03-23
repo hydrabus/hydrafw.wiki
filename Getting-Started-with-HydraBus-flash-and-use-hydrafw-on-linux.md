@@ -1,7 +1,3 @@
-If you have just received your HydraBus, you have a test firmware and the first things to do is to update the firmware (using USB DFU) with latest firmware from https://github.com/bvernoux/hydrafw/releases with following steps:
-
-**Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus.**
-
 ##Flash and use hydrafw on Linux
 
 ###Prerequisites for Linux:
