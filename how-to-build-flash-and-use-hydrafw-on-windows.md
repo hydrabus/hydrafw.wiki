@@ -43,6 +43,20 @@ The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_7_2013q3
     make
 ```
 
+###In case of error during build like:
+```
+Traceback (most recent call last):
+  File "../scripts/hydrafw-version.py", line 14, in <module>
+    git=Repo(search_parent_directories=True).git
+TypeError: __init__() got an unexpected keyword argument 'search_parent_directories'
+make[1]: *** [hydrafw_version.hdr] Error 1
+```
+Just execute
+```
+python -m pip install GitPython --upgrade
+```
+Then relaunch the build
+
 ###To build hydrafw firmware (with Em::Blocks):
 * Install Em::Blocks (tested with Em::Blocks 2.30) from http://www.emblocks.org/web/downloads-main
 * Launch Em::Blocks and choose from Menu `File => Open... Ctrl-O` with file `hydrafwEm.ebp` which is in root of hydrafw/
