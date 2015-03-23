@@ -32,5 +32,21 @@ sudo -E python get-pip.py
     make clean
     make
 
+###In case of error during build like:
+```
+Traceback (most recent call last):
+  File "../scripts/hydrafw-version.py", line 14, in <module>
+    git=Repo(search_parent_directories=True).git
+TypeError: __init__() got an unexpected keyword argument 'search_parent_directories'
+make[1]: *** [hydrafw_version.hdr] Error 1
+```
+Just execute
+```
+sudo python -m pip install GitPython --upgrade
+```
+Then relaunch the build
+
 ###Flash and use hydrafw on Linux:
 See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus
+
+
