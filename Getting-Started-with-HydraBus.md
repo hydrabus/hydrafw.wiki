@@ -2,7 +2,7 @@ If you have just received your HydraBus, you have a test firmware and the first 
 
 **Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus.**
 
-1. Follow the step [**Flash and use hydrafw on Windows**](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus#flash-and-use-hydrafw-on-windows) or [**Flash and use hydrafw on Linux**](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus#flash-and-use-hydrafw-on-linux) depending on your system.
+1. Follow the step [**Flash and use hydrafw on Windows**](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows) or [**Flash and use hydrafw on Linux**](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux) depending on your system.
 2. When a Host is connected to HydraBus USB1 or USB2 (with a PC or any device supporting USB Host(also OTG) communications device class also called Virtual Serial Port) with the help of a VT100 Terminal you can use HydraFW commands described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
 
 ***
