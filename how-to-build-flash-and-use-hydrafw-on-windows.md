@@ -12,9 +12,9 @@
     git submodule init
     git submodule update
     cd ./scripts
-    python get-pip.py
-    python -m pip install GitPython
-    python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
+    sudo python get-pip.py
+    sudo python -m pip install GitPython --upgrade
+    sudo python -m pip install intelhex --upgrade --allow-external intelhex --allow-unverified intelhex
 ```
 
 
