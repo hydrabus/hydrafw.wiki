@@ -14,7 +14,7 @@
     cd ./scripts
     sudo python get-pip.py
     sudo python -m pip install GitPython --upgrade
-    sudo python -m pip install intelhex --upgrade --allow-external intelhex --allow-unverified intelhex
+    sudo python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
     cd ..
 
 ```
