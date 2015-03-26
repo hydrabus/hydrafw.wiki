@@ -15,6 +15,13 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 * [How to Build/Flash/Use HydraFW on Windows](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
 * [How to Build/Flash/Use HydraFW on Linux](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 
+## How to Help
+
+* [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
+* [Coding Style of the project](https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md)
+* [Firmware Issues/Remarks or ask new features](https://github.com/bvernoux/hydrafw/issues)
+* Update/add guide/tutorial/video... in this wiki
+
 ## HydraBus USB VID/PID
 | Vendor ID|Product ID|Description|
 |---|---|---|
@@ -24,9 +31,3 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 Thanks to Harald Welte and OpenMoko USB Products ID http://wiki.openmoko.org/wiki/USB_Product_IDs
 VID/PID HydraBus (hydrafw) is implemented since HydraFW v0.5 Beta(bootloader will come later).
 
-## How to Help
-
-* [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
-* [Coding Style of the project](https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md)
-* [Firmware Issues/Remarks or ask new features](https://github.com/bvernoux/hydrafw/issues)
-* Update/add guide/tutorial/video... in this wiki
