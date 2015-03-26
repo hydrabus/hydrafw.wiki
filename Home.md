@@ -11,9 +11,12 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 ## User Documentation
 
 * [Getting Started with HydraBus/HydraNFC and native firmware HydraFW](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus)
-* [HydraFW commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
-* [How to Build/Flash/Use HydraFW on Windows](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
-* [How to Build/Flash/Use HydraFW on Linux](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
+* HydraFW:
+ * [HydraFW commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
+ * [Tutorial HydraFW with HydraNFC](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
+* How to Build/Flash/Use HydraFW:
+ * [Windows](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
+ * [Linux](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 
 ## How to Help
 
