@@ -8,7 +8,7 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 
 * For HydraFW native HydraBus/HydraNFC firmware changeLog see https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md
 
-## User Documentation
+## Documentation
 
 * [Getting Started with HydraBus/HydraNFC and native firmware HydraFW](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus)
 * How to Build/Flash/Use HydraFW:
