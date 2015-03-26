@@ -63,4 +63,4 @@ Then relaunch the build
 * Build the code with Menu `Build => Rebuild all target files`
 
 ###Flash and use hydrafw on Windows:
-See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus
+See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows
