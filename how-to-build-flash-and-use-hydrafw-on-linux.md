@@ -50,6 +50,6 @@ sudo python -m pip install GitPython --upgrade
 Then relaunch the build
 
 ###Flash and use hydrafw on Linux:
-See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus#flash-and-use-hydrafw-on-linux
+See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux
 
 
