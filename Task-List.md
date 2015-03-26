@@ -43,7 +43,7 @@ Try IRC first (freenode channel #hydrabus), then email.
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback)
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - [ ] NFC:
-  - [ ] Modes: relabel Mifare into ISO14443A, Mifare is just one of them
+  - [ ] Modes: relabel Mifare into ISO14443A (or "typeA" if you want easy keyword) , Mifare is just one of them
   - [ ] Scan:
     - [ ] support 7 & 10-byte UIDs
     - [ ] implement real anti-collision (be able to detect 2 tags)
