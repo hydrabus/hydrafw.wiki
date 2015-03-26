@@ -42,11 +42,16 @@ Try IRC first (freenode channel #hydrabus), then email.
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback)
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
-- [ ] Sniffer:
-  - [ ] real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
-  - [ ] add optional timestamp global and relative(between data) with at least 73.75ns resolution(for 13.56MHz)
-  - [ ] Mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode)
-- [ ] Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz)
+- [ ] NFC:
+  - [ ] Modes: relabel Mifare into ISO14443A, Mifare is just one of them
+  - [ ] Scan:
+    - [ ] support 7 & 10-byte UIDs
+    - [ ] implement real anti-collision (be able to detect 2 tags)
+  - [ ] Sniffer:
+    - [ ] real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
+    - [ ] add optional timestamp global and relative(between data) with at least 73.75ns resolution(for 13.56MHz)
+    - [ ] Mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode)
+  - [ ] Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz)
 - [ ] Add new utilities:
   - [ ] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
