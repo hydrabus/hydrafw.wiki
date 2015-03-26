@@ -33,8 +33,7 @@ Alternative way is to build yourself hydrafw see https://github.com/bvernoux/hyd
 ###Flash hydrafw on Linux:
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
 
-Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example `build_HydraFW.xxx.zip` and extract it in root of hydrafw in order to have build directory with all prebuilt files in it.
-Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
+Before this step you shall [build the firmware](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux) or [extract a prebuilt firmware](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux#download-hydrafw-build-release).
 
 * **Connect HydraBus pins BOOT0 to 3V3 and BOOT1 to GND (using two dual female splittable jumper wire) to enter USB DFU, then execute command:**
 ```
