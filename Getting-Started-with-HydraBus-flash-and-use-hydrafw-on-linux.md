@@ -12,7 +12,7 @@ cd ~/dfu-util
 ./configure
 sudo make install
 ```
-####Download hydrafw build release:
+####Download and extract hydrafw build release:
 ```
 export hydrafw_build_name=build_HydraFW_v0.5-beta-1-g4897d50_HydraBus_HydraNFC
 export hydrafw_build_name_ext="$hydrafw_build_name".zip
