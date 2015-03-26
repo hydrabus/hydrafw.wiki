@@ -17,6 +17,9 @@
     sudo python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
     cd ..
 
+* For Debian / Ubuntu on 64bits/amd64 system see https://wiki.debian.org/Multiarch/HOWTO in order to enable multi architecture for i386 support.
+* When multiarch is enabled you shall also install libc6-i686:i386 (Debian) or libc6:i386 (Ubuntu)
+
 ```
 Note: 
 For get-pip.py if you need a proxy for internet access set following variables before to launch
