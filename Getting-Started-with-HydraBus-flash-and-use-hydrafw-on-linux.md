@@ -14,7 +14,7 @@ sudo make install
 ```
 ####Download and extract hydrafw build release:
 ```
-export hydrafw_build_name=build_HydraFW_v0.5-beta-1-g4897d50_HydraBus_HydraNFC
+export hydrafw_build_name=build_HydraFW_v0.5-beta-13-g2509b8e_HydraBus_HydraNFC
 export hydrafw_build_name_ext="$hydrafw_build_name".zip
 export hydrafw_build_url=https://github.com/bvernoux/hydrafw/releases/download/v0.5-beta/$hydrafw_build_name_ext
 rm -rf ~/hydrafw
