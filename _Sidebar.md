@@ -25,6 +25,6 @@
     * [Read Mifare Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize--read-iso14443amifare-tag)
     * [TRF7970A commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#trf7970a-commands-slos743k--august-2011--revised-april-2014-)
 * How to Help
-  * [Task List](https://github.com/bvernoux/hydrafw/wiki/Task-List)
+  * [Task List / TODO](https://github.com/bvernoux/hydrafw/wiki/Task-List)
   * [Coding style](https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md)
   * [Report Issues/Features](https://github.com/bvernoux/hydrafw/issues)
