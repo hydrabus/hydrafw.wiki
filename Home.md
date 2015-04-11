@@ -22,7 +22,7 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 
 ## How to Help
 
-* [Task List/TODO](https://github.com/bvernoux/hydrafw/wiki/Task-List)
+* [Task List / TODO](https://github.com/bvernoux/hydrafw/wiki/Task-List)
 * [Coding Style of the project](https://github.com/bvernoux/hydrafw/blob/master/CODING_STYLE.md)
 * [Firmware Issues/Remarks or ask new features](https://github.com/bvernoux/hydrafw/issues)
 * Update/add guide/tutorial/video... in this wiki
