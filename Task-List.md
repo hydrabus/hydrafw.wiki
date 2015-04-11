@@ -57,7 +57,7 @@ Try IRC first (freenode channel #hydrabus), then email.
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
   - [ ] Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
 
-- [ ] Bootloader idea [using official OpenMoko USB ID](https://github.com/bvernoux/hydrafw/wiki):
+- [ ] Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/bvernoux/hydrafw/wiki#hydrabus-usb-vidpid):
   - [ ] USB DFU boot like implemented in actual firmware by keeping UBTN pressed during power ON.
   - [ ] Read a configuration file from SDcard(if present) and boot a custom firmware from SDcard(execution in SRAM).
   - [ ] other idea TBD.
