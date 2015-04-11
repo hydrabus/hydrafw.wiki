@@ -35,7 +35,7 @@ sudo -E python get-pip.py
     make clean
     make
 
-###In case of error during build like:
+####In case of error during build like:
 ```
 Traceback (most recent call last):
   File "../scripts/hydrafw-version.py", line 14, in <module>
@@ -47,9 +47,9 @@ Just execute
 ```
 sudo python -m pip install GitPython --upgrade
 ```
-Then relaunch the build
+Then relaunch the [build](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux#build-hydrafw-on-linux)
 
 ###Flash and use hydrafw on Linux:
-See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux
+See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux)
 
 
