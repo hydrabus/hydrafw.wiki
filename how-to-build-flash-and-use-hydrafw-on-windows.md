@@ -1,6 +1,6 @@
 ##How to build, flash and use hydrafw on Windows:
 
-###Prerequisites for Windows:
+###Prerequisites for Windows (install git, python and clone hydrafw):
 * Install git from http://msysgit.github.io
 * Install Python 2.7.x see https://www.python.org/downloads/windows
     *  Default Install: `C:\Python27\`
@@ -31,31 +31,35 @@ set https_proxy=https://proxy.myproxy.com
 MinGW (http://www.mingw.org) is required.
 The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_7_2013q3.
 
+####Prerequisites for Windows (install gcc arm, mingw):
 * Install GCC toolchain GNU_ARM_4_7_2013q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.7-2013-q3-update
     *  At end of Installation `Install wizard Complete` choose only `Add path to environment variable`
 * Install MinGW from http://sourceforge.net/projects/mingw/files/latest/download?source=files
     * Default install: `C:\MinGW\msys\1.0`
     * During MinGW install choose `msys-base` (it includes minimal tools and make 3.81)
     * Launch msys shell from Default Install: `C:\MinGW\msys\1.0\msys.bat`
+
+####Build the firmware
 ```
     cd in root directory(which contains directories common, fatfs, hydrabus, hydranfc ...)
     make clean
     make
 ```
 
-###In case of error during build like:
+####In case of error during the step "Build the firmware"
+1) With error:
 ```
 Traceback (most recent call last):
-  File "../scripts/hydrafw-version.py", line 14, in <module>
+  File "../scripts/hydrafwversion.py", line 14, in <module>
     git=Repo(search_parent_directories=True).git
 TypeError: __init__() got an unexpected keyword argument 'search_parent_directories'
 make[1]: *** [hydrafw_version.hdr] Error 1
 ```
-Just execute
+2) Just execute:
 ```
 python -m pip install GitPython --upgrade
 ```
-Then relaunch the build
+3) Then execute again the step ["Build the firmware"](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows#build-the-firmware)
 
 ###To build hydrafw firmware (with Em::Blocks):
 * Install Em::Blocks (tested with Em::Blocks 2.30) from http://www.emblocks.org/web/downloads-main
