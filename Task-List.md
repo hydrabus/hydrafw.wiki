@@ -53,6 +53,8 @@ Try IRC first (freenode channel #hydrabus), then email.
     - [ ] add optional timestamp global and relative(between data) with at least 73.75ns resolution(for 13.56MHz)
     - [ ] Mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode)
   - [ ] Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz)
+    - [ ] Emulation Tag Mifare One UID in Alpha (timings are not compliant, need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_mifare.c
+    - [ ] Emulation Tag ISO14443A Tag UID in Alpha (need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_14443a_sdd.c
 - [ ] Add new utilities:
   - [ ] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
