@@ -144,3 +144,6 @@ baudrate from 38,400 to 640 bauds 0% error
 
 For more details on UARTprotocol see:
 http://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter
+
+Tests & informations from Philippe Teuwen Wiki:
+http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
