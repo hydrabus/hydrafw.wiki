@@ -11,7 +11,7 @@ HydraNFC specific:
  - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
  - End Of Frame Timestamp + RSSI
 - [ ] Sniffer added output for Wireshark with specific dissector (thanks to NicoHub)
- - To be released
+ - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 HydraBus specific:
 - [x] UART: fix bug in baudrate->BRR (thanks to doegox)
