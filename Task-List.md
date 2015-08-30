@@ -3,7 +3,7 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel #hydrabus), then email.
 
-###TODO v0.6:
+###TODO v0.7 or more:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement for USB1, USB Composite with:
     - [ ] USB CDC(for terminal)
