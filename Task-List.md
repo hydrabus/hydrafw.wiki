@@ -3,6 +3,25 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel #hydrabus), then email.
 
+### v0.6:
+HydraNFC specific:
+- [x] Add HydraNFC Tag Emulation UID ISO14443A (Mifare 1K & ISO14443A)
+- [x] Rename command mifare to typea (ISO14443A) as it was not specific to MIFARE
+- [x] Sniffer added command sniff-dbg with following new features:
+ - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
+ - End Of Frame Timestamp + RSSI
+- [ ] Sniffer added output for Wireshark with specific dissector (thanks to NicoHub)
+ - To be released
+
+HydraBus specific:
+- [x] UART: fix bug in baudrate->BRR (thanks to doegox)
+- [x] UART: Raw mode sniffer added see command bridge in uart (thanks to Baldanos)
+- [x] Added Logic Analyzer up to 1MHz 16chan with SUMP support (thanks to Baldanos)
+ - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
+https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
+ - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
+
+
 ###TODO v0.7 or more:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement for USB1, USB Composite with:
