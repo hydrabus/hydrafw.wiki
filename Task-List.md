@@ -39,7 +39,7 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
   - [ ] In Firmware for USB1 and USB2(using Raw Bulk IN/OUT dedicated to binary mode) supporting SPI, I2C, UART.
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
-###TODO
+###TODO v0.8 ore more:
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
