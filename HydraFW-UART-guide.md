@@ -138,3 +138,10 @@ http://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter
 
 Tests & informations from Philippe Teuwen Wiki:
 http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
+
+Recommended USB High Speed to UART interface (for realtime data input/output using High Speed UART):
+- FTDI C32HM-DDHSL-0 (3.3V Output Level, 0.5M cable) => Tested and Work up to 8.4M
+See http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
+
+- FTDI C232HM-EDHSL-0 (5V Output Level, 0.5M cable) => Not tested
+
