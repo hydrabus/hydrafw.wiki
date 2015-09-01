@@ -5,18 +5,21 @@ Try IRC first (freenode channel #hydrabus), then email.
 
 ### v0.6:
 HydraNFC specific:
-- [x] HydraNFC Tag Emulation UID ISO14443A (Mifare 1K & ISO14443A)
-- [x] Rename command mifare to typea (ISO14443A) as it was not specific to MIFARE
-- [x] Sniffer added command sniff-dbg with following new features:
+- [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
+ - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
+ - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
+- [x] Rename command **mifare** to **typea** (ISO14443A) as it was not specific to MIFARE
+- [x] **scan** command now support 4 and 7bytes UID (thanks to NicoHub)
+- [x] Sniffer new command **sniff-dbg** with following new features:
  - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
  - End Of Frame Timestamp + RSSI
-- [ ] NFC Sniffer (ISO14443A/MIFARE) for Wireshark with specific dissector (thanks to NicoHub)
+- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to NicoHub)
  - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 HydraBus specific:
 - [x] UART: fix bug in baudrate->BRR (thanks to doegox)
-- [x] UART: Raw mode sniffer added see command bridge in uart (thanks to Baldanos)
-- [x] Logic Analyzer mode up to 1MHz 16chan with SUMP support (thanks to Baldanos)
+- [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to Baldanos)
+- [x] Logic Analyzer mode new command **sump** up to 1MHz 16chan with SUMP support (thanks to Baldanos)
  - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
 https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
