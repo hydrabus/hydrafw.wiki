@@ -5,12 +5,12 @@ Try IRC first (freenode channel #hydrabus), then email.
 
 ### v0.6:
 HydraNFC specific:
-- [x] Add HydraNFC Tag Emulation UID ISO14443A (Mifare 1K & ISO14443A)
+- [x] HydraNFC Tag Emulation UID ISO14443A (Mifare 1K & ISO14443A)
 - [x] Rename command mifare to typea (ISO14443A) as it was not specific to MIFARE
 - [x] Sniffer added command sniff-dbg with following new features:
  - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
  - End Of Frame Timestamp + RSSI
-- [ ] Sniffer added output for Wireshark with specific dissector (thanks to NicoHub)
+- [ ] NFC Sniffer (ISO14443A/MIFARE) for Wireshark with specific dissector (thanks to NicoHub)
  - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 HydraBus specific:
