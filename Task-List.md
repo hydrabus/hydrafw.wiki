@@ -3,7 +3,7 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel #hydrabus), then email.
 
-### v0.6:
+### v0.6 Work In Progress (To be released soon):
 HydraNFC specific:
 - [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
  - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
