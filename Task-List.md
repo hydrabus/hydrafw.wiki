@@ -3,7 +3,7 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel #hydrabus), then email.
 
-### v0.6 Work In Progress (To be released soon):
+###HydraFW v0.6 (Work In Progress to be released soon):
 HydraNFC specific:
 - [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
  - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
@@ -25,7 +25,7 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
 - [ ] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
 
-###TODO v0.7:
+###HydraFW v0.7 TODO:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement for USB1, USB Composite with:
     - [ ] USB CDC(for terminal)
@@ -42,7 +42,7 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
   - [ ] In Firmware for USB1 and USB2(using Raw Bulk IN/OUT dedicated to binary mode) supporting SPI, I2C, UART.
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
-###TODO v0.8 or more:
+###HydraFW v0.8 or more TODO/IDEA:
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
