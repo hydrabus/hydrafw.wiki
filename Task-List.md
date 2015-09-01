@@ -16,11 +16,11 @@ HydraNFC specific:
 HydraBus specific:
 - [x] UART: fix bug in baudrate->BRR (thanks to doegox)
 - [x] UART: Raw mode sniffer added see command bridge in uart (thanks to Baldanos)
-- [x] Added Logic Analyzer up to 1MHz 16chan with SUMP support (thanks to Baldanos)
+- [x] Logic Analyzer mode up to 1MHz 16chan with SUMP support (thanks to Baldanos)
  - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
 https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
-
+- [ ] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
 
 ###TODO v0.7 or more:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
