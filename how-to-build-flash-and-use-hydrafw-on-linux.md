@@ -52,4 +52,13 @@ Then relaunch the [build](https://github.com/bvernoux/hydrafw/wiki/how-to-build-
 ###Flash and use hydrafw on Linux:
 See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux)
 
-
+###Alternative simplified way to Build & Flash hydrafw on Linux Debian (thanks to Mashu):
+    sudo su
+    apt-get install python-pip python git python-git dfu-util gcc-arm-none-eabi binutils-arm-none-eabi
+    pip install intelhex
+    git clone https://github.com/bvernoux/hydrafw
+    cd hydrafw
+    git submodule init
+    git submodule update
+    make
+    dfu-util -d 0483:df11 -a 0 -D build/hydrafw.dfu
