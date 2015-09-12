@@ -24,6 +24,7 @@ HydraBus specific:
 https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
 - [ ] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
+- [ ] CAN mode to be released (thanks to Baldanos)
 
 ###HydraFW v0.7 TODO:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
