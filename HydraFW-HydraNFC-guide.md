@@ -34,7 +34,7 @@ HydraNFC firmware called HydraFW (requires HydraBus) can sniff ISO14443A PICC an
 
 The whole process take less than 1µs with code execution from flash memory (checked with oscilloscope worst case):
 
-1. NFC RX stream synchronization (by counting leading zero or reverse)
+1. NFC RX stream synchronization (by counting leading zero or reverse using ASM trick CLZ)
 1. Downsampling by 4 + filtering of raw data
  * 32bits IN (@3.39MHz) => 8bits OUT (848KHz)
 1. Detection of protocol
