@@ -59,7 +59,6 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 - [ ] Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
 - [ ] Waveform generator
 - [ ] New modes:
-  - [ ] CAN, 
   - [ ] Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - [ ] 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
