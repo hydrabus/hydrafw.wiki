@@ -68,7 +68,7 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 - [ ] NFC:
   - [x] Modes: relabel Mifare into ISO14443A (or "typeA" if you want easy keyword) , Mifare is just one of them
   - [ ] Scan:
-    - [ ] support 7 & 10-byte UIDs
+    - [ ] support 10-byte UIDs (If someone find Tags with 10 bytes UID)
     - [ ] implement real anti-collision (be able to detect 2 tags)
   - [ ] Sniffer:
     - [ ] real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
