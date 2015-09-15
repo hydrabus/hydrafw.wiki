@@ -24,6 +24,24 @@ HydraBus specific:
 https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
 - [ ] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
+	Features : 
+	---------------
+	 - Classic JTAG (TDI/TDO/TMS/TCK)
+	 - Can be used with command line
+	 - BusPirate-compatible OpenOCD binary mode ( _openocd_ command)
+	 -  Can scan a JTAG bus with IDCODE and BYPASS methods ( _idcode_ and _bypass_ commands)
+	 - Can try to find  JTAG bus on all GPIOB pins (like JTAGulator) ( _brute_ command)
+
+	TODO:
+	----------
+
+	 - Enhance port speed
+	 - Enhance binary mode
+	 - Add support for TRST
+	 - Add support for MSB/LSB when reading
+
+	For more details see Pull request: software JTAG mode #20 https://github.com/bvernoux/hydrafw/pull/20 
+
 - [ ] CAN mode to be released (thanks to Baldanos)
 
 ###HydraFW v0.7 TODO:
