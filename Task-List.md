@@ -23,7 +23,7 @@ HydraBus specific:
  - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
 https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
-- [ ] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
+- [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
 	Features : 
 	---------------
 	 - Classic JTAG (TDI/TDO/TMS/TCK)
