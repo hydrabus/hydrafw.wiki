@@ -8,6 +8,11 @@ HydraNFC specific:
 - [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
  - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
  - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
+
+	TODO:
+	----------
+	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
+
 - [x] Rename command **mifare** to **typea** (ISO14443A) as it was not specific to MIFARE
 - [x] **scan** command now support 4 and 7bytes UID (thanks to NicoHub)
 - [x] Sniffer new command **sniff-dbg** with following new features:
