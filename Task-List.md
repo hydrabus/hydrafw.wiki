@@ -4,30 +4,8 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first (freenode channel #hydrabus), then email.
 
 ###HydraFW v0.6 (Work In Progress to be released soon):
-HydraNFC specific:
-- [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
- - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
- - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
-
-	TODO:
-	----------
-	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
-
-- [x] Rename command **mifare** to **typea** (ISO14443A) as it was not specific to MIFARE
-- [x] **scan** command now support 4 and 7bytes UID (thanks to NicoHub)
-- [x] Sniffer new command **sniff-dbg** with following new features:
- - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
- - End Of Frame Timestamp + RSSI
-- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to NicoHub)
- - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 HydraBus specific:
-- [x] UART: fix bug in baudrate->BRR (thanks to doegox)
-- [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to Baldanos)
-- [x] Logic Analyzer mode new command **sump** up to 1MHz 16chan with SUMP support (thanks to Baldanos)
- - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
-https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
- - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
 - [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
 	Features : 
 	---------------
@@ -46,8 +24,31 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 	 - Add support for MSB/LSB when reading
 
 	For more details see Pull request: software JTAG mode #20 https://github.com/bvernoux/hydrafw/pull/20 
+- [x] Logic Analyzer mode new command **sump** up to 1MHz 16chan with SUMP support (thanks to Baldanos)
+ - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
+https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
+ - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
 
 - [ ] CAN mode to be released (thanks to Baldanos)
+- [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to Baldanos)
+- [x] UART: fix bug in baudrate->BRR (thanks to doegox)
+
+HydraNFC specific:
+- [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
+ - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
+ - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
+
+	TODO:
+	----------
+	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
+
+- [x] Rename command **mifare** to **typea** (ISO14443A) as it was not specific to MIFARE
+- [x] **scan** command now support 4 and 7bytes UID (thanks to NicoHub)
+- [x] Sniffer new command **sniff-dbg** with following new features:
+ - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
+ - End Of Frame Timestamp + RSSI
+- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to NicoHub)
+ - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 ###HydraFW v0.7 TODO:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
