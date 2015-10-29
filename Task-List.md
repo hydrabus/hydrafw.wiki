@@ -6,7 +6,7 @@ Try IRC first (freenode channel #hydrabus), then email.
 ###HydraFW v0.6 (Work In Progress to be released soon):
 
 ##### HydraBus specific:
-- [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
+- [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to [Baldanos](https://github.com/Baldanos))
 	###### Features:
 	 - Classic JTAG (TDI/TDO/TMS/TCK)
 	 - Can be used with command line
@@ -21,13 +21,19 @@ Try IRC first (freenode channel #hydrabus), then email.
 	 - Add support for MSB/LSB when reading
 
 	For more details see Pull request: software JTAG mode #20 https://github.com/bvernoux/hydrafw/pull/20 
-- [x] Logic Analyzer mode new command **sump** up to 1MHz 16chan with SUMP support (thanks to Baldanos)
+- [x] Logic Analyzer mode new command **sump** up to 1MHz 16chan with SUMP support (thanks to [Baldanos](https://github.com/Baldanos))
  - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
 https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
 
-- [ ] CAN mode to be released (thanks to Baldanos)
-- [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to Baldanos)
+- [ ] CAN mode to be released (thanks to [Baldanos](https://github.com/Baldanos) & [smillier](https://github.com/smillier))
+	###### Hardware HydraOBD Shield:
+	 - Work in progress see https://github.com/smillier/HydraOBD
+
+	###### Features:
+	 - Work in progress see https://github.com/Baldanos/hydrafw/tree/canbus
+
+- [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to [Baldanos](https://github.com/Baldanos))
 - [x] UART: fix bug in baudrate->BRR (thanks to doegox)
 
 ##### HydraNFC specific:
