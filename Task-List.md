@@ -5,19 +5,16 @@ Try IRC first (freenode channel #hydrabus), then email.
 
 ###HydraFW v0.6 (Work In Progress to be released soon):
 
-HydraBus specific:
+##### HydraBus specific:
 - [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to Baldanos)
-	Features : 
-	---------------
+	###### Features:
 	 - Classic JTAG (TDI/TDO/TMS/TCK)
 	 - Can be used with command line
 	 - BusPirate-compatible OpenOCD binary mode ( _openocd_ command)
 	 -  Can scan a JTAG bus with IDCODE and BYPASS methods ( _idcode_ and _bypass_ commands)
 	 - Can try to find  JTAG bus on all GPIOB pins (like JTAGulator) ( _brute_ command)
 
-	TODO:
-	----------
-
+	###### TODO:
 	 - Enhance port speed
 	 - Enhance binary mode
 	 - Add support for TRST
@@ -33,13 +30,12 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 - [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to Baldanos)
 - [x] UART: fix bug in baudrate->BRR (thanks to doegox)
 
-HydraNFC specific:
+##### HydraNFC specific:
 - [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
  - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
  - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
 
-	TODO:
-	----------
+	###### TODO:
 	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
 
 - [x] Rename command **mifare** to **typea** (ISO14443A) as it was not specific to MIFARE
