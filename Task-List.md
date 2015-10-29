@@ -1,7 +1,7 @@
 The first place to look for open tasks that you can help with is the [Issues List](https://github.com/bvernoux/hydrafw/issues).
 
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
-Try IRC first (freenode channel #hydrabus), then email.
+Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
 
 ###HydraFW v0.6 (Work In Progress to be released soon):
 
