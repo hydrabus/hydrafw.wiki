@@ -6,7 +6,7 @@
 ```
 cd ~
 rm -rf ~/dfu-util
-git clone git clone git://git.code.sf.net/p/dfu-util/dfu-util dfu-util
+git clone git://git.code.sf.net/p/dfu-util/dfu-util dfu-util
 cd ~/dfu-util
 ./autogen.sh
 ./configure
