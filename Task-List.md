@@ -6,7 +6,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW v0.6 (Work In Progress to be released soon):
 
 ##### Generic:
-- [X] With this update of [tokenline](https://github.com/biot/tokenline) both T_ARG_INT and T_ARG_FLOAT now take **k**, **m** and **g** suffixes and apply a decimal factor on both argument types.
+- [X] Update of [tokenline](https://github.com/biot/tokenline), now both T_ARG_INT and T_ARG_FLOAT take **k**, **m** and **g** suffixes and apply a decimal factor on both argument types.
 It is always compatible with old syntax **khz**, **mhz**, **ghz** (only first letter is checked).
 
 ##### HydraBus specific:
