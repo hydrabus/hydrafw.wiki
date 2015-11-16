@@ -5,6 +5,10 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ###HydraFW v0.6 (Work In Progress to be released soon):
 
+##### Generic:
+- [X] With this update of [tokenline](https://github.com/biot/tokenline) both T_ARG_INT and T_ARG_FLOAT now take k, m and g suffixes and apply a decimal factor on both argument types.
+It is always compatible with old syntax khz, mhz, ghz (only first letter is checked).
+
 ##### HydraBus specific:
 - [X] Random number generator (using STM32 hardware RNG) see command **random** which returns a 32bit random number in hex (thanks to [Baldanos](https://github.com/Baldanos))
 - [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to [Baldanos](https://github.com/Baldanos))
