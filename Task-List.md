@@ -7,7 +7,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ##### Generic:
 - [X] Update of [tokenline](https://github.com/biot/tokenline), now both T_ARG_INT and T_ARG_FLOAT take **k**, **m** and **g** suffixes and apply a decimal factor on both argument types.
-It is always compatible with old syntax **khz**, **mhz**, **ghz** (only first letter is checked).
+It is always compatible with old syntax **khz**, **mhz**, **ghz** (only first character is checked).
 
 ##### HydraBus specific:
 - [X] Random number generator (using STM32 hardware RNG) see command **random** which returns a 32bit random number in hex (thanks to [Baldanos](https://github.com/Baldanos))
