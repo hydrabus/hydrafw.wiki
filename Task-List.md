@@ -10,7 +10,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 It is always compatible with old syntax **khz**, **mhz**, **ghz** (only first character is checked).
 
 ##### HydraBus specific:
-- [X] Added new token ~ to write random byte (thanks to [Baldanos](https://github.com/Baldanos))
+- [X] Added new token **~** (T_TILDE) to write random byte (thanks to [Baldanos](https://github.com/Baldanos))
 - [X] Random number generator (using STM32 hardware RNG) see command **random** which returns a 32bit random number in hex (thanks to [Baldanos](https://github.com/Baldanos))
 - [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to [Baldanos](https://github.com/Baldanos))
 	###### Features:
