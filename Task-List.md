@@ -40,7 +40,7 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 	 - Work in progress see https://github.com/Baldanos/hydrafw/tree/canbus
 
 - [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to [Baldanos](https://github.com/Baldanos))
-- [x] UART: fix bug in baudrate->BRR (thanks to doegox)
+- [x] UART: fix bug in baudrate->BRR (thanks to [doegox](https://github.com/doegox))
 
 ##### HydraNFC specific:
 - [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
@@ -51,14 +51,14 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
 
 - [x] Rename command **mifare** to **typea** (ISO14443A) as it was not specific to MIFARE
-- [x] **scan** command now support 4 and 7bytes UID (thanks to NicoHub)
+- [x] **scan** command now support 4 and 7bytes UID (thanks to [NicoHub](https://github.com/NicoHub))
 - [x] Sniffer new command **sniff-dbg** with following new features:
  - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
  - End Of Frame Timestamp + RSSI
-- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to NicoHub)
- - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 ###HydraFW v0.7 TODO:
+
+##### Generic:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement for USB1, USB Composite with:
     - [ ] USB CDC(for terminal)
@@ -74,6 +74,10 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 - [ ] Add binary mode:
   - [ ] In Firmware for USB1 and USB2(using Raw Bulk IN/OUT dedicated to binary mode) supporting SPI, I2C, UART.
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
+
+##### HydraNFC specific:
+- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
+ - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 ###HydraFW TODO/IDEA:
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
