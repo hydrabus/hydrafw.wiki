@@ -102,7 +102,6 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (depending on feedback)
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - [ ] NFC:
-  - [x] Modes: relabel Mifare into ISO14443A (or "typeA" if you want easy keyword) , Mifare is just one of them
   - [ ] Scan:
     - [ ] support 10-byte UIDs (If someone find Tags with 10 bytes UID)
     - [ ] implement real anti-collision (be able to detect 2 tags)
@@ -132,7 +131,7 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
   - [ ] Implement support of EEPROM extension detection with same hw & content as Beagle bone defined [here](https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md)
 
 ###Development Environment:
-- [ ] Tutorial for EmBlocks to load project and debug it (Windows only)
+- [ ] Tutorial for [EmBitz](http://www.emblocks.org/web/downloads-main) to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
