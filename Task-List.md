@@ -12,13 +12,13 @@ It is always compatible with old syntax **khz**, **mhz**, **ghz** (only first ch
 ##### HydraBus specific:
 - [X] Added new token **~** (T_TILDE) to write random byte (thanks to [Baldanos](https://github.com/Baldanos))
 - [X] Random number generator (using STM32 hardware RNG) see command **random** which returns a 32bit random number in hex (thanks to [Baldanos](https://github.com/Baldanos))
-- [x] JTAG scanner/debugger mode (like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/)) to be released (thanks to [Baldanos](https://github.com/Baldanos))
+- [x] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
 	###### Features:
 	 - Classic JTAG (TDI/TDO/TMS/TCK)
 	 - Can be used with command line
-	 - BusPirate-compatible OpenOCD binary mode ( _openocd_ command)
-	 -  Can scan a JTAG bus with IDCODE and BYPASS methods ( _idcode_ and _bypass_ commands)
-	 - Can try to find  JTAG bus on all GPIOB pins (like JTAGulator) ( _brute_ command)
+	 - BusPirate-compatible OpenOCD binary mode (**openocd** command)
+	 - Can scan a JTAG bus with IDCODE and BYPASS methods (**idcode** and **bypass** commands)
+	 - Can try to find JTAG bus on all GPIOB pins (like JTAGulator) (**brute** command)
 
 	###### TODO:
 	 - Enhance port speed
