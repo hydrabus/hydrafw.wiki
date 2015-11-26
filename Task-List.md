@@ -33,12 +33,16 @@ It is always compatible with old syntax **khz**, **mhz**, **ghz** (only first ch
 https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
  - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
 
-- [ ] CAN mode to be released (thanks to [Baldanos](https://github.com/Baldanos) & [smillier](https://github.com/smillier))
+- [x] CAN mode (thanks to [Baldanos](https://github.com/Baldanos) & [smillier](https://github.com/smillier))
+
+	Needs a dedicated shield to communicate with a real CAN bus (see https://github.com/smillier/HydraOBD)
+
 	###### Hardware HydraOBD Shield:
 	 - Work in progress see https://github.com/smillier/HydraOBD
 
 	###### Features:
-	 - Work in progress see https://github.com/Baldanos/hydrafw/tree/canbus
+	 - Support CAN bus 1 or 2 (speed up to 2M)
+	 - Support **read**, read **continuous**, write, **id** and **filter** commands
 
 - [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to [Baldanos](https://github.com/Baldanos))
 - [x] UART: fix bug in baudrate->BRR (thanks to [doegox](https://github.com/doegox))
@@ -136,5 +140,8 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 - [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
-###DONE (please test):
-- [ ] TBD
+###DONE (please test with HydraFW v0.6):
+- [ ] CAN with HydraOBD Shield
+- [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
+- [ ] 2-wire (I have tested mainly the write with different speed need to check the read ...)
+- [ ] Logic Analyzer mode (to do more tests)
