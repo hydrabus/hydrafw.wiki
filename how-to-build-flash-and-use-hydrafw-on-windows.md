@@ -66,5 +66,9 @@ python -m pip install GitPython --upgrade
 * Launch EmBitz and choose from Menu `File => Open... Ctrl-O` with file `hydrafwEm.ebp` which is in root of hydrafw/
 * Build the code with Menu `Build => Rebuild all target files`
 
-###Flash and use hydrafw on Windows:
+###To flash/debug hydrafw firmware (with EmBitz):
+You can use a **STM32F4 Discovery** or cheap **NUCLEO F401RE** as SWD Flasher/Debugger see
+https://geekilyinteresting.wordpress.com/2014/05/04/using-your-stm32f4-discovery-board-as-a-programmer-and-debugger/
+
+###Flash and use hydrafw on Windows with USB DFU:
 See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows
