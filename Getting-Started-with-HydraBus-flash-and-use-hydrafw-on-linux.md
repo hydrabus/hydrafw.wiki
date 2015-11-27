@@ -105,6 +105,13 @@ sudo udevadm trigger
 
 _Note: If you have error to update the firmware with `dfu-util`, change USB port or try with an USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry `dfu-util` line._
 
+##Using HydraBus hydrafw
+Do not forget to add hydrabus rules to your linux distribution (shall be done only one time) in order to use /dev/ttyACM0 without needs to be root
+```
+sudo cp 09-hydrabus.rules /etc/udev/rules.d/09-hydrabus.rules
+sudo udevadm trigger
+```
+
 ###Using HydraBus with Putty Terminal on Ubuntu/Xubuntu...
 ```
 sudo apt-get install putty
