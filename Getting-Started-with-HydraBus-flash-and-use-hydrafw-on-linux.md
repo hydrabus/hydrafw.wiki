@@ -117,7 +117,9 @@ sudo udevadm trigger
 sudo apt-get install putty
 putty /dev/ttyACM0
 ```
-###Using HydraBus, alternative method using screen for Debian...
+Note: On some systems putty does not work fine so choose screen ...
+
+###Using HydraBus, alternative method using screen for Ubuntu/Debian...
 ```
 sudo apt-get install screen
 screen /dev/ttyACM0
