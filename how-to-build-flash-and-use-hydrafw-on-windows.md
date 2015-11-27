@@ -61,8 +61,8 @@ python -m pip install GitPython --upgrade
 ```
 3) Then execute again the step ["Build the firmware"](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows#build-the-firmware)
 
-###To build hydrafw firmware (with Em::Blocks => EmBitz beta 0.42 or more):
-* Install EmBitz  (tested with EmBitz beta 0.42) from http://www.emblocks.org/web/downloads-main
+###To build hydrafw firmware (with EmBitz):
+* Install EmBitz (tested with EmBitz beta 0.42) from http://www.emblocks.org/web/downloads-main
 * Launch EmBitz and choose from Menu `File => Open... Ctrl-O` with file `hydrafwEm.ebp` which is in root of hydrafw/
 * Build the code with Menu `Build => Rebuild all target files`
 
