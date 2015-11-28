@@ -5,7 +5,7 @@ I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(fi
 * For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
 
-Those commands are updated towards firmware [release HydraFW v0.5 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.5-beta): **HydraFW (HydraBus) v0.5-beta-0-gc0bc1f0 2015-02-11** 
+Those commands are updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-xxx
 
 ##HydraFW (HydraBus/HydraNFC) supported commands
 
@@ -15,23 +15,27 @@ Note:
   you can abort the wait by pressing HydraBus `UBTN` button.
 
 ##All Commands
-    > help
-    help           Available commands
-    history        Command history
-    clear          Clear screen
-    show           Show information
-    logging        Turn logging on or off
-    sd             SD card management
-    adc            Read analog values
-    dac            Write analog values
-    pwm            Write PWM
-    gpio           Get or set GPIO pins
-    spi            SPI mode
-    i2c            I2C mode
-    uart           UART mode
-    nfc            NFC mode
-    debug          Debug mode
- 
+    > help           Available commands
+       history        Command history
+       clear          Clear screen
+       show           Show information
+       logging        Turn logging on or off
+       sd             SD card management
+       adc            Read analog values
+       dac            Write analog values
+       pwm            Write PWM
+       gpio           Get or set GPIO pins
+       spi            SPI mode
+       i2c            I2C mode
+       2-wire         2-wire mode
+       uart           UART mode
+       nfc            NFC mode
+       can            CAN mode
+       sump           SUMP mode
+       jtag           JTAG mode
+       random         Random number
+       debug          Debug mode
+    
 ###show command
 - `show system` Display system Info (MCU, Flash, Kernel, Compiler ...)
 - `show memory` Display chibios memory informations
@@ -140,6 +144,38 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
        stop-bits      Stop bits (1/2)
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
+
+###Protocol 2-wire commands
+    > help 2-wire 
+    2-wire mode
+       device         2-wire device (1)
+       pull           GPIO pull (up/down/floating)
+       msb-first      Send/receive MSB first
+       lsb-first      Send/receive LSB first
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide
+
+###Protocol CAN commands
+    > help can
+    CAN mode
+       device         CAN device (1/2)
+       speed          Bus bitrate
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-CAN-guide
+
+###Protocol JTAG commands
+    > help jtag 
+    JTAG mode
+       device         JTAG device (1)
+       pull           GPIO pull (up/down/floating)
+       msb-first      Send/receive MSB first
+       lsb-first      Send/receive LSB first
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-JTAG-guide
+
+###Random number
+- `random` returns a 32bit random number from the MCU TRNG
+- `~` command in any mode sends a random byte
 
 ###Additional commands for HydraBus+HydraNFC:
     > nfc
