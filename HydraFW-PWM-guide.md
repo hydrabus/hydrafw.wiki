@@ -12,7 +12,7 @@ This guide is updated towards firmware [release HydraFW v0.5 Beta](https://githu
 - PWM1 is mapped on PB11 pin
 
 Syntax:
-- `frequency` PWM frequency in Hz \<value 1Hz to 42MHz\>
+- `frequency` PWM frequency integer value in Hz \<value 1Hz to 42MHz\> (support k, m suffix or no suffix)
   - Returns real frequency depending on Hardware (for frequency >10KHz error increase)
 
 - `duty-cycle` Duty Cycle in % \<value 0 to 100\>
