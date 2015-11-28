@@ -13,7 +13,7 @@ The PC serial port operates at full RS232 voltage levels
 (-13volts to +13volts) though, which are not compatible with the HydraBus.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.5 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.5-beta): **HydraFW (HydraBus) v0.5-beta-0-gc0bc1f0 2015-02-11** 
+This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-xxx** 
 
 ##Protocol configuration syntax description:
 
@@ -105,6 +105,17 @@ Any combination is fine, delimiter is required between each number/command, Exam
 uart1> 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4
 WRITE: 0xFF 0x00 0x01 0x80 0x55 0xAA 0xFF 0x11 0x11 0x11 0x11
 ```
+
+##Bridge mode
+Hydrabus can be used as a USB to UART bridge with the `bridge` command : 
+
+    > uart 
+    Device: UART1
+    Speed: 9600 bps
+    Parity: none
+    Stop bits: 1
+    uart1> bridge 
+    Interrupt by pressing user button.
 
 ##UART baudrate and error
 
