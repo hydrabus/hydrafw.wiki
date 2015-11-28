@@ -30,7 +30,9 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 - `stop-bits` with parameter `1` or `2` for number of stop bits
 
-- `exit` to exit SPI mode
+- `bridge` to enter USB <-> UART mode
+
+- `exit` to exit UART mode
 
 ```
 Note default value for device 1 or 2: 
