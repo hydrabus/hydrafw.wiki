@@ -81,7 +81,7 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-###**Protocol interaction example usage I2C1 write/read:**
+###**Protocol interaction example usage twowire1 write/read:**
 ```
 twowire1> 0x01 0x02 ~ r 0x00:4
 WRITE: 0x01 0x02 0xFF 
