@@ -132,6 +132,8 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `%` Delay 1mS. (%:1…1000000 for multiple delays)
 
+`~` Write a random byte. (~:10 repeats the same random byte 10 times) 
+
 ###**Protocol interaction example usage SPI1 write/read:**
 ```
 spi1> [ 0xFF r ] [ 0 r ] [ 1 r ] [ 0x80 r ] [ 0x55 r 0xAA r 0xFF r 0x11:4 r:4 ]
