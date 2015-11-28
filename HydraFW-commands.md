@@ -134,6 +134,16 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
+###Protocol 2-wire commands
+    > help 2-wire 
+    2-wire mode
+       device         2-wire device (1)
+       pull           GPIO pull (up/down/floating)
+       msb-first      Send/receive MSB first
+       lsb-first      Send/receive LSB first
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide
+
 ###Protocol UART commands
     > help uart
     Configuration: uart [device (1/2)> [speed (value in bauds)] [parity (none/even/odd)] [stop-bits (1/2)]
@@ -145,16 +155,6 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
-###Protocol 2-wire commands
-    > help 2-wire 
-    2-wire mode
-       device         2-wire device (1)
-       pull           GPIO pull (up/down/floating)
-       msb-first      Send/receive MSB first
-       lsb-first      Send/receive LSB first
-
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide
-
 ###Protocol CAN commands
     > help can
     CAN mode
@@ -162,6 +162,12 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guid
        speed          Bus bitrate
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-CAN-guide
+
+###SUMP mode
+    > help sump 
+    SUMP mode
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SUMP-guide
 
 ###Protocol JTAG commands
     > help jtag 
