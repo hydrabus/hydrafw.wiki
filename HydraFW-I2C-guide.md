@@ -83,6 +83,8 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `%` Delay 1mS. (%:1…1000000 for multiple delays)
 
+`~` Write a random byte. (~:10 repeats the same random byte 10 times) 
+
 ###**Protocol interaction example usage I2C1 write/read:**
 ```
 i2c1> [ 0x01 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4 [ 0x00 r:4 ]
