@@ -30,9 +30,9 @@ This guide is updated towards firmware [release HydraFW v0.5 Beta](https://githu
     - Frequencies available for SPI1: `320khz`, `650khz`, `1.31mhz`, `2.62mhz`, `5.25mhz`, `10.5mhz`, `21mhz`, `42mhz`
     - Frequencies available for SPI2: `160khz`, `320khz`, `650khz`, `1.31mhz`, `2.62mhz`, `5.25mhz`, `10.5mhz`, `21mhz`
 
-- `polarity` with parameter `0` or `1` for clock polarity value 
+- `polarity` with parameter `0` or `1` for clock polarity value (also called CPOL/CKP)
 
-- `phase` with parameter `0` or `1` for clock phase value
+- `phase` with parameter `0` or `1` for clock phase value (also called Clock Edge or CKE/CPHA)
 
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
 
