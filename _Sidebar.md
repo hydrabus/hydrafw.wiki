@@ -23,6 +23,7 @@
   * [2-wire guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide)
   * [UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
   * [CAN guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-CAN-guide)
+  * [JTAG guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-JTAG-guide)
   * [NFC/HydraNFC guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide)
   * [Tutorial HydraNFC](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
     * [Init GPIO/SPI](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize-gpio--spi-to-communicate-with-trf7970a)
