@@ -26,7 +26,7 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 - `mode` with parameter `master` or `slave` to choose master or slave SPI mode
 
-- `frequency` with frequency value (support `khz`, `mhz` suffix or no suffix)
+- `frequency` with frequency value (support `k` (for khz), `m` (for mhz) suffix or no suffix)
     - Frequencies available for SPI1: `320khz`, `650khz`, `1.31mhz`, `2.62mhz`, `5.25mhz`, `10.5mhz`, `21mhz`, `42mhz`
     - Frequencies available for SPI2: `160khz`, `320khz`, `650khz`, `1.31mhz`, `2.62mhz`, `5.25mhz`, `10.5mhz`, `21mhz`
 
