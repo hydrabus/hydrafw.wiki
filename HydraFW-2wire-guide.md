@@ -29,9 +29,11 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 ```
 Note default value: 
-    > 2-wire 
+    > 2-wire
     Device: twowire1
-    Frequency : 1000000Hz
+    GPIO resistor: floating
+    Frequency: 1000000Hz
+    Bit order: MSB first
 ```
 
 ###Configuration options:
