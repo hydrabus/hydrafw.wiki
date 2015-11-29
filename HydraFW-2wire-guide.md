@@ -11,7 +11,7 @@ Maximum voltage: 5.5volts (5volt safe)
 This is a raw 2-wire communication mode (similar to I2C, but with no ACK handling)
 ```
 
-This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-xxx**
+This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
 
 ##Protocol configuration syntax description:
 
