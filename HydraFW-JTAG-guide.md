@@ -34,6 +34,8 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 ```
 > jtag
 Device: JTAG1
+GPIO resistor: floating
+Bit order: LSB first
 ```
 
 ##Configuration options:
