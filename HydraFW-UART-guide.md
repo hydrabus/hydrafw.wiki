@@ -21,7 +21,7 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 - `device` with parameter `1` or `2` to choose UART device (1 or 2)
 
-- `speed` with integer baudrate value (can be followed by `k`, `m`)
+- `speed` with integer baudrate value (support `k`, `m` suffix or no suffix)
     - UART1 Baudrate from `1281` and up to `10.5M`
     - UART2 Baudrate from `640` and up to `5.25M`
     - Standard UART baudrate: 2400, 4800, 9600, 19200, 38400, 57600, 115200, 31250
