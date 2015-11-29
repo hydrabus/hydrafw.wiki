@@ -24,7 +24,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ##### HydraBus specific:
 - [x] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
-	###### TODO:
 	 - Enhance port speed
 	 - Enhance binary mode
 	 - Add support for TRST
@@ -33,8 +32,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ##### HydraNFC specific:
 - [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
  - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
-	###### TODO:
-	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
+   - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
  - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 ###HydraFW TODO/IDEA:
