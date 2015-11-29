@@ -15,17 +15,17 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 - `show` Show JTAG parameters or `show pins` Show pins used in this mode
 
-- `tck`, `tms`, `tdi` and `tdo` with an integer parameter to set the corresponding pin on PB (`tms 1` sets TMS on pin PB1)
-
 - `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
 
+- `tck`, `tms`, `tdi` and `tdo` with an integer parameter to set the corresponding pin on PB (`tms 1` sets TMS on pin PB1)
+
+- `brute` with `bypass` or `idcode` parameters is used to discover JTAG ports on an unknown device.
+
 - `bypass` to query the number of devices in the JTAG chain.
 
 - `idcode` to get the devices IDCODEs in the JTAG chain.
-
-- `brute` with `bypass` or `idcode` parameters is used to discover JTAG ports on an unknown device.
 
 - `openocd` to switch to openOCD mode. See [OpenOCD guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-OpenOCD-guide)
 
