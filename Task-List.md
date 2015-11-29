@@ -3,64 +3,6 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
 
-###HydraFW v0.6 (Work In Progress to be released soon):
-
-##### Generic:
-- [X] Update of [tokenline](https://github.com/biot/tokenline), now both T_ARG_INT and T_ARG_FLOAT take **k**, **m** and **g** suffixes and apply a decimal factor on both argument types.
-It is always compatible with old syntax **khz**, **mhz**, **ghz** (only first character is checked).
-
-##### HydraBus specific:
-- [X] Added mode **2-wire** (support frequency up to 1MHz) (thanks to [Baldanos](https://github.com/Baldanos))
-- [X] Added new token **~** (T_TILDE) to write random byte (thanks to [Baldanos](https://github.com/Baldanos))
-- [X] Random number generator (using STM32 hardware RNG) see command **random** which returns a 32bit random number in hex (thanks to [Baldanos](https://github.com/Baldanos))
-- [x] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
-	###### Features:
-	 - Classic JTAG (TDI/TDO/TMS/TCK)
-	 - Can be used with command line
-	 - BusPirate-compatible OpenOCD binary mode (**openocd** command)
-	 - Can scan a JTAG bus with IDCODE and BYPASS methods (**idcode** and **bypass** commands)
-	 - Can try to find JTAG bus on all GPIOB pins (like JTAGulator) (**brute** command)
-
-	###### TODO:
-	 - Enhance port speed
-	 - Enhance binary mode
-	 - Add support for TRST
-	 - Add support for MSB/LSB when reading
-
-	For more details see Pull request: software JTAG mode #20 https://github.com/bvernoux/hydrafw/pull/20 
-- [x] Logic Analyzer mode new command **sump** up to 1MHz 16chan with SUMP support (thanks to [Baldanos](https://github.com/Baldanos))
- - Compatible with ols-0.9.7.2 see http://ols.lxtreme.nl see also ols profile for hydrabus
-https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
- - Compatible with sigrok: sigrok-cli & PulseView see http://sigrok.org
-
-- [x] CAN mode (thanks to [Baldanos](https://github.com/Baldanos) & [smillier](https://github.com/smillier))
-
-	Needs a dedicated shield to communicate with a real CAN bus (see https://github.com/smillier/HydraOBD)
-
-	###### Hardware HydraOBD Shield:
-	 - Work in progress see https://github.com/smillier/HydraOBD
-
-	###### Features:
-	 - Support CAN bus 1 or 2 (speed up to 2M)
-	 - Support **read**, read **continuous**, write, **id** and **filter** commands
-
-- [x] UART: Raw mode sniffer added see command **bridge** in uart mode (thanks to [Baldanos](https://github.com/Baldanos))
-- [x] UART: fix bug in baudrate->BRR (thanks to [doegox](https://github.com/doegox))
-
-##### HydraNFC specific:
-- [x] HydraNFC Tag Emulation UID Mifare 1K & ISO14443A
- - Mifare Emulation (Anticol+UID+HALT) see new command **emul-mifare**
- - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
-
-	###### TODO:
-	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
-
-- [x] Rename command **mifare** to **typea** (ISO14443A) as it was not specific to MIFARE
-- [x] **scan** command now support 4 and 7bytes UID (thanks to [NicoHub](https://github.com/NicoHub))
-- [x] Sniffer new command **sniff-dbg** with following new features:
- - Add after each 8bits/byte the parity (ASCII char "0" or "1" + space)
- - End Of Frame Timestamp + RSSI
-
 ###HydraFW v0.7 TODO:
 
 ##### Generic:
@@ -80,8 +22,19 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
   - [ ] In Firmware for USB1 and USB2(using Raw Bulk IN/OUT dedicated to binary mode) supporting SPI, I2C, UART.
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
+##### HydraBus specific:
+- [x] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
+	###### TODO:
+	 - Enhance port speed
+	 - Enhance binary mode
+	 - Add support for TRST
+	 - Add support for MSB/LSB when reading
+
 ##### HydraNFC specific:
 - [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
+ - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
+	###### TODO:
+	More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
  - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 ###HydraFW TODO/IDEA:
@@ -141,7 +94,7 @@ https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
 ###DONE (please test with HydraFW v0.6):
-- [ ] CAN with HydraOBD Shield
+- [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [ ] 2-wire (I have tested mainly the write with different speed need to check the read ...)
 - [ ] Logic Analyzer mode (to do more tests)
