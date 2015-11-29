@@ -17,7 +17,8 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 - `device` with parameter `1` or `2` to choose CAN device (1 or 2)
 
-- `speed` with integer bitrate value (can be followed by `k`, `m`) up to 2Mb/s
+- `speed` with integer bitrate value (support `k`, `m` suffix or no suffix)
+    - speed up to 2Mb/s
 
 - `id` with value specifies the frame identifier to be set
 
