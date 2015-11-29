@@ -19,7 +19,7 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 - `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
-- `frequency` with frequency value (support `khz`, `mhz` suffix or no suffix)
+- `frequency` with floating frequency value (support `k` (for khz), `m` (for mhz) suffix or no suffix)
     - Frequencies available: up to 1MHz
 
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
