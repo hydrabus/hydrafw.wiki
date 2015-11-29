@@ -11,15 +11,17 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 - `Usage: adc <adc1/tempsensor/vrefint/vbat> [period (nb ms)] [samples (nb sample)/continuous]`
 - `adc1` is mapped on PA1 pin
-- `tempsensor` Temperature sensor is mapped internally in MCU
-- `vrefint` Internal reference voltage is mapped internally in MCU
-- `vbat` VBAT voltage is mapped internally in MCU
+- `tempsensor` Temperature sensor (mapped internally in MCU)
+- `vrefint` Internal reference voltage (mapped internally in MCU)
+- `vbat` VBAT voltage (mapped internally in MCU)
 
 Syntax:
 - `adc1`, `tempsensor`, `vrefint` or `vbat` to choose one or more ADC device
   - Return value in Volt
 
-- `sample` Number of samples to read
+- `period` Delay between samples (msec) (support `k`, `m` suffix or no suffix)
+
+- `sample` Number of samples (support `k`, `m` suffix or no suffix)
 
 - `continuous` Read continuously
 
