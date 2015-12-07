@@ -28,6 +28,81 @@ You can also define options for `scan` like `continuous` mode and its `period` (
 
 To stop a `scan continuous` just press `UBTN`.
 
+#Emul ISO 14443A Tag UID
+* Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
+* Example to emulate ISO 14443A tag UID type following commands:
+```
+NFC> emul-3a
+NFC Tag Emulation UID SDD started
+Press user button(UBTN) to stop.
+```
+Launch an other shell with a NFC dongle reader like SCM Micro / SCL3711-NFC&RW:
+
+Note:
+* nfc-anticol.exe used in this example is a tool part of [libnfc 1.7.1](https://github.com/nfc-tools/libnfc/releases/tag/libnfc-1.7.1)
+* HydraNFC Antenna is on top of SCM Micro / SCL3711-NFC reader
+
+```
+nfc-anticol.exe -t
+NFC reader: SCM Micro / SCL3711-NFC&RW opened
+
+Sent bits:     26 (7 bits)
+Response after 1176 cycles
+Received bits: 04  00
+Sent bits:     93  20
+Response after 1176 cycles
+Received bits: cd  81  5f  76  65
+Sent bits:     93  70  cd  81  5f  76  65  d1  86
+Response after 1176 cycles
+Received bits: 20  fc  70
+Sent bits:     e0  50  bc  a5
+Received bits:
+Sent bits:     50  00  57  cd
+Received bits:
+
+Found tag with
+ UID: cd815f76
+ATQA: 0004
+ SAK: 20
+```
+
+#Emul Mifare Tag UID
+* Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
+* Example to emulate Mifare One tag UID type following commands:
+```
+NFC> emul-mifare
+NFC Emulation Mifare One UID started
+Press user button(UBTN) to stop.
+```
+Launch an other shell with a NFC dongle reader like SCM Micro / SCL3711-NFC&RW:
+
+Note:
+* nfc-anticol.exe used in this example is a tool part of [libnfc 1.7.1](https://github.com/nfc-tools/libnfc/releases/tag/libnfc-1.7.1)
+* HydraNFC Antenna is on top of SCM Micro / SCL3711-NFC reader
+
+```
+>nfc-anticol.exe -t
+NFC reader: SCM Micro / SCL3711-NFC&RW opened
+
+Sent bits:     26 (7 bits)
+Response after 1160 cycles
+Received bits: 04  00
+Sent bits:     93  20
+Response after 1156 cycles
+Received bits: cd  81  5f  76  65
+Sent bits:     93  70  cd  81  5f  76  65  d1  86
+Response after 1152 cycles
+Received bits: 08  b6  dd
+Sent bits:     50  00  57  cd
+Received bits:
+
+Found tag with
+ UID: cd815f76
+ATQA: 0004
+ SAK: 08
+```
+Note: Timing can be adjusted to be compliant as expected **Response after** shall be 1172 cycles.
+
 #Unique NFC sniffer design
 
 HydraNFC firmware called HydraFW (requires HydraBus) can sniff ISO14443A PICC and PCD both sides in real-time without any loss (with an ultra optimized synchronization, LUT and asm optimization and of course with the help of TI TRF7970A special raw mode with data sampled @3.39MHz using SPI slave with DMA circular buffer).
