@@ -29,6 +29,8 @@
     * [Init GPIO/SPI](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize-gpio--spi-to-communicate-with-trf7970a)
     * [Read ISO15693 Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize--read-iso15693vicinity-tag)
     * [Read Mifare Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize--read-iso14443amifare-tag)
+    * [Emul ISO14443a Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#emul-iso-14443a-tag-uid)
+    * [Emul Mifare Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#emul-mifare-tag-uid)
     * [TRF7970A commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#trf7970a-commands-slos743k--august-2011--revised-april-2014-)
 
 # How to Help
