@@ -187,10 +187,13 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-JTAG-guide
     > nfc
     NFC> help
     show           Show NFC parameters
-    mifare         MIFARE (ISO14443A)
+    typea          TypeA (ISO14443A => MIFARE...)
     vicinity       Vicinity (ISO/IEC 15693)
     scan           Scan
     sniff          Sniff (ISO14443A only)
+    sniff-dbg      Sniff debug (ISO14443A only)
+    emul-mifare    Emul Tag Mifare UID
+    emul-3a        Emul Tag ISO14443A SDD UID
     exit           Exit NFC mode
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide
