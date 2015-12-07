@@ -25,6 +25,8 @@
   * [CAN guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-CAN-guide)
   * [JTAG guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-JTAG-guide)
   * [NFC/HydraNFC guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide)
+    * [Read UID of an ISO/IEC_14443 Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-of-an-isoiec_14443-tag-only-type-a-limited-to-4bytes-uid)
+    * [Read UID of an ISO/IEC 15693 Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-of-an-isoiec-15693-tag)
     * [Emul ISO14443a Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#emul-iso-14443a-tag-uid)
     * [Emul Mifare Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#emul-mifare-tag-uid)
     * [Unique NFC sniffer design](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#unique-nfc-sniffer-design)
