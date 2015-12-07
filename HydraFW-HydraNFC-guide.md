@@ -37,8 +37,6 @@ NFC Tag Emulation UID SDD started
 Press user button(UBTN) to stop.
 ```
 Launch an other shell with a NFC dongle reader like SCM Micro / SCL3711-NFC&RW:
-
-Note:
 * nfc-anticol.exe used in this example is a tool part of [libnfc 1.7.1](https://github.com/nfc-tools/libnfc/releases/tag/libnfc-1.7.1)
 * HydraNFC Antenna is on top of SCM Micro / SCL3711-NFC reader
 
@@ -75,8 +73,6 @@ NFC Emulation Mifare One UID started
 Press user button(UBTN) to stop.
 ```
 Launch an other shell with a NFC dongle reader like SCM Micro / SCL3711-NFC&RW:
-
-Note:
 * nfc-anticol.exe used in this example is a tool part of [libnfc 1.7.1](https://github.com/nfc-tools/libnfc/releases/tag/libnfc-1.7.1)
 * HydraNFC Antenna is on top of SCM Micro / SCL3711-NFC reader
 
