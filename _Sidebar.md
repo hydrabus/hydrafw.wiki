@@ -31,6 +31,9 @@
     * [Read Mifare Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize--read-iso14443amifare-tag)
     * [Emul ISO14443a Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#emul-iso-14443a-tag-uid)
     * [Emul Mifare Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#emul-mifare-tag-uid)
+    * [Unique NFC sniffer design](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#unique-nfc-sniffer-design)
+    * [Launch NFC sniffer from console](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#launch-nfc-sniffer-from-console)
+    * [Autonomous/stand-alone sniffer mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#autonomousstand-alone-sniffer-mode)
     * [TRF7970A commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#trf7970a-commands-slos743k--august-2011--revised-april-2014-)
 
 # How to Help
