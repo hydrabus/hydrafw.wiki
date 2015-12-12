@@ -91,7 +91,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
-###DONE (please test with HydraFW v0.6):
+###DONE (please test with [HydraFW v0.6](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta)):
 - [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [ ] 2-wire (I have tested mainly the write with different speed need to check the read ...)
