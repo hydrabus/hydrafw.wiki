@@ -54,7 +54,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - [ ] 1/2/3 Wire with mode sniffer, read and write (depending on feedback)
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
-  - [ ] Nand Flash x8 and x16 support (see https://github.com/bvernoux/hydrafw/issues/12)
+  - [ ] Nand Flash x8 and x16 support (see [Nand support #12](https://github.com/bvernoux/hydrafw/issues/12))
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/bvernoux/hydrafw/issues/21))
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - [ ] NFC:
