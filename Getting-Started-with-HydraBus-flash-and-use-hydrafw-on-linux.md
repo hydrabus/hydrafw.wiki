@@ -34,7 +34,7 @@ Alternative way is to build yourself hydrafw see https://github.com/bvernoux/hyd
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
 
 Before this step you shall [Build the firmware](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux) or [Download and extract hydrafw build release](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux#download-and-extract-hydrafw-build-release).
-> Note: If your board firmware is HydraFW v0.5 or more, you can just keep pressing UBTN button at PowerON/Reset in order to enter USB DFU and you do not need any jumper wire.
+> Note: If your board is a v1.0 Rev1_2 or if your board is a v1.0 Rev1_1 with firmware HydraFW v0.5 or more, you can just keep pressing UBTN button at PowerON/Reset in order to enter USB DFU and you do not need any jumper wire.
 
 > If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter.
 
