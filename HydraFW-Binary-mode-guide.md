@@ -29,17 +29,17 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 ###SPI mode
 Once the SPI mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` Puts the CS pin low
-- `0b00000011` Puts the CS pin high
-- `0b00000100` Write-then-read (see below)
-- `0b00000101` Write-then-read with no chip select (see below)
-- `0b00001101` Sniff all SPI trafic (see below)
-- `0b00001110` Sniff SPI data when CS is low
-- `0b00001111` Sniff SPI data when CS is high
-- `0b0001xxxx` Bulk SPI transfer
-- `0b01000000` configure peripherals
-- `0b01100xxx` Set SPI speed
-- `0b10000xyz` Configure SPI port
+- `0b00000010` Puts the CS pin low. Returns `0x01`
+- `0b00000011` Puts the CS pin high. Returns `0x01`
+- `0b00000100` Write-then-read (see below).
+- `0b00000101` Write-then-read with no chip select (see below).
+- `0b00001101` Sniff all SPI trafic (see below).
+- `0b00001110` Sniff SPI data when CS is low.
+- `0b00001111` Sniff SPI data when CS is high.
+- `0b0001xxxx` Bulk SPI transfer.
+- `0b01000000` configure peripherals.
+- `0b01100xxx` Set SPI speed.
+- `0b10000xy0` Configure SPI port.
 
 ####Write-then-read operation (`0b00000100` - `0b00000101`)
 This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
@@ -73,10 +73,11 @@ The three last bits will select the speed (int bits/sec) within the following li
 - `0b101` => 10500000
 - `0b110` => 21000000
 - `0b111` => 42000000
+This commands returns `0x01` if successful, `0x00` in case of error.
 
 ####Configure SPI port (`0b10000xy0`)
 This allows to set the following parameters : 
 - `x` sets the polarity value
 - `y` sets the clock phase
 See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
-
+This commands returns `0x01` if successful, `0x00` in case of error.
