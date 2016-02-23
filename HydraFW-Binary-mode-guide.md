@@ -49,3 +49,14 @@ Byte 1           2          3          4          5         6        ...
 |----------|----------|----------|----------|----------|----------|------...
  [command]    [Bytes to write]      [Bytes to read]       [Data to write
 ```
+The bytes to read/write are in little-endian format.
+All data will be buffered before being sent to the SPI bus. Read data will also be buffered on the Hydrabus before being sent back to the user.
+In normal mode (`0b00000100`), CS is pulled low before sending the data. In no CS mode (`0b00000101`), the CS pin is not driven at all.
+
+More information can be found here : http://dangerousprototypes.com/docs/SPI_(binary)#00000100_-_Write_then_read
+
+####SPI sniffer
+To be done
+
+####Bulk SPI transfer (`0b0001xxxx`)
+In this mode, the last 4 bits of the command define the number of bytes to write. The same number of bytes will be read and sent back to the user.
