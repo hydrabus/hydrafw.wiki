@@ -43,3 +43,9 @@ Once the SPI mode has been selected, the following commands are available :
 
 ####Write-then-read operation
 This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
+Format : 
+```
+Byte 1           2          3          4          5         6        ...
+|----------|----------|----------|----------|----------|----------|------...
+ [command]    [Bytes to write]      [Bytes to read]       [Data to write
+```
