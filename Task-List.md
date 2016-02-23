@@ -5,9 +5,11 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ###HydraFW v0.7 TODO:
 
-##### HydraBus specific:
+##### Generic:
 - [ ] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...
-- [ ] Implement Binary Mode (compatible with BusPirate [BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
+
+##### HydraBus specific:
+- [ ] Implement Binary Mode with USB CDC (compatible with BusPirate [BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
     - [ ] SPI mode
     - [ ] I2C mode
     - [ ] UART mode
@@ -29,7 +31,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] Implement new SD card driver(replace the one from chibios) based on [STM32Cube HAL](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz).
   - [ ] Check possibility to avoid IRQ and use DMA for microSD access in order to use microSD to read/write during real-time task (SPI/UART/I2C sniffer, read ADC, read GPIO, NFC sniffer/log...)
-- [ ] Add binary mode:
+- [ ] Implemente Binary Mode (Raw Bulk IN/OUT):
   - [ ] In Firmware for USB1 and USB2(using Raw Bulk IN/OUT dedicated to binary mode) supporting SPI, I2C, UART.
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
