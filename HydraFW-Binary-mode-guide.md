@@ -73,11 +73,14 @@ The three last bits will select the speed (int bits/sec) within the following li
 - `0b101` => 10500000
 - `0b110` => 21000000
 - `0b111` => 42000000
+
 This commands returns `0x01` if successful, `0x00` in case of error.
 
 ####Configure SPI port (`0b10000xy0`)
 This allows to set the following parameters : 
 - `x` sets the polarity value
 - `y` sets the clock phase
+
 See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
+
 This commands returns `0x01` if successful, `0x00` in case of error.
