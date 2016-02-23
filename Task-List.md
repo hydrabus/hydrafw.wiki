@@ -9,7 +9,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...
 
 ##### HydraBus specific:
-- [ ] Implement Binary Mode with USB CDC (compatible with BusPirate [BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
+- [ ] Implement Binary Mode (USB CDC compatible with BusPirate [BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
     - [ ] SPI mode
     - [ ] I2C mode
     - [ ] UART mode
