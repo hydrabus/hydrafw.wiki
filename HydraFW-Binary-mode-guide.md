@@ -39,7 +39,7 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b0001xxxx` Bulk SPI transfer
 - `0b01000000` configure peripherals
 - `0b01100xxx` Set SPI speed
-- `0b10000000` Configure SPI port
+- `0b10000xyz` Configure SPI port
 
 ####Write-then-read operation (`0b00000100` - `0b00000101`)
 This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
@@ -63,7 +63,8 @@ In this mode, the last 4 bits of the command define the number of bytes to write
 Hydrabus will wait for the defined number of bytes, send a `0x01` (acknowledge) then the number of read bytes.
 
 ####Set SPI speed (`0b01100xxx`)
-This command sets the SPI device bitrate. The three last bits will select the speed within the following list : 
+This command sets the SPI device bitrate.
+The three last bits will select the speed (int bits/sec) within the following list : 
 - `0b000` => 320000
 - `0b001` => 650000
 - `0b010` => 1310000
@@ -72,3 +73,10 @@ This command sets the SPI device bitrate. The three last bits will select the sp
 - `0b101` => 10500000
 - `0b110` => 21000000
 - `0b111` => 42000000
+
+####Configure SPI port (`0b10000xy0`)
+This allows to set the following parameters : 
+- `x` sets the polarity value
+- `y` sets the clock phase
+See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
+
