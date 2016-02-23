@@ -12,7 +12,7 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
   - CAN (Since https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1)
 
 ##Usage
-###Open binary mode
+###Enter binary mode
 Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string `BBIO1`
 
 ###Main mode commands
