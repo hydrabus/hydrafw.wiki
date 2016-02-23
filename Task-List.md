@@ -34,7 +34,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
 ##### HydraBus specific:
-- [x] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
+- [ ] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
 	 - Enhance port speed
 	 - Enhance binary mode
 	 - Add support for TRST
