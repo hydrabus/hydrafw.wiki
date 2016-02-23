@@ -3,7 +3,18 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
 
-###HydraFW v0.7 TODO:
+###HydraFW v0.8 TODO:
+
+##### HydraBus specific:
+- [ ] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...
+- [ ] Implement Binary Mode (compatible with BusPirate [BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
+    - [ ] SPI mode
+    - [ ] I2C mode
+    - [ ] UART mode
+    - [ ] JTAG mode
+    - [ ] CAN mode
+
+###HydraFW v0.8 TODO:
 
 ##### Generic:
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
