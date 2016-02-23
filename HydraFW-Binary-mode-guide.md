@@ -11,6 +11,8 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
   - JTAG/OpenOCD (Since https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81)
   - CAN (Since https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1)
 
+**Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
+
 ##Usage
 ###Enter binary mode
 Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string `BBIO1`
