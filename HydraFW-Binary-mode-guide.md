@@ -41,6 +41,5 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b01100xxx` Set SPI speed
 - `0b10000000` Configure SPI port
 
-
-
-
+####Write-then-read operation
+This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
