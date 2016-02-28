@@ -10,11 +10,11 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ##### HydraBus specific:
 - [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (USB CDC compatible with [BusPirate BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
-    - [ ] SPI mode
+    - [ ] SPI mode (thanks to [Baldanos](https://github.com/Baldanos))
     - [ ] I2C mode
     - [ ] UART mode
-    - [ ] JTAG mode
-    - [ ] CAN mode
+    - [ ] JTAG mode (thanks to [Baldanos](https://github.com/Baldanos))
+    - [ ] CAN mode (thanks to [Baldanos](https://github.com/Baldanos))
 
 ###HydraFW v0.8 TODO:
 
