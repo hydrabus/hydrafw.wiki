@@ -7,9 +7,9 @@
 Like the bus pirate, HydraBus can be used inwith a more compact protocol which allows scripting its usage
 - Syntax is similar to bus pirate (where applicable)
 - Currently supported modes : 
-  - SPI (Since https://github.com/bvernoux/hydrafw/commit/a6c9697a7f69feabd5f0452d7940fcfad4630b5e)
-  - JTAG/OpenOCD (Since https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81)
-  - CAN (Since https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1)
+  - SPI (Since [a6c9697a7f69feabd5f0452d7940fcfad4630b5e](https://github.com/bvernoux/hydrafw/commit/a6c9697a7f69feabd5f0452d7940fcfad4630b5e))
+  - JTAG/OpenOCD (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
+  - CAN (Since [da87a52f0078185c5a3df9d2279181216ec442a1](https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1))
 
 **Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
 
@@ -27,3 +27,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000110` JTAG mode. Returns `OCD1`
 - `0b00001000` CAN mode. Returns `CAN1`
 - `0b00001111` Returns to console mode.
+
+##Related information
+Information about the bus pirate binary mode is available here : 
+http://dangerousprototypes.com/2009/10/09/bus-pirate-raw-bitbang-mode/
