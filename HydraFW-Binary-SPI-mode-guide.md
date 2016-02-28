@@ -37,7 +37,7 @@ To be done
 
 ###Bulk SPI transfer (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). The same number of bytes will be read and sent back to the user.
-Hydrabus will wait for the defined number of bytes, send a `0x01` (acknowledge) then the number of read bytes.
+Hydrabus will wait for the defined number of bytes, send a `0x01` (acknowledge) then the read bytes.
 
 ###Set SPI speed (`0b01100xxx`)
 This command sets the SPI device bitrate.
