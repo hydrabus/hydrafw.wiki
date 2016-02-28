@@ -61,3 +61,45 @@ This allows to set the following parameters :
 See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
+
+##Example script
+The following python script can be used to read 4096 bytes from a SPI EEPROM : 
+```python
+import hexdump
+import serial
+import struct
+
+#Open serial port
+ser = serial.Serial('/dev/ttyACM0', 115200)
+
+#Open binary mode
+for i in xrange(20):
+    ser.write("\x00")
+if "BBIO1" not in ser.read(5):
+    print "Could not get into binary mode"
+    quit()
+
+# Switching to SPI mode
+ser.write('\x01')
+if "SPI1" not in  ser.read(4):
+    print "Cannot set SPI mode"
+    quit()
+
+# Reading information
+while (addr < 4096*size):
+#Write-then-read. 4 bytes to write, 4096 bytes to read 
+ser.write('\x04\x00\x04\x10\x00')
+#Read command(\x03) and starting address (\x00\x00\x00)
+ser.write('\x03\x00\x00\x00')
+#Hydrabus will send \x01 in case of success...
+ser.read(1)
+#...followed by 4096 read bytes
+buff += ser.read(4096)
+
+print hexdump.hexdump(buff)
+
+#Return to main binary mode
+ser.write('\x00')
+#reset to console mode
+ser.write('\x0F\n')
+```
