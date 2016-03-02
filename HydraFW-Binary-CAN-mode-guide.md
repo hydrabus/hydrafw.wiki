@@ -11,6 +11,7 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b00000101` Enable filter.
 - `0b0000011x` Set filter value.
 - `0b00001xxx` Write CAN packet.
+- `0b01100xxx` Set CAN speed.
 
 ##Command details
 ###Read Packet (`0b00000010`)
@@ -49,6 +50,22 @@ This commands returns `0x01` if successful, `0x00` in case of error.
 
 ###Write packet (`0b00001xxx`)
 In this mode, the last 3 bits of the command define the number of bytes to write (from 1 to 8) (Command `0b00001000` will send 1 byte). Once this command has been sent, Hydrabus expects the according number of data bytes to be sent.
+
+This commands returns `0x01` if successful, `0x00` in case of error.
+
+###Set speed (`0b01100xxx`)
+This command sets the CAN device bitrate.
+The three last bits will select the speed (int bits/sec) within the following list : 
+- `0b000` => 2000000
+- `0b001` => 1000000
+- `0b010` => 500000
+- `0b011` => 250000
+- `0b100` => 125000
+- `0b101` => 100000
+- `0b110` => 50000
+- `0b111` => 40000
+
+The default speed is still 500000 b/s.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
