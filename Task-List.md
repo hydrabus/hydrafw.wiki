@@ -81,6 +81,10 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz)
     - [ ] Emulation Tag Mifare One UID in Alpha (timings are not compliant, need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_mifare.c
     - [ ] Emulation Tag ISO14443A Tag UID in Alpha (need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_14443a_sdd.c
+  - [ ] Read MIFARE tag:
+    - [ ] Read MIFARE Ultralight tag data ...
+    - [ ] Read MIFARE Classic 1K tag data ...
+
 - [ ] Add new utilities:
   - [ ] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
