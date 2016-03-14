@@ -41,6 +41,7 @@
   * [Binary mode guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
     * [Binary SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide)
     * [Binary CAN guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide)
+    * [Binary PIN guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide)
 
 # How to Help
   * [Task List / TODO](https://github.com/bvernoux/hydrafw/wiki/Task-List)
