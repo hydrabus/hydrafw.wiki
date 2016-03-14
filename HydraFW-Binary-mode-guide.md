@@ -10,6 +10,7 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
   - SPI (Since [a6c9697a7f69feabd5f0452d7940fcfad4630b5e](https://github.com/bvernoux/hydrafw/commit/a6c9697a7f69feabd5f0452d7940fcfad4630b5e))
   - JTAG/OpenOCD (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
   - CAN (Since [da87a52f0078185c5a3df9d2279181216ec442a1](https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1))
+  - PIN (Since [e9451c71dfbe44fe5623be493c0cfa1c307aae29](https://github.com/bvernoux/hydrafw/commit/e9451c71dfbe44fe5623be493c0cfa1c307aae29))
 
 **Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
 
