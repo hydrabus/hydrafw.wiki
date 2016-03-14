@@ -26,6 +26,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000101` Raw-wire mode. returns `RAW1` TO BE DONE
 - `0b00000110` JTAG mode. Returns `OCD1`
 - `0b00001000` [CAN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) Returns `CAN1`
+- `0b00001001` [PIN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) Returns `PIN1`
 - `0b00001111` Returns to console mode.
 
 ##Related information
