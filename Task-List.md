@@ -10,12 +10,12 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ##### HydraBus specific:
 - [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (USB CDC compatible with [BusPirate BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
-    - [x] [SPI mode](https://github.com/bvernoux/hydrafw/commit/a6c9697a7f69feabd5f0452d7940fcfad4630b5e) (thanks to [Baldanos](https://github.com/Baldanos))
-    - [x] [PIN mode](https://github.com/bvernoux/hydrafw/commit/2aac1090df88bbdfda023f0fb0fb398f3e5aa311) to manage up to 8 GPIO pins (thanks to [Baldanos](https://github.com/Baldanos))
+    - [x] [SPI mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
+    - [x] [PIN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) to manage up to 8 GPIO pins (thanks to [Baldanos](https://github.com/Baldanos))
     - [ ] I2C mode
     - [ ] UART mode
-    - [x] [OpenOCD JTAG](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81) mode (thanks to [Baldanos](https://github.com/Baldanos))
-    - [x] [CAN mode](https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1) (thanks to [Baldanos](https://github.com/Baldanos))
+    - [x] OpenOCD JTAG mode see [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)(thanks to [Baldanos](https://github.com/Baldanos))
+    - [x] [CAN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
 
 ###HydraFW v0.8 TODO:
 
