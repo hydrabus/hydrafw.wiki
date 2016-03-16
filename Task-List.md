@@ -20,6 +20,25 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW v0.8 TODO:
 
 ##### Generic:
+- TBD
+
+##### HydraBus specific:
+- [ ] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
+	 - Enhance port speed
+	 - Enhance binary mode
+	 - Add support for TRST
+	 - Add support for MSB/LSB when reading
+
+##### HydraNFC specific:
+- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
+ - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
+   - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
+ - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
+
+###HydraFW TODO/IDEA:
+
+##### Generic:
+To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.com/ChibiOS/ChibiOS) USB CDC driver performances.
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement for USB1, USB Composite with:
     - [ ] USB CDC(for terminal)
@@ -37,19 +56,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
 ##### HydraBus specific:
-- [ ] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
-	 - Enhance port speed
-	 - Enhance binary mode
-	 - Add support for TRST
-	 - Add support for MSB/LSB when reading
-
-##### HydraNFC specific:
-- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
- - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
-   - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
- - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
-
-###HydraFW TODO/IDEA:
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
@@ -70,6 +76,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
   - [ ] Nand Flash x8 and x16 support (see [Nand support #12](https://github.com/bvernoux/hydrafw/issues/12))
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/bvernoux/hydrafw/issues/21))
+
+##### HydraNFC specific:
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - [ ] NFC:
   - [ ] Scan:
@@ -86,6 +94,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
     - [ ] Read MIFARE Ultralight tag data ...
     - [ ] Read MIFARE Classic 1K tag data ...
 
+##### other:
 - [ ] Add new utilities:
   - [ ] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
