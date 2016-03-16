@@ -14,8 +14,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
     - [x] [PIN mode](https://github.com/bvernoux/hydrafw/commit/2aac1090df88bbdfda023f0fb0fb398f3e5aa311) to manage up to 8 GPIO pins (thanks to [Baldanos](https://github.com/Baldanos))
     - [ ] I2C mode
     - [ ] UART mode
-    - [ ] JTAG mode (thanks to [Baldanos](https://github.com/Baldanos))
-     - [OpenOCD mode](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81)
+    - [x] [OpenOCD JTAG](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81) mode (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [CAN mode](https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1) (thanks to [Baldanos](https://github.com/Baldanos))
 
 ###HydraFW v0.8 TODO:
