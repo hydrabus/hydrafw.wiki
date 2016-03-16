@@ -38,6 +38,21 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW TODO/IDEA:
 
 ##### Generic:
+
+- [ ] Add new utilities:
+  - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => Already supported by [Binary SPI mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
+  - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
+  - [ ] Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
+
+- [ ] Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/bvernoux/hydrafw/wiki#hydrabus-usb-vidpid):
+  - [ ] USB DFU boot like implemented in actual firmware by keeping UBTN pressed during power ON.
+  - [ ] Read a configuration file from SDcard(if present) and boot a custom firmware from SDcard(execution in SRAM).
+  - [ ] other idea TBD.
+
+- [ ] Protection/Debug features(for developer):
+  - [ ] Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
+  - [ ] Implement advanced stack overflow/underflow protection using M4F MPU
+
 To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.com/ChibiOS/ChibiOS) USB CDC driver performances.
 - [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement for USB1, USB Composite with:
@@ -93,21 +108,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Read MIFARE tag:
     - [ ] Read MIFARE Ultralight tag data ...
     - [ ] Read MIFARE Classic 1K tag data ...
-
-##### other:
-- [ ] Add new utilities:
-  - [ ] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS)
-  - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
-  - [ ] Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
-
-- [ ] Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/bvernoux/hydrafw/wiki#hydrabus-usb-vidpid):
-  - [ ] USB DFU boot like implemented in actual firmware by keeping UBTN pressed during power ON.
-  - [ ] Read a configuration file from SDcard(if present) and boot a custom firmware from SDcard(execution in SRAM).
-  - [ ] other idea TBD.
-
-- [ ] Protection/Debug features(for developer):
-  - [ ] Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
-  - [ ] Implement advanced stack overflow/underflow protection using M4F MPU
 
 ###Hardware Extension/Shield
 - [ ] Extension using EEPROM:
