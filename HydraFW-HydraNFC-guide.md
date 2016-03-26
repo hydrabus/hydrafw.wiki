@@ -2,7 +2,7 @@
 
 This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
 
-#Read UID of an [ISO/IEC_14443](http://en.wikipedia.org/wiki/ISO/IEC_14443) Tag (Only Type A, limited to 4Bytes UID)
+#Read UID of an [ISO/IEC_14443](http://en.wikipedia.org/wiki/ISO/IEC_14443) Tag (Only Type A, 4 or 7Bytes UID)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to read Mifare UID type following commands:
 ```
