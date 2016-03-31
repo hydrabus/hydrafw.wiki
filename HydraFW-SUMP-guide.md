@@ -15,7 +15,7 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 
 Since this is a binary-only mode, no configuration can be made in the console.
 
-##Usage example
+##Usage example OLS client
 - Download [OLS client](http://ols.lxtreme.nl/#download) and copy [ols.profile-hydrabus.cfg](https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg) in the `plugins/` directory.
 - Using `screen`, connect to HydraFW console and enter SUMP mode : 
     ```
@@ -28,7 +28,23 @@ Since this is a binary-only mode, no configuration can be made in the console.
 - Enter the Hydrabus serial port, and click `Show device metadata`. Device type should be automatically set to _Hydrabus_
 - Click `Capture`
 
-To return to the command line, just press UBTN
+To return to the command line (exit SUMP), just press UBTN
+
+##Usage example sigrok / Pulseview
+- Download [sigrok-cli or PulseView](http://sigrok.org/wiki/Downloads)
+- Using `screen`, connect to HydraFW console and enter SUMP mode : 
+    ```
+    > sump 
+    Interrupt by pressing user button.
+    
+    ```
+- Leave screen (ctrl+a, K) and run PulseView
+- Choose Driver O`penbench Logic Sniffer (ols)` and select the `Serial Port` COM of HydraBus
+- Click on `Scan for Device`
+  - `HydraBus with 16 channels` shall appear click on OK
+- Click `Run`
+
+To return to the command line (exit SUMP), just press UBTN
 
 ##Additional information
 
