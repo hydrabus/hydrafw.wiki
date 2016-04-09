@@ -11,6 +11,7 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
   - JTAG/OpenOCD (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
   - CAN (Since [da87a52f0078185c5a3df9d2279181216ec442a1](https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1))
   - PIN (Since [e9451c71dfbe44fe5623be493c0cfa1c307aae29](https://github.com/bvernoux/hydrafw/commit/e9451c71dfbe44fe5623be493c0cfa1c307aae29))
+  - CAN (Since [2a776ba08dec93240f3ef9504aa0fddfe307270a](https://github.com/bvernoux/hydrafw/commit/2a776ba08dec93240f3ef9504aa0fddfe307270a))
 
 **Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
 
@@ -22,7 +23,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000000` Reset binary mode. Returns `BBIO1`
 - `0b00000001` [SPI mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) Returns `SPI1`
 - `0b00000010` I2C mode. Returns `I2C1` TO BE DONE
-- `0b00000011` UART mode. Returns `ART1` TO BE DONE
+- `0b00000011` [UART mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide) Returns `ART1`
 - `0b00000100` 1-Wire mode. Returns `1W01` TO BE DONE
 - `0b00000101` Raw-wire mode. returns `RAW1` TO BE DONE
 - `0b00000110` JTAG mode. Returns `OCD1`
