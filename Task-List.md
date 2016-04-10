@@ -17,7 +17,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
     - [x] OpenOCD JTAG mode see [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [CAN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
 - [X] All modes:
-  - [X] Use freeform string as byte sequence, instead of freeform integers
+  - [X] Added freeform string as byte sequence (in addition to freeform integers)
 
 ###HydraFW v0.8 TODO:
 
