@@ -64,7 +64,7 @@ ATQA: 0004
  SAK: 20
 ```
 
-#Emul Mifare Tag UID
+#Emul Mifare Tag UID (Alpha version WIP)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate Mifare One tag UID type following commands:
 ```
