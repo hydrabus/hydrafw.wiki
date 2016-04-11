@@ -43,6 +43,7 @@
     * [Binary CAN guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide)
     * [Binary PIN guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide)
     * [Binary UART guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide)
+    * [Binary I2C guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide)
 
 # How to Help
   * [Task List / TODO](https://github.com/bvernoux/hydrafw/wiki/Task-List)
