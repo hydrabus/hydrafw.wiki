@@ -7,13 +7,13 @@ Once the I2C mode has been selected, the following commands are available :
 - `0b00000000` Return to main mode. Returns `BBIO1`
 - `0b00000010` I2C start bit. Returns `0x01`
 - `0b00000011` I2C stop bit. Returns `0x01`
-- `0b00000100` I2C read byte (see below).
+- `0b00000100` I2C read byte.
 - `0b00000110` ACK bit.
 - `0b00000111` NACK bit.
-- `0b00001000` Write-then-read (see below).
+- `0b00001000` Write-then-read.
 - `0b00001111` Sniff all I2C traffic.
 - `0b0001xxxx` Bulk I2C transfer.
-- `0b0100xxxx` Configure peripheral (see below).
+- `0b0100xxxx` Configure peripheral.
 - `0b011000xx` Set I2C speed.
 
 ##Command details
@@ -40,7 +40,7 @@ To be done
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte).
 Hydrabus replies `0x01` to the bulk I2C command. After each data byte the Hydrabus returns the ACK `0x00` or NACK `0x01` bit from the slave device. 
 
-###Set I2Cspeed (`0b011000xx`)
+###Set I2C speed (`0b011000xx`)
 This command sets the I2C device speed.
 The three last bits will select the speed (in kHz) within the following list : 
 - `0b00` => 50 kHz
