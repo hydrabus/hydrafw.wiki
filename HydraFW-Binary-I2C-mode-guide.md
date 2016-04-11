@@ -26,10 +26,11 @@ Byte 1           2          3          4          5         6        ...
  [command]    [Bytes to write]      [Bytes to read]       [Data to write
 ```
 The bytes to read/write are in little-endian format.
-All data will be buffered before being sent to the I2C bus. Read data will also be buffered on the Hydrabus before being sent back to the user.
-I2C start bit is sent before sending the data.
-All read bytes are ACKed, except the last byte which is NACKed.
-At the end of the read process, the Bus Pirate sends an I2C stop.
+
+- All data will be buffered before being sent to the I2C bus. Read data will also be buffered on the Hydrabus before being sent back to the user.
+- I2C start bit is sent before sending the data.
+- All read bytes are ACKed, except the last byte which is NACKed.
+- At the end of the read process, Hydrabus sends an I2C stop.
 
 More information can be found here : http://dangerousprototypes.com/docs/I2C_(binary)#0x08_-_Write_then_read
 
