@@ -12,7 +12,7 @@ Once the I2C mode has been selected, the following commands are available :
 - `0b00000111` NACK bit.
 - `0b00001000` Write-then-read.
 - `0b00001111` Sniff all I2C traffic.
-- `0b0001xxxx` Bulk I2C transfer.
+- `0b0001xxxx` Bulk I2C write.
 - `0b0100xxxx` Configure peripheral.
 - `0b011000xx` Set I2C speed.
 
