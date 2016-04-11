@@ -28,7 +28,7 @@ You can also define options for `scan` like `continuous` mode and its `period` (
 
 To stop a `scan continuous` just press `UBTN`.
 
-#Emul ISO 14443A Tag UID
+#Emul ISO 14443A Tag UID (Alpha version WIP)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate ISO 14443A tag UID type following commands:
 ```
