@@ -128,3 +128,5 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [ ] 2-wire (I have tested mainly the write with different speed need to check the read ...)
 - [ ] Logic Analyzer mode (to do more tests)
+- [ ] [I2C binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide) to be tested
+
