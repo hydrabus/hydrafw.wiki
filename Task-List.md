@@ -26,10 +26,15 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ##### HydraBus specific:
 - [ ] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
-	 - Enhance port speed
-	 - Enhance binary mode
-	 - Add support for TRST
-	 - Add support for MSB/LSB when reading
+  - Enhance port speed
+  - Enhance binary mode
+  - Add support for TRST
+  - Add support for MSB/LSB when reading
+- [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
+  - [ ] I2C binary mode
+    - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
+  - [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
+  - [ ] [BBIO_RAWWIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L61) code
 
 ##### HydraNFC specific:
 - [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
