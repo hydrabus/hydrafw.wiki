@@ -13,7 +13,7 @@ Once the I2C mode has been selected, the following commands are available :
 - `0b00001000` Write-then-read (see below).
 - `0b00001111` Sniff all I2C traffic.
 - `0b0001xxxx` Bulk I2C transfer.
-- `0b0100xxxx` Configure peripherals.
+- `0b0100xxxx` Configure peripheral (see below).
 - `0b011000xx` Set I2C speed.
 
 ##Command details
