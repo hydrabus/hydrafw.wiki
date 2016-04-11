@@ -42,7 +42,7 @@ Hydrabus replies `0x01` to the bulk I2C command. After each data byte the Hydrab
 
 ###Set I2C speed (`0b011000xx`)
 This command sets the I2C device speed.
-The three last bits will select the speed (in kHz) within the following list : 
+The two last bits will select the speed (in kHz) within the following list : 
 - `0b00` => 50 kHz
 - `0b01` => 100 kHz
 - `0b10` => 400 kHz
