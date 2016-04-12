@@ -34,7 +34,7 @@ The bytes to read/write are in little-endian format.
 
 More information can be found here : http://dangerousprototypes.com/docs/I2C_(binary)#0x08_-_Write_then_read
 
-###I2C sniffer (`00001111`)
+###I2C sniffer (`0b00001111`)
 To be done
 
 ###Bulk I2C write (`0b0001xxxx`)
