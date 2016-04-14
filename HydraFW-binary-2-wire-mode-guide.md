@@ -1,0 +1,60 @@
+#HydraFW binary SPI mode guide
+
+**This guide is updated towards development firmware**
+
+##Commands
+Once the 2-wire mode has been selected, the following commands are available : 
+- `0b00000000` Return to main mode. Returns `BBIO1`
+- `0b00000110` Read byte
+- `0b00000111` Read bit
+- `0b00001000` Peek input pin
+- `0b00001001` Clock tick
+- `0b0000101x` Clock low(0) / high(1)
+- `0b0000110x` Data low(0) / high(1)
+- `0b0001xxxx` Bulk 2-wire transfer.
+- `0b0010xxxx` Bulk clock ticks
+- `0b0011xxxx` Bulk send bits
+- `0b01000000` configure peripherals.
+- `0b011000xx` Set 2-wire speed.
+- `0b100000x0` Configure 2-wire port.
+
+##Command details
+###Read byte (`0b00000110`)
+This command ready a byte on the 2-wire bus, and sends it back to the user.
+
+###Read bit (`0b00000111`)
+This command will send a clock pulse, then return the value of the data line to the user.
+
+###Peek input pin (`0b00001000`)
+This command returns the state of the data line.
+
+###Clock tick (`0b00001001`)
+This command sends a clock pulse on the CLK line. Returns `0x01` once done.
+
+###Clock low/high (`0b0000101x`)
+This commands sets the CLK line low(0) or high(1). Returns `0x01` once done.
+
+###Data low/high (`0b0000110x`)
+This commands sets the data line low(0) or high(1). Returns `0x01` once done.
+
+###Bulk 2-wire transfer (`0b0001xxxx`)
+In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). Hydrabus will wait for the defined number of bytes, then send a `0x01` (acknowledge).
+
+###Buls clock ticks (`0b0010xxxx`)
+In this mode, the last 4 bits of the command define the number of clock ticks to send (from 1 to 16) (Command `0b00100000` will send 1 clock tick). Returns `0x01` once done.
+
+###Set 2-wire speed (`0b011000xx`)
+This command sets the 2-wire device bitrate.
+The two last bits will select the speed (int bits/sec) within the following list : 
+- `0b00` => 5000
+- `0b01` => 50000
+- `0b10` => 100000
+- `0b11` => 1000000
+
+This commands returns `0x01` if successful, `0x00` in case of error.
+
+###Configure 2-wire port (`0b100000x0`)
+This allows to set the following parameters : 
+- `x` sets the endianness (0=MSB, 1=LSB)
+
+This commands returns `0x01` if successful, `0x00` in case of error.
