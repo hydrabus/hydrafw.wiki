@@ -40,7 +40,7 @@ This commands sets the data line low(0) or high(1). Returns `0x01` once done.
 ###Bulk 2-wire transfer (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). Hydrabus will wait for the defined number of bytes, then send a `0x01` (acknowledge).
 
-###Buls clock ticks (`0b0010xxxx`)
+###Bulk clock ticks (`0b0010xxxx`)
 In this mode, the last 4 bits of the command define the number of clock ticks to send (from 1 to 16) (Command `0b00100000` will send 1 clock tick). Returns `0x01` once done.
 
 ###Set 2-wire speed (`0b011000xx`)
