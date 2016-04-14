@@ -13,11 +13,12 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
     - [x] [SPI mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [PIN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) to manage up to 8 GPIO pins (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [I2C mode] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide)
-    - [X] [UART mode] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
+    - [x] [UART mode] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
+    - [x] BBIO 2-Wire (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] OpenOCD JTAG mode see [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [CAN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
-- [X] All modes:
-  - [X] Added freeform string as byte sequence (in addition to freeform integers) (thanks to [Baldanos](https://github.com/Baldanos))
+- [x] All modes:
+  - [x] Added freeform string as byte sequence (in addition to freeform integers) (thanks to [Baldanos](https://github.com/Baldanos))
 
 ###HydraFW v0.8 TODO:
 
