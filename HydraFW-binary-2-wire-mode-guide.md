@@ -1,4 +1,4 @@
-#HydraFW binary SPI mode guide
+#HydraFW binary 2-wire mode guide
 
 **This guide is updated towards development firmware**
 
