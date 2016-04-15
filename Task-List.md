@@ -19,6 +19,9 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
     - [x] [CAN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
 - [x] All modes:
   - [x] Added freeform string as byte sequence (in addition to freeform integers) (thanks to [Baldanos](https://github.com/Baldanos))
+- [X] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
+  - Add support for TRST
+  - Add support for MSB/LSB when reading
 
 ###HydraFW v0.8 TODO:
 
@@ -26,11 +29,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - TBD
 
 ##### HydraBus specific:
-- [ ] JTAG scanner/debugger mode like [JTAGulator](http://www.grandideastudio.com/portfolio/jtagulator/) (thanks to [Baldanos](https://github.com/Baldanos))
-  - Enhance port speed
-  - Enhance binary mode
-  - Add support for TRST
-  - Add support for MSB/LSB when reading
 - [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
   - [ ] I2C binary mode
     - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
