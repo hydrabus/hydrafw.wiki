@@ -5,16 +5,13 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ###HydraFW v0.7 Work In Progress:
 
-##### Generic:
-- [ ] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4 or v16.2.0](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...  [(bvernoux)](https://github.com/bvernoux)
-
 ##### HydraBus specific:
 - [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (USB CDC compatible with [BusPirate BBIO/Bitbang](http://dangerousprototypes.com/docs/Bitbang)) with:
     - [x] [SPI mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [PIN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) to manage up to 8 GPIO pins (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [I2C mode] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide)
     - [x] [UART mode] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
-    - [x] BBIO 2-Wire (thanks to [Baldanos](https://github.com/Baldanos))
+    - [x] [BBIO 2-Wire](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-2-wire-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] OpenOCD JTAG mode see [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
     - [x] [CAN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) (thanks to [Baldanos](https://github.com/Baldanos))
 - [x] All modes:
@@ -26,7 +23,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW v0.8 TODO:
 
 ##### Generic:
-- TBD
+- [ ] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4 or v16.2.0](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...  [(bvernoux)](https://github.com/bvernoux)
 
 ##### HydraBus specific:
 - [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
