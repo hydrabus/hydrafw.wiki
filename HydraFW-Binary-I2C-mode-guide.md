@@ -7,23 +7,41 @@ Once the I2C mode has been selected, the following commands are available :
 - `0b00000000` Return to main mode. Returns `BBIO1`
 - `0b00000010` I2C start bit. Returns `0x01`
 - `0b00000011` I2C stop bit. Returns `0x01`
-- `0b00000100` I2C read byte.
-- `0b00000110` ACK bit.
-- `0b00000111` NACK bit.
-- `0b00001000` Write-then-read.
-- `0b00001111` Sniff all I2C traffic.
-- `0b0001xxxx` Bulk I2C write.
-- `0b0100xxxx` Configure peripheral.
-- `0b011000xx` Set I2C speed.
+- `0b00000100` I2C read byte
+- `0b00000110` I2C ACK bit. Returns `0x01`
+- `0b00000111` I2C NACK bit. Returns `0x01`
+- `0b00001000` I2C Write-then-read
+- `0b00001111` Sniff all I2C traffic
+- `0b0001xxxx` Bulk I2C write
+- `0b01000x00` Configure I2C peripheral
+- `0b011000xx` Set I2C speed
 
 ##Command details
-###Write-then-read operation (`0b00001000`)
+
+###I2C start bit (`0b00000010`)
+Send an I2C start bit. Returns `0x01`
+
+###I2C stop bit (`0b00000011`)
+Send an I2C stop bit. Returns `0x01`
+
+###I2C read byte (`0b00000100`)
+Reads a byte from the I2C bus, returns the byte. You must ACK or NACK each byte manually!
+
+###I2C ACK bit (`0b00000110`)
+Send an I2C ACK bit after reading a byte. Tells a slave device that you will read another byte.
+Returns `0x01`
+
+###I2C NACK bit (`0b00000111`)
+Send an I2C NACK bit after reading a byte. Tells a slave device that you will stop reading, next bit should be an I2C stop bit.
+Returns `0x01`
+
+###I2C Write-then-read (`0b00001000`)
 This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
 Format : 
 ```
 Byte 1           2          3          4          5         6        ...
 |----------|----------|----------|----------|----------|----------|------...
- [command]    [Bytes to write]      [Bytes to read]       [Data to write
+ [command ] [   Bytes to write  ] [   Bytes to read   ] [ Data to write
 ```
 The bytes to read/write are in little-endian format.
 
@@ -34,7 +52,7 @@ The bytes to read/write are in little-endian format.
 
 More information can be found here : http://dangerousprototypes.com/docs/I2C_(binary)#0x08_-_Write_then_read
 
-###I2C sniffer (`0b00001111`)
+###Sniff all I2C traffic (`0b00001111`)
 To be done
 
 ###Bulk I2C write (`0b0001xxxx`)
