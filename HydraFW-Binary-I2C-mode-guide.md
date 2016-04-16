@@ -5,11 +5,11 @@
 ##Commands
 Once the I2C mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` I2C start bit. Returns `0x01`
-- `0b00000011` I2C stop bit. Returns `0x01`
+- `0b00000010` I2C start bit
+- `0b00000011` I2C stop bit
 - `0b00000100` I2C read byte
-- `0b00000110` I2C ACK bit. Returns `0x01`
-- `0b00000111` I2C NACK bit. Returns `0x01`
+- `0b00000110` I2C ACK bit
+- `0b00000111` I2C NACK bit
 - `0b00001000` I2C Write-then-read
 - `0b00001111` Sniff all I2C traffic
 - `0b0001xxxx` Bulk I2C write
