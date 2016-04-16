@@ -7,6 +7,7 @@
 Like the bus pirate, HydraBus can be used inwith a more compact protocol which allows scripting its usage
 - Syntax is similar to bus pirate (where applicable)
 - Currently supported modes : 
+  - Raw-wire / 2WIRE (Since [3679dc0601220ee4ac897d7e3af4cb59b545e984](https://github.com/bvernoux/hydrafw/commit/3679dc0601220ee4ac897d7e3af4cb59b545e984))
   - I2C (Since [53ab788fa02beac41ae7e1d3e392f5bc38fd8b83](https://github.com/bvernoux/hydrafw/commit/53ab788fa02beac41ae7e1d3e392f5bc38fd8b83))
   - SPI (Since [a6c9697a7f69feabd5f0452d7940fcfad4630b5e](https://github.com/bvernoux/hydrafw/commit/a6c9697a7f69feabd5f0452d7940fcfad4630b5e))
   - JTAG/OpenOCD (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
@@ -26,7 +27,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000010` [I2C mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide) Returns `I2C1`
 - `0b00000011` [UART mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide) Returns `ART1`
 - `0b00000100` 1-Wire mode. Returns `1W01` TO BE DONE
-- `0b00000101` Raw-wire mode. returns `RAW1` TO BE DONE
+- `0b00000101` [Raw-wire mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-2-wire-mode-guide) Returns `RAW1`
 - `0b00000110` JTAG mode. Returns `OCD1`
 - `0b00001000` [CAN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) Returns `CAN1`
 - `0b00001001` [PIN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) Returns `PIN1`
