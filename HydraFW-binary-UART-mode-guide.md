@@ -7,14 +7,15 @@ Default STM32 UART used is uart2 see https://github.com/bvernoux/hydrafw/wiki/Hy
 ##Commands
 Once the UART mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` Start echo UART RX. Returns `0x01`
-- `0b00000011` Stop echo UART RX. Returns `0x01`
+- `0b00000010` Start echo UART RX
+- `0b00000011` Stop echo UART RX
 - `0b0001xxxx` Bulk UART transfer
-- `0b0110xxxx` Set UART speed.
+- `0b0110xxxx` Set UART speed
 
 ##Command details
 ### Start / Stop echo UART RX (`0b00000010` / `0b00000011`)
 Once the local echo is started, each received byte on the UART will be sent to the user. Local echo is stopped by default.
+Returns `0x01`
 
 ###Bulk UART transfer (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). Hydrabus will read the defined number of bytes, send a `0x01` (acknowledge) after each read bytes.
