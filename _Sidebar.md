@@ -39,12 +39,12 @@
     * [Read Mifare Tag](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize--read-iso14443amifare-tag)
     * [TRF7970A commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#trf7970a-commands-slos743k--august-2011--revised-april-2014-)
   * [Binary mode guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
-    * [Binary SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide)
-    * [Binary CAN guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide)
     * [Binary PIN guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide)
-    * [Binary UART guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide)
+    * [Binary SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide)
     * [Binary I2C guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide)
     * [Binary 2-Wire guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-2-wire-mode-guide)
+    * [Binary UART guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-UART-mode-guide)
+    * [Binary CAN guide] (https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide)
 
 # How to Help
   * [Task List / TODO](https://github.com/bvernoux/hydrafw/wiki/Task-List)
