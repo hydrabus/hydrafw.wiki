@@ -11,12 +11,12 @@ Once the 2-wire mode has been selected, the following commands are available :
 - `0b00001001` Clock tick
 - `0b0000101x` Clock low(0) / high(1)
 - `0b0000110x` Data low(0) / high(1)
-- `0b0001xxxx` Bulk 2-wire transfer.
+- `0b0001xxxx` Bulk 2-wire transfer
 - `0b0010xxxx` Bulk clock ticks
 - `0b0011xxxx` Bulk send bits
-- `0b01000000` configure peripherals.
-- `0b011000xx` Set 2-wire speed.
-- `0b100000x0` Configure 2-wire port.
+- `0b01000000` Configure peripherals
+- `0b011000xx` Set 2-wire speed
+- `0b100000x0` Configure 2-wire port
 
 ##Command details
 ###Read byte (`0b00000110`)
@@ -31,10 +31,10 @@ This command returns the state of the data line.
 ###Clock tick (`0b00001001`)
 This command sends a clock pulse on the CLK line. Returns `0x01` once done.
 
-###Clock low/high (`0b0000101x`)
+###Clock low(0) / high(1) (`0b0000101x`)
 This commands sets the CLK line low(0) or high(1). Returns `0x01` once done.
 
-###Data low/high (`0b0000110x`)
+###Data low(0) / high(1) (`0b0000110x`)
 This commands sets the data line low(0) or high(1). Returns `0x01` once done.
 
 ###Bulk 2-wire transfer (`0b0001xxxx`)
@@ -42,6 +42,13 @@ In this mode, the last 4 bits of the command define the number of bytes to write
 
 ###Bulk clock ticks (`0b0010xxxx`)
 In this mode, the last 4 bits of the command define the number of clock ticks to send (from 1 to 16) (Command `0b00100000` will send 1 clock tick). Returns `0x01` once done.
+
+###Bulk send bits (`0b0011xxxx`)
+In this mode, the last 4 bits of the command define the number of bits to send (from 1 to 16) (Command `0b00110000` will send 1 bit). Returns `0x01` once done.
+
+###Configure peripherals (`0b01000000`)
+Do nothing (to be defined for future evolution).
+Returns `0x01`.
 
 ###Set 2-wire speed (`0b011000xx`)
 This command sets the 2-wire device bitrate.
