@@ -2,16 +2,18 @@
 
 **This guide is updated towards development firmware**
 
+Default STM32 UART used is uart2 see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide#configuration-options for more details
+
 ##Commands
 Once the UART mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` Start local echo. Returns `0x01`
-- `0b00000011` Stop local echo. Returns `0x01`
+- `0b00000010` Start echo UART RX. Returns `0x01`
+- `0b00000011` Stop echo UART RX. Returns `0x01`
 - `0b0001xxxx` Bulk UART transfer
 - `0b0110xxxx` Set UART speed.
 
 ##Command details
-### Start / Stop local echo (`0b00000010` / `0b00000011`)
+### Start / Stop echo UART RX (`0b00000010` / `0b00000011`)
 Once the local echo is started, each received byte on the UART will be sent to the user. Local echo is stopped by default.
 
 ###Bulk UART transfer (`0b0001xxxx`)
@@ -20,7 +22,7 @@ In this mode, the last 4 bits of the command define the number of bytes to write
 ###Set UART speed (`0b0110xxxx`)
 This command sets the UART device bitrate.
 The four last bits will select the speed (int bits/sec) within the following list : 
-- `0b0000` => 300
+- `0b0000` => 640
 - `0b0001` => 1200
 - `0b0010` => 2400
 - `0b0011` => 4800
