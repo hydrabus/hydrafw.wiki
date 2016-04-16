@@ -19,7 +19,7 @@ Once the command has been issued, Hydrabus will send a status byte (`0x01` if su
 ```
 Byte 1           2          3          4          5         6        ...
 |----------|----------|----------|----------|----------|----------|------...
-   [                 CAN ID               ]   [length]   [data ...
+ [                  CAN ID                 ] [ length ] [ data ...
 ```
 [CAN ID] is always 4 bytes little-endian (to support either standard or extended IDs). 
 [length] is the number of data bytes
@@ -32,12 +32,6 @@ This command must be followed by 4 bytes, representing the identifier further wr
 By default, Hydrabus does not accept any packets until a filter is set. The filter is based on the packet identifier.
 The following commands will take care of the filter setup.
 
-####Set filter value (`0b0000011x`)
-Two slots are available (with `x` either `0` or `1`).
-This command takes 4 bytes representing the identifier to accept.
-
-This commands returns `0x01` if successful, `0x00` in case of error.
-
 ####Disable filter (`0b00000100`)
 Disables the filter. All packets will be captured by Hydrabus once this command is sent.
 
@@ -48,12 +42,18 @@ Enables the filter. All packets matching the filter will be captured. All other 
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Write packet (`0b00001xxx`)
+####Set filter value (`0b0000011x`)
+Two slots are available (with `x` either `0` or `1`).
+This command takes 4 bytes representing the identifier to accept.
+
+This commands returns `0x01` if successful, `0x00` in case of error.
+
+###Write CAN packet (`0b00001xxx`)
 In this mode, the last 3 bits of the command define the number of bytes to write (from 1 to 8) (Command `0b00001000` will send 1 byte). Once this command has been sent, Hydrabus expects the according number of data bytes to be sent.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Set speed (`0b01100xxx`)
+###Set CAN speed (`0b01100xxx`)
 This command sets the CAN device bitrate.
 The three last bits will select the speed (int bits/sec) within the following list : 
 - `0b000` => 2000000
