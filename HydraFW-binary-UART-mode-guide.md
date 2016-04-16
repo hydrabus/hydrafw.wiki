@@ -1,6 +1,6 @@
 #HydraFW binary UART mode guide
 
-**This guide is updated towards development firmware**
+This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
 
 Default STM32 UART used is uart2 see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide#configuration-options for more details
 
