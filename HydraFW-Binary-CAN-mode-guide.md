@@ -5,16 +5,16 @@
 ##Commands
 Once the SPI mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` Read a packet.
-- `0b00000011` Set CAN ID.
-- `0b00000100` Disable filter (accept all packets).
-- `0b00000101` Enable filter.
-- `0b0000011x` Set filter value.
-- `0b00001xxx` Write CAN packet.
-- `0b01100xxx` Set CAN speed.
+- `0b00000010` Read CAN packet
+- `0b00000011` Set CAN ID
+- `0b00000100` Disable filter (accept all packets)
+- `0b00000101` Enable filter
+- `0b0000011x` Set filter value
+- `0b00001xxx` Write CAN packet
+- `0b01100xxx` Set CAN speed
 
 ##Command details
-###Read Packet (`0b00000010`)
+###Read CAN Packet (`0b00000010`)
 Once the command has been issued, Hydrabus will send a status byte (`0x01` if success, `0x00` otherwise). If request is successful, The following data will be sent : 
 ```
 Byte 1           2          3          4          5         6        ...
