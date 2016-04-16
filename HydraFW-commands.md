@@ -183,6 +183,9 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-JTAG-guide
 - `random` returns a 32bit random number from the MCU TRNG
 - `~` command in any mode sends a random byte
 
+###HydraFW Binary mode
+For more details see  https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide
+
 ###Additional commands for HydraBus+HydraNFC:
     > nfc
     NFC> help
