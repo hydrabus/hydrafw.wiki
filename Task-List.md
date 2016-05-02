@@ -5,7 +5,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW v0.8 Work In Progress:
 
 ##### Generic:
-- [ ] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4 or v16.2.0](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...  [(bvernoux)](https://github.com/bvernoux)
+- [x] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4+](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...  [(bvernoux)](https://github.com/bvernoux)
+  - Done in branch [dev_chibios](https://github.com/bvernoux/hydrafw/tree/dev_chibios) see: https://github.com/bvernoux/hydrafw/tree/dev_chibios, I'm waiting feedback before to merge it in master
 
 ##### HydraBus specific:
 - [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
