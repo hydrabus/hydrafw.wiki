@@ -17,10 +17,14 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
 
 ##### HydraNFC specific:
+- [ ] Read Mifare Ultra Light tag data
+- [ ] Clone Mifare Ultra Light tag
+  - [ ] Read Mifare Ultra Light card then Emulate it
+- [ ] Emulate Mifare Ultra Light tag
 - [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
   - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
     - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/bvernoux/hydrafw/issues/43) 
-- [ ] Rewrite/Fix Emulation 
+- [ ] Rewrite/Fix Emulation
 - [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
  - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
    - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
