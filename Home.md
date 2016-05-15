@@ -17,7 +17,8 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 * Hardware:
  * [Documentations, schematics...](https://github.com/bvernoux/hydrabus/tree/master/hardware)
 * Firmware (HydraFW):
- * [HydraFW commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
+ * [HydraFW console commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands)
+ * [HydraFW binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
  * [Tutorial HydraNFC](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
 
 ## How to Help
