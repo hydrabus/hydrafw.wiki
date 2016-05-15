@@ -13,7 +13,7 @@
 
 # Firmware (hydrafw)
   * [CHANGELOG](https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md)
-  * [Console commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands)
+  * [Console commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands)
   * [ADC guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide)
   * [DAC guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide)
   * [PWM guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-PWM-guide)
