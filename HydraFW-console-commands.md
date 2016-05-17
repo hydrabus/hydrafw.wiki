@@ -69,6 +69,14 @@ Example logging all in/out text from terminal in SD card file test.txt in root d
     mkdir          Create new directory
     script         Execute script from file
 
+####SD scripting
+It is possible to run predefined commands stored in a text file on the SD card using the command `sd script <filename>`. 
+
+- Each line will be passed as a console command and its output will be displayed in the console.
+- Any line beginning with a `#` will be ignored.
+
+It is also possible to execute an autorun script. Simply create a file called *initscript* in the root of the SD card. This file will be executed at the console initialization.
+
 ###ADC commands
     > help adc
     Usage: adc <adc1/tempsensor/vrefint/vbat> [period (nb ms)] [samples (nb sample)/continuous]
