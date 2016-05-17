@@ -67,6 +67,7 @@ Example logging all in/out text from terminal in SD card file test.txt in root d
     hd             Hexdump file on SD card
     rm             Remove file or directory
     mkdir          Create new directory
+    script         Execute script from file
 
 ###ADC commands
     > help adc
