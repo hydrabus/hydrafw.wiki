@@ -9,7 +9,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - Created https://github.com/bvernoux/ChibiOS (used by hydrafw)
   - Done merged in master (https://github.com/bvernoux/hydrafw)
   - Added benchmark tests see hydrafw command `debug test-rx` and python script https://github.com/bvernoux/hydrafw/blob/master/scripts/tx_bench.py
-- [x] [Script support](https://github.com/bvernoux/hydrafw/commit/47f181a9b8d8ed39f27322309dec532256e9fe77) (Thanks to [Baldanos](https://github.com/Baldanos))
+- [x] [Script support](https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands#sd-scripting) (Thanks to [Baldanos](https://github.com/Baldanos))
+ see commit [47f181a9](https://github.com/bvernoux/hydrafw/commit/47f181a9b8d8ed39f27322309dec532256e9fe77)
  - [x] Added SD script (to execute commands from sdcard file)
  - [x] Added SD startup script option (**initscript** file at root of sdcard)
 
