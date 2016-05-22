@@ -32,12 +32,13 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
    - See commit [e509a397](https://github.com/bvernoux/hydrafw/commit/e509a397ed7f0ed1ccbad8cc97627d38c6ce536f) (modified scan command)
 - [x] Emulate Mifare Ultra Light tag (7Bytes UID and up to 64bytes support only READ command)
    - See commit [fbc20de3](https://github.com/bvernoux/hydrafw/commit/fbc20de3b1e7dc3d3a3f16acba0e7bba1d3fa1d3)
+   - [ ] Rewrite/Fix Emulation
+     - Need more test with Phone ...
 - [ ] Clone Mifare Ultra Light tag
   - [ ] Read Mifare Ultra Light card then Emulate it
 - [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
   - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
     - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/bvernoux/hydrafw/issues/43) 
-- [ ] Rewrite/Fix Emulation
 - [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
  - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
    - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
@@ -75,15 +76,12 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Implement detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz).
   - [ ] Check possibility to avoid IRQ and use DMA for microSD access in order to use microSD to read/write during real-time task (SPI/UART/I2C sniffer, read ADC, read GPIO, NFC sniffer/log...)
 - [ ] Implemente Binary Mode (Raw Bulk IN/OUT):
-  - [ ] In Firmware for USB1 and USB2(using Raw Bulk IN/OUT dedicated to binary mode) supporting SPI, I2C, UART.
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
 ##### HydraBus specific:
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
-- [ ] SD commands:
-  - [ ] New feature: Replay some terminal commands from a specified sd file, command name TBD
 - [ ] i2c:
   - [ ] Slave mode
   - [ ] Number of bits (7, 8, 10)
