@@ -5,16 +5,26 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW v0.8 Work In Progress:
 
 ##### Generic:
-- [x] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4+](https://github.com/ChibiOS/ChibiOS) with lot of improvement mainly USB CDC ...  [(bvernoux)](https://github.com/bvernoux)
+- [x] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4+](https://github.com/ChibiOS/ChibiOS)
   - Created https://github.com/bvernoux/ChibiOS (used by hydrafw)
   - Done merged in master (https://github.com/bvernoux/hydrafw)
   - Added benchmark tests see hydrafw command `debug test-rx` and python script https://github.com/bvernoux/hydrafw/blob/master/scripts/tx_bench.py
+- [x] [Script support](https://github.com/bvernoux/hydrafw/commit/47f181a9b8d8ed39f27322309dec532256e9fe77) (Thanks to [Baldanos](https://github.com/Baldanos))
+ - [x] Added SD script (to execute commands from sdcard file)
+ - [x] Added SD startup script option (**initscript** file at root of sdcard)
 
 ##### HydraBus specific:
-- [ ] Implement [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
+- Console mode
+  - [x] [Raw 3-wire](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b) (Thanks to [Baldanos](https://github.com/Baldanos))
+  - [x] [UART Bridge enhancement](https://github.com/bvernoux/hydrafw/commit/81f925c54b42fe450e49802184bde9c365248dd1) (Thanks to [Baldanos](https://github.com/Baldanos))
+      - The UART bridge now works perfectly at up to 115200 bauds
+- [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
+  - [x] [Raw 3-wire](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b) (Thanks to [Baldanos](https://github.com/Baldanos))
+      - Integrated in BBIO bbio_mode_rawwire which support now 2-wire and 3-wire
   - [ ] I2C binary mode
     - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
   - [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
+
 
 ##### HydraNFC specific:
 - [x] Read / Display Mifare Ultra Light tag data (7Bytes UID and display up to 64bytes)
