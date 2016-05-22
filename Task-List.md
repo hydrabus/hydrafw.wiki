@@ -17,7 +17,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
 
 ##### HydraNFC specific:
-- [x] Read / Display Mifare Ultra Light tag data (up to 64bytes)
+- [x] Read / Display Mifare Ultra Light tag data (7Bytes UID and up to 64bytes support only READ command)
    - See commit [e509a39](https://github.com/bvernoux/hydrafw/commit/e509a397ed7f0ed1ccbad8cc97627d38c6ce536f) (modified scan command)
 - [ ] Clone Mifare Ultra Light tag
   - [ ] Read Mifare Ultra Light card then Emulate it
