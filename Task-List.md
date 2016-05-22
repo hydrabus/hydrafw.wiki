@@ -17,11 +17,12 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
 
 ##### HydraNFC specific:
-- [x] Read / Display Mifare Ultra Light tag data (7Bytes UID and up to 64bytes support only READ command)
-   - See commit [e509a39](https://github.com/bvernoux/hydrafw/commit/e509a397ed7f0ed1ccbad8cc97627d38c6ce536f) (modified scan command)
+- [x] Read / Display Mifare Ultra Light tag data (7Bytes UID and display up to 64bytes)
+   - See commit [e509a397](https://github.com/bvernoux/hydrafw/commit/e509a397ed7f0ed1ccbad8cc97627d38c6ce536f) (modified scan command)
+- [x] Emulate Mifare Ultra Light tag (7Bytes UID and up to 64bytes support only READ command)
+   - See commit [fbc20de3](https://github.com/bvernoux/hydrafw/commit/fbc20de3b1e7dc3d3a3f16acba0e7bba1d3fa1d3)
 - [ ] Clone Mifare Ultra Light tag
   - [ ] Read Mifare Ultra Light card then Emulate it
-- [ ] Emulate Mifare Ultra Light tag
 - [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
   - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
     - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/bvernoux/hydrafw/issues/43) 
