@@ -28,10 +28,12 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 
 ##### HydraNFC specific:
-- [x] Read / Display Mifare Ultra Light tag data (7Bytes UID and display up to 64bytes)
-   - See commit [e509a397](https://github.com/bvernoux/hydrafw/commit/e509a397ed7f0ed1ccbad8cc97627d38c6ce536f) (modified scan command)
-- [x] Emulate Mifare Ultra Light tag (7Bytes UID and up to 64bytes support only READ command)
-   - See commit [fbc20de3](https://github.com/bvernoux/hydrafw/commit/fbc20de3b1e7dc3d3a3f16acba0e7bba1d3fa1d3)
+- [x] Read / Display / Save Mifare Ultra Light tag data (64bytes raw data of the Tag)
+   - [x] `read-mf-ul` command now requires a mandatory filename as destination to save the Mifare Ultra Light 64bytes data microsd file
+   - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
+- [x] Emulate Mifare Ultra Light tag (7Bytes UID and 64bytes data support only READ command)
+   -  [x] `emul-mf-ul` command add optional filename (same 64bytes raw file previously written to microsd by `read-mf-ul`)
+   - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
    - [ ] Rewrite/Fix Emulation
      - Need more test with Phone ...
 - [ ] Clone Mifare Ultra Light tag
