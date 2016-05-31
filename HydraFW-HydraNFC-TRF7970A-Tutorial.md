@@ -2,9 +2,10 @@ All the following commands shall be executed with [firmware HydraFW_v0.5 or more
 
 If you want to easily Read UID for Mifare/Vicinity NFC tags see https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide as this tutorial is mainly to understand lowlevel/commands of TRF7970A using spi.
 
-Contribution:
-* [pyNFCReader](https://github.com/gvinet/pynfcreader): A little python client to use as a low level contactless smart card reader the Hydra NFC
-For more details see https://github.com/gvinet/pynfcreader
+# Python NFC reader (pyNFCReader) for HydraBus+HydraNFC
+[pyNFCReader](https://github.com/gvinet/pynfcreader): A little python client to use as a low level contactless smart card reader the HydraBus+HydraNFC
+ * For more details see https://github.com/gvinet/pynfcreader
+ * Thanks to [Guillaume VINET](https://github.com/gvinet) for this amazing contribution
 
 # Initialize GPIO & SPI to communicate with TRF7970A
 This step is mandatory to communicate with TRF7970A and later read Tag.
