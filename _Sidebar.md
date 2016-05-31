@@ -21,6 +21,7 @@
   * [SPI guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide)
   * [I2C guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide)
   * [2-wire guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide)
+  * [3-wire guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-3wire-guide)
   * [UART guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide)
   * [CAN guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-CAN-guide)
   * [SUMP guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-SUMP-guide)
