@@ -36,8 +36,9 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
    - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
    - [ ] Rewrite/Fix Emulation
      - Need more test with Phone ...
-- [ ] Clone Mifare Ultra Light tag
-  - [ ] Read Mifare Ultra Light card then Emulate it
+- [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
+  - [ ] Read Mifare Ultra Light card then Emulate it 
+  - [ ] Add optional filename to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
 - [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
   - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
     - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/bvernoux/hydrafw/issues/43) 
