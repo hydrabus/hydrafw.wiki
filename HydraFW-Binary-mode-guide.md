@@ -1,6 +1,6 @@
 #HydraFW Binary mode guide
 
-This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-10 (May 12, 2016) **
+This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-10 (May 12, 2016)**
 
 ##Binary mode description:
 
@@ -8,9 +8,9 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
 - Syntax is similar to bus pirate (where applicable)
 - Currently supported modes : 
   - Raw-wire
-    - 2-WIRE (Since [3679dc0601220ee4ac897d7e3af4cb59b545e984](https://github.com/bvernoux/hydrafw/commit
+     - 2-WIRE (Since [3679dc0601220ee4ac897d7e3af4cb59b545e984](https://github.com/bvernoux/hydrafw/commit
 /3679dc0601220ee4ac897d7e3af4cb59b545e984))
-    - 3-WIRE (Since [a9681c5e39155f7ae1b6e1b2668950ef70b1223b](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b))
+     - 3-WIRE (Since [a9681c5e39155f7ae1b6e1b2668950ef70b1223b](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b))
   - I2C (Since [53ab788fa02beac41ae7e1d3e392f5bc38fd8b83](https://github.com/bvernoux/hydrafw/commit/53ab788fa02beac41ae7e1d3e392f5bc38fd8b83))
   - SPI (Since [a6c9697a7f69feabd5f0452d7940fcfad4630b5e](https://github.com/bvernoux/hydrafw/commit/a6c9697a7f69feabd5f0452d7940fcfad4630b5e))
   - JTAG/OpenOCD (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
