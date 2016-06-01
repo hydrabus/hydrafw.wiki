@@ -20,7 +20,7 @@ Once the raw-wire mode has been selected, the following commands are available :
 
 ##Command details
 ###Read byte (`0b00000110`)
-This command ready a byte on the 2-wire bus, and sends it back to the user.
+This command ready a byte on the raw-wire bus, and sends it back to the user.
 
 ###Read bit (`0b00000111`)
 This command will send a clock pulse, then return the value of the data line to the user.
@@ -60,7 +60,7 @@ The two last bits will select the speed (int bits/sec) within the following list
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Configure 2-wire port (`0b10000xy0`)
+###Configure raw-wire port (`0b10000xy0`)
 This allows to set the following parameters : 
 - `x` sets the mode (0=2-wire, 1=3-wire)
 - `y` sets the endianness (0=MSB, 1=LSB)
