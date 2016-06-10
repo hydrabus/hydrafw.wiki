@@ -43,7 +43,7 @@ Byte 1           2          3          4          5         6        ...
 |----------|----------|----------|----------|----------|----------|------...
  [command ] [   Bytes to write  ] [   Bytes to read   ] [ Data to write
 ```
-The bytes to read/write are in little-endian format.
+The bytes to read/write are in big-endian format.
 
 - All data will be buffered before being sent to the I2C bus. Read data will also be buffered on the Hydrabus before being sent back to the user.
 - I2C start bit is sent before sending the data.
