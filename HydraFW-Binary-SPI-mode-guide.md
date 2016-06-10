@@ -1,6 +1,6 @@
 #HydraFW binary SPI mode guide
 
-This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
+This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-20**
 
 ##Commands
 Once the SPI mode has been selected, the following commands are available : 
@@ -53,8 +53,9 @@ The three last bits will select the speed (int bits/sec) within the following li
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Configure SPI port (`0b10000xy0`)
+###Configure SPI port (`0b100t0xy0`)
 This allows to set the following parameters : 
+- `t` sets the SPI device (0=SPI1 or 1=SPI2)
 - `x` sets the polarity value
 - `y` sets the clock phase
 
