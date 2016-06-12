@@ -22,12 +22,13 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
   - [x] [Raw 3-wire](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b) (Thanks to [Baldanos](https://github.com/Baldanos))
       - Integrated in BBIO bbio_mode_rawwire which support now 2-wire and 3-wire
+  - [x] [SPI binary mode](https://github.com/bvernoux/hydrafw/commit/d67d98397d0502b7247c6f92569add35b0ad3390) Add configuration/selection of SPI1 or SPI2
   - [ ] I2C binary mode
     - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
   - [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
 
-
 ##### HydraNFC specific:
+- [x] Add Example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
 - [x] Read / Display / Save Mifare Ultra Light tag data (64bytes raw data of the Tag)
    - [x] `read-mf-ul` command now requires a mandatory filename as destination to save the Mifare Ultra Light 64bytes data microsd file
    - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
