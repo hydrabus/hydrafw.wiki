@@ -13,6 +13,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
  see commit [47f181a9](https://github.com/bvernoux/hydrafw/commit/47f181a9b8d8ed39f27322309dec532256e9fe77)
  - [x] Added SD script (to execute commands from sdcard file)
  - [x] Added SD startup script option (**initscript** file at root of sdcard)
+ - [x] Fixed SDCard 4x slowness (was set implicitly to SDC_MODE_1BIT instead of SDC_MODE_4BIT in new chibios)
 
 ##### HydraBus specific:
 - Console mode
@@ -28,6 +29,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
 
 ##### HydraNFC specific:
+- [x] Add command sd (sdcard commands)
 - [x] Add Example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
 - [x] Read / Display / Save Mifare Ultra Light tag data (64bytes raw data of the Tag)
    - [x] `read-mf-ul` command now requires a mandatory filename as destination to save the Mifare Ultra Light 64bytes data microsd file
