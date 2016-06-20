@@ -5,6 +5,7 @@ If you want to easily Read UID for Mifare/Vicinity NFC tags see https://github.c
 # Python NFC reader (pyNFCReader) for HydraBus+HydraNFC
 [pyNFCReader](https://github.com/gvinet/pynfcreader): A little python client to use as a low level contactless smart card reader the HydraBus+HydraNFC
  * For more details see https://github.com/gvinet/pynfcreader
+   * Updated latest version requires Hydrafw_v0_7-beta-21 or more (use of [bbIO SPI2](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide))
  * Thanks to [Guillaume VINET](https://github.com/gvinet) for this amazing contribution
 
 # Initialize GPIO & SPI to communicate with TRF7970A
