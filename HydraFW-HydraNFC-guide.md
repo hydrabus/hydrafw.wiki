@@ -6,7 +6,7 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to read Mifare UID type following commands:
 ```
-NFC> mifare
+NFC> typea
 NFC> scan
 ATQA: 04 00
 UID:  CD 81 5F 76 (BCC 65 ok)
