@@ -13,7 +13,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
  see commit [47f181a9](https://github.com/bvernoux/hydrafw/commit/47f181a9b8d8ed39f27322309dec532256e9fe77)
  - [x] Added SD script (to execute commands from sdcard file)
  - [x] Added SD startup script option (**initscript** file at root of sdcard)
- - [x] Fixed SDCard 4x slowness (was set implicitly to SDC_MODE_1BIT instead of SDC_MODE_4BIT in new chibios)
+- [x] Fixed SDCard 4x slowness (was set implicitly to SDC_MODE_1BIT instead of SDC_MODE_4BIT in new chibios)
+ - Now Read speed on Class 10 MicroSD reach 11MBytes/s (using 24MHz - 4Bits SDIO mode, can be increased later to 48MHz - 4 bits SDIO on microSD supporting it)
 
 ##### HydraBus specific:
 - Console mode
