@@ -140,6 +140,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
    * Power the board
    * Start NFC sniffer by pressing & releasing HydraNFC `K3 button`
    * Place the HydraNFC Antenna between the TAG & the Reader.
+     * Depending on Tags HydraNFC Antenna shall be not to close to the tag (you can add a [Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) between Tag & HydraNFC Antenna)
    * When you have sniffed enough data stop it by pressing & releasing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
 
 4) Read/Analyze sniffed data:
