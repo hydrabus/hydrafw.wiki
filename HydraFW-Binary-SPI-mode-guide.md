@@ -42,14 +42,14 @@ Hydrabus will wait for the defined number of bytes, send a `0x01` (acknowledge) 
 ###Set SPI speed (`0b01100xxx`)
 This command sets the SPI device bitrate.
 The three last bits will select the speed (int bits/sec) within the following list : 
-- `0b000` => 320000
-- `0b001` => 650000
-- `0b010` => 1310000
-- `0b011` => 2620000
-- `0b100` => 5250000
-- `0b101` => 10500000
-- `0b110` => 21000000
-- `0b111` => 42000000
+- `0b000` => 320kHz SPI1 / 160kHz SPI2
+- `0b001` => 650kHz SPI1 / 320kHz SPI2
+- `0b010` => 1.31MHz SPI1 / 650kHz SPI2
+- `0b011` => 2.62MHz SPI1 / 1.31MHz SPI2
+- `0b100` => 5.25MHz SPI1 / 2.62MHz SPI2
+- `0b101` => 10.5MHz SPI1 / 5.25MHz SPI2
+- `0b110` => 21MHz SPI1 / 10.5MHz SPI2
+- `0b111` => 42MHz SPI1 / 21MHz SPI2
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
