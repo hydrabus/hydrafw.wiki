@@ -24,6 +24,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [x] [Raw 3-wire](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b) (Thanks to [Baldanos](https://github.com/Baldanos))
   - [x] [UART Bridge enhancement](https://github.com/bvernoux/hydrafw/commit/81f925c54b42fe450e49802184bde9c365248dd1) (Thanks to [Baldanos](https://github.com/Baldanos))
       - The UART bridge now works perfectly at up to 115200 bauds
+  - [x] Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
 - [Binary Mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide)
   - [x] [Raw 3-wire](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b) (Thanks to [Baldanos](https://github.com/Baldanos))
       - Integrated in BBIO bbio_mode_rawwire which support now 2-wire and 3-wire
@@ -98,7 +99,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Number of bits (7, 8, 10)
 - [ ] spi:
   - [ ] Number of bits (any number)
-- [ ] Measure frequency (from 1282Hz to 84MHz, 128Hz to 8.4Mhz too, autorange ...)
 - [ ] Waveform generator
 - [ ] Measure time between two pin states using hardware timer
 - [ ] New modes:
