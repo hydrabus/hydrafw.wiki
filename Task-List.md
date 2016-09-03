@@ -37,24 +37,16 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [x] Add command sd (sdcard commands)
 - [x] Add Example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
 - [x] Read / Display / Save Mifare Ultra Light tag data (64bytes raw data of the Tag)
-   - [x] `read-mf-ul` command now requires a mandatory filename as destination to save the Mifare Ultra Light 64bytes data microsd file
+   - [x] `read-mf-ul` command now requires a mandatory filename as destination to save the Mifare Ultra Light 64bytes data to microsd file
    - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
-- [x] Emulate Mifare Ultra Light tag (7Bytes UID and 64bytes data support only READ command)
+- [x] Emulate Mifare Ultra Light tag (Beta version does not work with phone) (7Bytes UID and 64bytes data support only READ command)
    -  [x] `emul-mf-ul` command add optional filename (same 64bytes raw file previously written to microsd by `read-mf-ul`)
    - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
-   - [ ] Rewrite/Fix Emulation
-     - Need more test with Phone ...
+   - This feature is a Beta version and will be rewritten using low level mode SDM TX/DM1 RX mode in order to hard realtime / ISO compliant emulation, which should work also with Phone...
 - [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
   - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
     - [ ] Read Mifare Ultra Light card then Emulate it 
     - [ ] Add optional filename to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
-- [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
-  - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
-    - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/bvernoux/hydrafw/issues/43) 
-- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
- - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
-   - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
- - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 
 ###HydraFW TODO/IDEA:
 
@@ -110,6 +102,13 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 
 ##### HydraNFC specific:
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
+- [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
+  - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
+    - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/bvernoux/hydrafw/issues/43) 
+- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
+ - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
+   - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
+ - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
 - [ ] NFC:
   - [ ] Scan:
     - [ ] support 10-byte UIDs (If someone find Tags with 10 bytes UID)
