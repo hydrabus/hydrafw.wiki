@@ -3,7 +3,7 @@ I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(fi
 * When connected type h for help and use TAB key for completion, you can also use arrow up or down for history.
 
 * For microSD read performance test results (command sd_rperfo) see:
-https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-perfomance
+https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-performance
 
 Those commands are updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
 
