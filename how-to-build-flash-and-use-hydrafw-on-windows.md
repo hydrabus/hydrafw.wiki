@@ -1,5 +1,10 @@
 ##How to build, flash and use hydrafw on Windows:
 
+* Official compiler for hydrafw up to [v0.7beta release](https://github.com/bvernoux/hydrafw/tree/v0.7-beta) is GCC ARM 4.7-2013-q3
+* WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
+* With actual trunk (v0.8beta release or more) new command frequency with ARM GCC 4.7-2013-q3 return an error ... (all work fine with ARM GCC 4.9 2015q3)
+* For information GNU ARM GCC 4.9 2015q3 (https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update) is the next step and it will be used by default as official compiler for HydraFW v0.8beta or more, this new version improve lot of stuff (mainly for debug with GDB which support python ...)
+
 ###Prerequisites for Windows (install git, python and clone hydrafw):
 * Install git from http://msysgit.github.io
 * Install Python 2.7.x see https://www.python.org/downloads/windows
