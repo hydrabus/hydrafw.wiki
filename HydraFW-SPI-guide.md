@@ -112,6 +112,8 @@ Bit order: MSB first
 
 `r` or `read` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads)
 
+`hd` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads). Displays a hexdump of the result
+
 `w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
 `0` Write this Octal value. Format is prefixed by a 0 (values from 000 to 077)
