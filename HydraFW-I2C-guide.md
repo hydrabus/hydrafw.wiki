@@ -63,6 +63,8 @@ Frequency: 400khz (50khz, 100khz, 1mhz)
 
 `r` or `read` Read one byte, send ACK. (r:1…255 for bulk reads)
 
+`hd` Read one byte, send ACK. (r:1…255 for bulk reads). Displays a hexdump of the result
+
 `w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
 `0` Write this Octal value, check ACK. Format is prefixed by a 0 (values from 000 to 077)
