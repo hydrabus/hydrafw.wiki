@@ -94,7 +94,7 @@ Polarity: 0
 Phase: 0
 Bit order: MSB first
 
-spi1> pull down frequency 650khz show
+spi1> pull down frequency 650k show
 Device: SPI1
 GPIO resistor: pull-down
 Mode: master
