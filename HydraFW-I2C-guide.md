@@ -50,7 +50,7 @@ SDA: PB7
 GPIO resistor: pull-up
 Frequency: 100khz (50khz, 400khz, 1mhz)
 
-i2c1> frequency 400khz show
+i2c1> frequency 400k show
 GPIO resistor: pull-up
 Frequency: 400khz (50khz, 100khz, 1mhz)
 ```
