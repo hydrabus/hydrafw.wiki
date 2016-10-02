@@ -42,7 +42,7 @@ PC1     1
 
 ###Configure HydraBus SPI2 to communicate with TRF7970A
 ```
-spi device 2 frequency 1.31mhz polarity 0 phase 1
+spi device 2 frequency 1.31m polarity 0 phase 1
 ```
 
 * Trf797xInitialSettings (check TRF7970A is alive)
