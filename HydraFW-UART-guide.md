@@ -157,8 +157,8 @@ Tests & informations from Philippe Teuwen Wiki:
 http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
 
 Recommended USB High Speed to UART interface (for realtime data input/output using High Speed UART):
-- FTDI C32HM-DDHSL-0 (3.3V Output Level, 0.5M cable) => Tested and Work up to 8.4M
+- FTDI C32HM-DDHSL-0 (3.3V Output Level, 0.5M cable)
 See http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
+- I recommend to use FTDI C32HM-DDHSL-0 cable with 6MegaBaud (8N1) settings on both side (tested with HydraBus uart1 bridge & FTDI C32HM-DDHSL-0)
 
 - FTDI C232HM-EDHSL-0 (5V Output Level, 0.5M cable) => Not tested
-
