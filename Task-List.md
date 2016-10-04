@@ -19,7 +19,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [x] show_help() fix coverity scan bug "Dereferencing null pointer tl->parsed.last_token_entry"
 - [x] [Updated drv/stm32cube to latest STM32Cube FW F4 V1.13.0](https://github.com/bvernoux/hydrafw/commit/e1705c045727ecfc223cac9c3dfdad26cd1efc48)
 - [x] HydraFW [Coverity Scan](https://scan.coverity.com) defects fixed (Thanks to [iceman1001](https://github.com/iceman1001))
-- [x] Add compatibility with python3 (always compatible with python 2.x) for scripts/dfu-convert.py & scripts/hydrafw-version.py (Thanks to [Baldanos](https://github.com/Baldanos))
+- [x] Add compatibility with python3 (always compatible with python 2.x) for [dfu-convert.py](https://github.com/bvernoux/hydrafw/commit/e7169070aa46fe5136ec71210be724b3f26bfa14) & [hydrafw-version.py](https://github.com/bvernoux/hydrafw/commit/f7b2296dad07330fd6dbaf1f6583ddbabcce38a1) (Thanks to [Baldanos](https://github.com/Baldanos))
 
 ##### HydraBus specific:
 - Console mode
