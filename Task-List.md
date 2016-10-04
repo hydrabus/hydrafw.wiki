@@ -5,9 +5,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW v0.8 Work In Progress:
 
 ##### Generic:
-- [x] Update ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4+/ChibiOS RT v4.0.0](https://github.com/ChibiOS/ChibiOS)
-  - Created https://github.com/bvernoux/ChibiOS (used by hydrafw)
-  - Done merged in master (https://github.com/bvernoux/hydrafw)
+- [x] Updated ChibiOS from actual 3.0 to latest [ChibiOS v16.1.4+/ChibiOS RT v4.0.0](https://github.com/ChibiOS/ChibiOS)
   - Added benchmark tests see hydrafw command `debug test-rx` and python script https://github.com/bvernoux/hydrafw/blob/master/scripts/tx_bench.py
 - [x] [Script support](https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands#sd-scripting) (Thanks to [Baldanos](https://github.com/Baldanos))
  see commit [47f181a9](https://github.com/bvernoux/hydrafw/commit/47f181a9b8d8ed39f27322309dec532256e9fe77)
