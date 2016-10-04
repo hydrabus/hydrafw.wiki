@@ -42,11 +42,15 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
    -  [x] `emul-mf-ul` command add optional filename (same 64bytes raw file previously written to microsd by `read-mf-ul`)
    - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
    - This feature is a Beta version and will be rewritten using low level mode SDM TX/DM1 RX in order to be hard real-time & ISO compliant, which will also fix the emulation when using a Phone...
-- [ ] [Sniffer improvement](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#launch-nfc-sniffer-from-console) on range / accuracy
+- [x] [Sniffer improvements](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#launch-nfc-sniffer-from-console)
+     - [x] [Modified RX Gain Reduction from 10dB to 5dB & Force ISO14443A](https://github.com/bvernoux/hydrafw/commit/8c2f0a3cb6f0b1672965abe7940d6d04df5cd2d3)
+     - [x] [Added sub command `trace-uart1`](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f) to trace in realtime sniffed data to UART1 PA9 @8.4Mbauds 8N1 (validated with FTDI C232HM-DDHSL-0)
+- [x] [Sniffer command cleanup](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f)
+     - [x] Move `sniff-dbg` and `sniff-raw` command to `sniff` sub command `debug` and `raw`
 - [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
   - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
     - [ ] Read Mifare Ultra Light card then Emulate it 
-    - [ ] Add optional filename to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
+    - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
 
 ###HydraFW TODO/IDEA:
 
@@ -124,7 +128,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
     - [ ] Emulation Tag Mifare One UID in Alpha (timings are not compliant, need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_mifare.c
     - [ ] Emulation Tag ISO14443A Tag UID in Alpha (need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_14443a_sdd.c
   - [ ] Read MIFARE tag:
-    - [ ] Read MIFARE Ultralight tag data ...
     - [ ] Read MIFARE Classic 1K tag data ...
 
 ###Hardware Extension/Shield
