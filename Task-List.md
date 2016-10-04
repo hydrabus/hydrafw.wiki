@@ -49,6 +49,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
      - [x] [Added sub command `trace-uart1`](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f) to trace in realtime sniffed data to UART1 PA9 @8.4Mbauds 8N1 (validated with FTDI C232HM-DDHSL-0)
 - [x] [Sniffer command cleanup](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f)
      - [x] Move `sniff-dbg` and `sniff-raw` command to `sniff` sub command `debug` and `raw`
+
+     > Note: It is not recommended to use `sniff dbg` or `sniff raw` with option `trace-uart1` as there is too much data and realtime NFC acquisition/decoding is `broken` (because uart driver is synchronous/blocking until all data are transmitted) in future update the `trace-uart1` feature will use a new UART DMA/asynchronous driver which will solve this problem in addition with the fact that the data will be not in ascii but binary.
 - [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
   - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
     - [ ] Read Mifare Ultra Light card then Emulate it 
