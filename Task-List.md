@@ -44,11 +44,11 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
    -  [x] `emul-mf-ul` command add optional filename (same 64bytes raw file previously written to microsd by `read-mf-ul`)
    - See commit [d569fcd8] 27-May-2016 (https://github.com/bvernoux/hydrafw/commit/d569fcd853415d7d56e54ef773315abb45015285) (modified scan command)
    - This feature is a Beta version and will be rewritten using low level mode SDM TX/DM1 RX in order to be hard real-time & ISO compliant, which will also fix the emulation when using a Phone...
-- [x] [Sniffer improvements](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#launch-nfc-sniffer-from-console)
-     - [x] [Modified RX Gain Reduction from 10dB to 5dB & Force ISO14443A](https://github.com/bvernoux/hydrafw/commit/8c2f0a3cb6f0b1672965abe7940d6d04df5cd2d3)
+- [x] [NFC sniffer improvements](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#launch-nfc-sniffer-from-console) and [NFC sniffer command cleanup](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f)
+     - [x] [Modified NFC RX Gain Reduction from 10dB to 5dB & use ISO14443A mode](https://github.com/bvernoux/hydrafw/commit/8c2f0a3cb6f0b1672965abe7940d6d04df5cd2d3)
+        - The sniffer now use native ISO14443A mode instead of previous hybrid mode ISO14443B/A, those modifications (with NFC RX Gain reduction set to 5dB) give better sniffing sensitivity and bigger range to sniff PICC(NFC Tag) and PCD(NFC Reader)
      - [x] [Added sub command `trace-uart1`](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f) to trace in realtime sniffed data to UART1 PA9 @8.4Mbauds 8N1 (validated with FTDI C232HM-DDHSL-0)
-- [x] [Sniffer command cleanup](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f)
-     - [x] Move `sniff-dbg` and `sniff-raw` command to `sniff` sub command `debug` and `raw`
+     - [x] Moved `sniff-dbg` and `sniff-raw` command to `sniff` sub command `debug` and `raw`
 
      > Note: It is not recommended to use `sniff dbg` or `sniff raw` with option `trace-uart1` as there is too much data and realtime NFC acquisition/decoding is `broken` (because uart driver is synchronous/blocking until all data are transmitted) in future update the `trace-uart1` feature will use a new UART DMA/asynchronous driver which will solve this problem in addition with the fact that the data will be not in ascii but binary.
 - [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
