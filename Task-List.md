@@ -47,14 +47,14 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [x] [NFC sniffer improvements](https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-guide#launch-nfc-sniffer-from-console) and [NFC sniffer command cleanup](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f)
      - [x] [Modified NFC RX Gain Reduction from 10dB to 5dB & use ISO14443A mode](https://github.com/bvernoux/hydrafw/commit/8c2f0a3cb6f0b1672965abe7940d6d04df5cd2d3)
         - The sniffer now use native ISO14443A mode instead of previous hybrid mode ISO14443B/A, those modifications (with NFC RX Gain reduction set to 5dB) give better sniffing sensitivity and bigger range to sniff PICC(NFC Tag) and PCD(NFC Reader)
-     - [x] [Added sub command `trace-uart1`](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f) to trace in realtime sniffed data to UART1 PA9 @8.4Mbauds 8N1 (validated with FTDI [C232HM-DDHSL-0](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HM_MPSSE_CABLE.PDF) configured using @6.3Mbauds(in reality it is 8.4Mbauds) 8N1 with Putty on Win7)
-     - [x] Moved `sniff-dbg` and `sniff-raw` command to `sniff` sub command `debug` and `raw`
-
-     > Note: It is not recommended to use `sniff dbg` or `sniff raw` with option `trace-uart1` as there is too much data and realtime NFC acquisition/decoding is `broken` (because uart driver is synchronous/blocking until all data are transmitted) in future update the `trace-uart1` feature will use a new UART DMA/asynchronous driver which will solve this problem in addition with the fact that the data will be not in ascii but binary.
-- [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
-  - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
-    - [ ] Read Mifare Ultra Light card then Emulate it 
-    - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
+configured using @6.3Mbauds(in reality it is 8.4Mbauds) 8N1 with Putty on Win7)
+     - [x] Removed `sniff-dbg` (replaced by `parity` & `frame-time` sub commands)
+     - [x] Added following `sniff` sub commands:
+       - [x] [`trace-uart1`](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f) to trace in real-time sniffed data to UART1 PA9 @8.4Mbauds 8N1 (validated with FTDI [C232HM-DDHSL-0](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HM_MPSSE_CABLE.PDF) 
+       - [x] `frame-time` (Add start/end frame timestamp(in CPU cycles))
+       - [x] `bin` (Force binary sniff trace on UART1(instead of ASCII))
+       - [x] `parity` (Add parity bit information in binary sniff trace)
+     - [x] Moved `sniff-raw` command to `sniff` sub command `raw`
 
 ###HydraFW TODO/IDEA:
 
@@ -112,6 +112,10 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/bvernoux/hydrafw/issues/21))
 
 ##### HydraNFC specific:
+- [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
+  - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
+    - [ ] Read Mifare Ultra Light card then Emulate it 
+    - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
 - [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
   - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
