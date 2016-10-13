@@ -5,7 +5,7 @@ I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(fi
 * For microSD read performance test results (command sd_rperfo) see:
 https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-performance
 
-Those commands are updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
+Those commands are updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
 ##HydraFW (HydraBus/HydraNFC) supported commands
 
@@ -24,10 +24,12 @@ Note:
        adc            Read analog values
        dac            Write analog values
        pwm            Write PWM
+       frequency      Read frequency
        gpio           Get or set GPIO pins
        spi            SPI mode
        i2c            I2C mode
        2-wire         2-wire mode
+       3-wire         3-wire mode
        uart           UART mode
        nfc            NFC mode
        can            CAN mode
@@ -153,6 +155,16 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide
 
+###Protocol 3-wire commands
+    > help 3-wire 
+    3-wire mode
+       device         3-wire device (1)
+       pull           GPIO pull (up/down/floating)
+       msb-first      Send/receive MSB first
+       lsb-first      Send/receive LSB first
+
+For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-3wire-guide
+
 ###Protocol UART commands
     > help uart
     Configuration: uart [device (1/2)> [speed (value in bauds)] [parity (none/even/odd)] [stop-bits (1/2)]
@@ -202,8 +214,10 @@ For more details see  https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mo
     typea          TypeA (ISO14443A => MIFARE...)
     vicinity       Vicinity (ISO/IEC 15693)
     scan           Scan
-    sniff          Sniff (ISO14443A only)
-    sniff-dbg      Sniff debug (ISO14443A only)
+    read-mf-ul     Read Mifare UltraLight write to microSD
+    emul-mf-ul     Emul Tag Mifare Ultralight (optional read from microSD)
+    clone-mf-ul    Clone Mifare UltraLight
+    sniff          Sniff (default ISO14443A see options for more details)
     emul-mifare    Emul Tag Mifare UID
     emul-3a        Emul Tag ISO14443A SDD UID
     exit           Exit NFC mode
