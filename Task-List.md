@@ -150,6 +150,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 ###DONE (please test with [HydraFW v0.7](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta)):
 - [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
-- [ ] 2-wire (I have tested mainly the write with different speed need to check the read ...)
-- [ ] Logic Analyzer mode (to do more tests)
-- [ ] [Binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
+- [X] 2-wire (I have tested mainly the write with different speed need to check the read ...)
+- [X] Logic Analyzer mode (to do more tests)
+- [X] [Binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
