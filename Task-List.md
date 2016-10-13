@@ -7,6 +7,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ##### Generic:
 - [x] Updated ChibiOS from actual 3.0 to latest [ChibiOS v16.1.6+/ChibiOS RT v4.0.0(Sep 27, 2016 )](https://github.com/bvernoux/ChibiOS/tree/86ea1b7f4c502e2b2a46a600b922aeb2d14d3fd7)
   - Added benchmark tests see hydrafw command `debug test-rx` and python script https://github.com/bvernoux/hydrafw/blob/master/scripts/tx_bench.py
+- [x] Updated fatfs to chibios [fatfs-0.10b-patched.7z](https://github.com/bvernoux/ChibiOS/blob/86ea1b7f4c502e2b2a46a600b922aeb2d14d3fd7/ext/fatfs-0.10b-patched.7z)
 - [x] [Script support](https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands#sd-scripting) (Thanks to [Baldanos](https://github.com/Baldanos))
  see commit [47f181a9](https://github.com/bvernoux/hydrafw/commit/47f181a9b8d8ed39f27322309dec532256e9fe77)
  - [x] Added SD script (to execute commands from sdcard file)
@@ -150,6 +151,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 ###DONE (please test with [HydraFW v0.7](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta)):
 - [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
-- [X] 2-wire (I have tested mainly the write with different speed need to check the read ...)
-- [X] Logic Analyzer mode (to do more tests)
-- [X] [Binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
+- [ ] 2-wire (I have tested mainly the write with different speed need to check the read ...)
+- [ ] Logic Analyzer mode (to do more tests)
+- [ ] [Binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
