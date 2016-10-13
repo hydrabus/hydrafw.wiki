@@ -51,9 +51,9 @@ configured using @6.3Mbauds(in reality it is 8.4Mbauds) 8N1 with Putty on Win7)
      - [x] Removed `sniff-dbg` (replaced by `parity` & `frame-time` sub commands)
      - [x] Added following `sniff` sub commands:
        - [x] [`trace-uart1`](https://github.com/bvernoux/hydrafw/commit/3ee41cc9070d74d229d7950afbe5479ed6cc0b8f) to trace in real-time sniffed data to UART1 PA9 @8.4Mbauds 8N1 (validated with FTDI [C232HM-DDHSL-0](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HM_MPSSE_CABLE.PDF) 
+       - [x] `bin` (Force binary sniff trace(UART1 only))       
+       - [x] `parity` (Add parity bit information in binary sniff trace(UART1 only))
        - [x] `frame-time` (Add start/end frame timestamp(in CPU cycles))
-       - [x] `bin` (Force binary sniff trace on UART1(instead of ASCII))
-       - [x] `parity` (Add parity bit information in binary sniff trace)
      - [x] Moved `sniff-raw` command to `sniff` sub command `raw`
 
 ###HydraFW TODO/IDEA:
