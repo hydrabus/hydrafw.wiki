@@ -98,7 +98,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
-###DONE (please test with [HydraFW v0.7](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta)):
+###DONE (please test with [HydraFW v0.8](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta)):
 - [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [X] 2-wire (I have tested mainly the write with different speed need to check the read ...)
