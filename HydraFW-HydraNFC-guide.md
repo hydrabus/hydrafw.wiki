@@ -1,6 +1,6 @@
 **HydraNFC must be plugged on the front side of HydraBus! (PowerOff the HydraBus before to plug HydraNFC)**
 
-This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
+This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
 #Read UID of an [ISO/IEC_14443](http://en.wikipedia.org/wiki/ISO/IEC_14443) Tag (Only Type A, 4 or 7Bytes UID)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
@@ -15,6 +15,45 @@ SAK:  08
 You can also define options for `scan` like `continuous` mode and its `period` (in millisecond) (default period is 1000ms).
 
 To stop a `scan continuous` just press `UBTN`.
+
+#Read UID and data of a [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag
+* Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
+* Example to read MIFARE Ultralight UID + 64bytes data, type following commands:
+```
+NFC> typea
+NFC> scan
+ATQA: 44 00
+SAK1: 04
+SAK2: 00
+UID: 04 1F 6E FA 2E 31 83
+DATA:
+ 04 1F 6E FD FA 2E 31 83 66 48 00 00 E1 10 06 00
+ 03 11 D1 01 0D 55 01 68 79 64 72 61 62 75 73 2E
+ 63 6F 6D FE 20 62 79 20 53 74 6F 6C 6C 6D 61 6E
+ 6E FE 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+DATA UID: 04 1F 6E FA 2E 31 83
+ (DATA BCC0 FD ok)
+ (DATA BCC1 66 ok)
+```
+
+* Example to read MIFARE Ultralight and save it to microSD, type following commands:
+```
+NFC> read-mf-ul mf-ul-64bytes-data.mfd
+ATQA: 44 00
+SAK1: 04
+SAK2: 00
+UID: 04 1F 6E FA 2E 31 83
+DATA:
+ 04 1F 6E FD FA 2E 31 83 66 48 00 00 E1 10 06 00
+ 03 11 D1 01 0D 55 01 68 79 64 72 61 62 75 73 2E
+ 63 6F 6D FE 20 62 79 20 53 74 6F 6C 6C 6D 61 6E
+ 6E FE 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+DATA UID: 04 1F 6E FA 2E 31 83
+ (DATA BCC0 FD ok)
+ (DATA BCC1 66 ok)
+write file 0:mf-ul-64bytes-data.mfd with success
+```
+In this example the file **mf-ul-64bytes-data.mfd** is created in root directory of microSD card, the file contains all data read from the tag, it is a full dump compatible/same as [Libnfc Mifare Dump](http://nfc-tools.org/index.php?title=Libnfc:nfc-mfclassic)(but for MIFARE Ultralight) 
 
 #Read UID of an [ISO/IEC 15693](http://en.wikipedia.org/wiki/ISO/IEC_15693) Tag
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
@@ -64,7 +103,41 @@ ATQA: 0004
  SAK: 20
 ```
 
-#Emul Mifare Tag UID (Alpha version WIP)
+#Emul [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag (Alpha version WIP)
+* Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
+* Example to emulate MIFARE Ultralight tag (previously read using **read-mf-ul mf-ul-64bytes-data.mfd**) type following commands:
+```
+NFC> emul-mf-ul filename mf-ul-64bytes-data.mfd
+DATA:
+ 04 1F 6E FD FA 2E 31 83 66 48 00 00 E1 10 06 00
+ 03 11 D1 01 0D 55 01 68 79 64 72 61 62 75 73 2E
+ 63 6F 6D FE 20 62 79 20 53 74 6F 6C 6C 6D 61 6E
+ 6E FE 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+DATA UID: 04 1F 6E FA 2E 31
+ (DATA BCC0 FD ok)
+ (DATA BCC1 66 ok)
+NFC Emulation Mifare Ultralight started
+7Bytes UID: 04 1F 6E FA 2E 31 83
+ATQA: 44 00
+SAK1: 04
+SAK2: 00
+Press user button(UBTN) to stop.
+```
+Launch an other shell with a NFC dongle reader like SCM Micro / SCL3711-NFC&RW:
+* nfc-mfultralight.exe used in this example is a tool part of [libnfc 1.7.1](https://github.com/nfc-tools/libnfc/releases/tag/libnfc-1.7.1)
+* HydraNFC Antenna is on top of SCM Micro / SCL3711-NFC reader
+
+```
+>nfc-mfultralight.exe r dump.mfd
+NFC device: SCM Micro / SCL3711-NFC&RW opened
+Found MIFARE Ultralight card with UID: 041f6efa2e3183
+Reading 16 pages ||
+Done, 0 of 16 pages readed.
+```
+As this feature is alpha and need a rewrite see https://github.com/bvernoux/hydrafw/issues/43, data cannot be read accurately/correctly today(because of timing problem in emulation...) with reader like SCM Micro / SCL3711-NFC&RW.
+It is mainly for POC.
+
+#Emul Mifare Classic Tag UID (Alpha version WIP)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate Mifare One tag UID type following commands:
 ```
@@ -138,7 +211,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 
 3) Start/Stop the Sniffer:
    * Power the board
-   * Start NFC sniffer by pressing & releasing HydraNFC `K3 button`
+   * Start NFC sniffer by pressing & releasing HydraNFC `K3 button` or HydraBus `UBTN button`
    * Place the HydraNFC Antenna between the TAG & the Reader.
      * Depending on Tag/Reader, the HydraNFC Antenna shall be not to close to the Tag/Reader and you can add a [Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) between Tag/Reader & HydraNFC Antenna.
    * When you have sniffed enough data stop it by pressing & releasing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
@@ -150,3 +223,32 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
      * Connect HydraBus to PC and start VT100 Terminal(like putty) using USB Serial COM and use [sd commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands#sd-card-commands) (sd ls, sd cat myfile.txt ...)
 
    * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
+
+#Sniffer ISO14443A with unique hard real-time infinite trace mode
+1) The hardware:
+- 1 PC (Windows or Linux) with at least 3 USB port available (or a USB 2.0 HS Hub).
+  - 1 USB port for HydraBus/hydrafw console to configure the sniffer
+  - 1 USB port for NFC reader SCL3711 (or equivalent NFC reader)
+  - 1 USB port shall be USB 2.0 HighSpeed for the FTDI interface C232HM-DDHSL-0
+- 1 NFC reader like [SCL3711](http://www.identiveusa.com/contactless-mobile-reader-scl3711.htm), android phone(which can read NFC tags)...
+- 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
+- 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
+- 1 [FTDI interface C232HM-DDHSL-0](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HM_MPSSE_CABLE.PDF)
+  - UART FTDI C32HM-DDHSL-0 to HydraBus connection:
+
+    | C32HM-DDHSL-0 Pin | HydraBus Pin  |
+    |-------------------|---------------|
+    | Yellow ADBUS1 RX  | PA9 USART1 TX |
+    | Black GND         | GND           |
+
+
+2) The PC software:
+- [libnfc tools](http://nfc-tools.org/index.php?title=Libnfc) (working with the NFC reader mainly to generate some traffic read tag ...)
+  - Can be also done with any NFC reader like android phone with application to read tags ...
+- [Putty](http://www.putty.org) or other VT100 serial(USB CDC) terminal to configure the sniffer
+- hydratool v0.2 or more (it is for internal use today, you can ask it on IRC Freenode #hydrabus channel) to retrieve and decode the sniffed data from HydraBus/HydraNFC(@8.4Megabauds 8N1) in real-time.
+
+  <img src="http://hydrabus.com/hydratool/hydratool_v0_2_sniff_mifare_classic.png" width="467" height="370" />
+
+See setup and results obtained here [13Oct2016_live_sniff_mf_classic.md](https://gist.github.com/bvernoux/8e4bd4a8485a9d8bc9b1883fcc4f2913)
+
