@@ -11,7 +11,7 @@ Maximum voltage: 5.5volts (5volt safe)
 I2C is a common 2-wire bus for low speed interfaces.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
+This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
 ##Protocol configuration syntax description:
 
@@ -63,7 +63,7 @@ Frequency: 400khz (50khz, 100khz, 1mhz)
 
 `r` or `read` Read one byte, send ACK. (r:1…255 for bulk reads)
 
-`hd` Read one byte, send ACK. (hd:1…255 for bulk reads). Displays a hexdump of the result
+`hd` Read one byte, send ACK. (hd:1…255 for bulk reads). Displays a hexdump of the result (See [Hexdump guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Hex-dump-guide))
 
 `w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
