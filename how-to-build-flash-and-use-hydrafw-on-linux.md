@@ -1,16 +1,16 @@
 ##How to build, flash and use hydrafw on Linux (Debian/Ubuntu):
 
-* Official compiler for hydrafw up to [v0.7beta release](https://github.com/bvernoux/hydrafw/tree/v0.7-beta) is GCC ARM 4.7-2013-q3
+* Official compiler for hydrafw [v0.8beta release](https://github.com/bvernoux/hydrafw/tree/v0.8-beta) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
+* This new version versus GCC ARM 4.7 2013 q3 improve lot of stuff (mainly it generate better/more compact code and GDB debugger support python ...)
 * WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
-* For information GNU ARM GCC 4.9 2015q3 (https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update) is the next step and it will be used by default as official compiler for HydraFW v0.8beta or more, this new version improve lot of stuff (mainly for debug with GDB which support python ...)
 
 ###Prerequisites for Linux:
 
     cd ~
     sudo apt-get install git dfu-util python putty
-    wget https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2
-    tar xjf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2
-    echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_7-2013q3/bin' >> ~/.bashrc
+    wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
+    tar xjf gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
+    echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_9-2015q3/bin' >> ~/.bashrc
     git clone https://github.com/bvernoux/hydrafw.git hydrafw
     cd ~/hydrafw
     git submodule init
