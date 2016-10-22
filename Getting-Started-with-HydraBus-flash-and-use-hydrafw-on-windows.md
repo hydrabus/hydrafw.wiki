@@ -50,6 +50,6 @@ _Note: If you have error to update the firmware, change USB port or try with an 
 
 ###Using HydraBus with Putty Terminal on Windows:
 1. In order to communicate with HydraBus (Through USB Virtual COM Port), I recommend the use of [Putty Terminal](http://www.putty.org)
-1. HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
+1. HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands
 
 ***
