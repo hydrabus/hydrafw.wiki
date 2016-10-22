@@ -14,9 +14,9 @@ sudo make install
 ```
 ####Download and extract hydrafw build release:
 ```
-export hydrafw_build_name=build_HydraFW_v0.5-beta-13-g2509b8e_HydraBus_HydraNFC
+export hydrafw_build_name=build_HydraFW_v0.8-beta-0-ga2aab9d_HydraBus_HydraNFC
 export hydrafw_build_name_ext="$hydrafw_build_name".zip
-export hydrafw_build_url=https://github.com/bvernoux/hydrafw/releases/download/v0.5-beta/$hydrafw_build_name_ext
+export hydrafw_build_url=https://github.com/bvernoux/hydrafw/releases/download/v0.8-beta/$hydrafw_build_name_ext
 rm -rf ~/hydrafw
 rm -rf ~/$hydrafw_build_name
 rm -rf ~/$hydrafw_build_name_ext
@@ -130,16 +130,16 @@ Note: On some systems putty does not work fine so choose screen ...
 sudo apt-get install screen
 screen /dev/ttyACM0
 ```
+If you have error to open the device add sudo
+```
+sudo screen /dev/ttyACM0
+```
+
 HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
 
 
-Documentation updated November 8, 2015 using system:
+Documentation updated October 22, 2016 using system:
 ```
 Laptop Asus N56VZ Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3
-$ lsb_release -a
-No LSB modules are available.
-Distributor ID:	Ubuntu
-Description:	Ubuntu 14.04.3 LTS
-Release:	14.04
-Codename:	trusty
+Tested on Ubuntu 14.04.3 LTS and Ubuntu 16.04.1 LTS
 ```
