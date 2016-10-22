@@ -61,12 +61,12 @@ dfu-util 0.8
 Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
 Copyright 2010-2014 Tormod Volden and Stefan Schmidt
 This program is Free Software and has ABSOLUTELY NO WARRANTY
-Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+Please report bugs to dfu-util@lists.gnumonks.org
 
-Found DFU: [0483:df11] ver=2200, devnum=5, cfg=1, intf=0, alt=3, name="@Device Feature/0xFFFF0000/01*004 e", serial="385636783233"
-Found DFU: [0483:df11] ver=2200, devnum=5, cfg=1, intf=0, alt=2, name="@OTP Memory /0x1FFF7800/01*512 e,01*016 e", serial="385636783233"
-Found DFU: [0483:df11] ver=2200, devnum=5, cfg=1, intf=0, alt=1, name="@Option Bytes  /0x1FFFC000/01*016 e", serial="385636783233"
-Found DFU: [0483:df11] ver=2200, devnum=5, cfg=1, intf=0, alt=0, name="@Internal Flash  /0x08000000/04*016Kg,01*064Kg,07*128Kg", serial="385636783233"
+Found DFU: [0483:df11] ver=2200, devnum=4, cfg=1, intf=0, alt=3, name="@Device Feature/0xFFFF0000/01*004 e", serial="385636783233"
+Found DFU: [0483:df11] ver=2200, devnum=4, cfg=1, intf=0, alt=2, name="@OTP Memory /0x1FFF7800/01*512 e,01*016 e", serial="385636783233"
+Found DFU: [0483:df11] ver=2200, devnum=4, cfg=1, intf=0, alt=1, name="@Option Bytes  /0x1FFFC000/01*016 e", serial="385636783233"
+Found DFU: [0483:df11] ver=2200, devnum=4, cfg=1, intf=0, alt=0, name="@Internal Flash  /0x08000000/04*016Kg,01*064Kg,07*128Kg", serial="385636783233"
 ```
 
 ####5) Flash hydrafw, execute command:
@@ -77,13 +77,12 @@ sudo dfu-util -i 0 -a 0 -d 0483:df11 -D ./build/hydrafw.dfu
 
 Note It shall returns something like:
 ```
-~/hydrafw$ sudo dfu-util -i 0 -a 0 -d 0483:df11 -D ./build/hydrafw.dfu
 dfu-util 0.8
 
 Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
 Copyright 2010-2014 Tormod Volden and Stefan Schmidt
 This program is Free Software and has ABSOLUTELY NO WARRANTY
-Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+Please report bugs to dfu-util@lists.gnumonks.org
 
 Opening DFU capable USB device...
 ID 0483:df11
@@ -99,9 +98,9 @@ Device returned transfer size 2048
 DfuSe interface name: "Internal Flash  "
 file contains 1 DFU images
 parsing DFU image 1
-image for alternate setting 0, (1 elements, total size = 95864)
-parsing element 1, address = 0x08000000, size = 95856
-Download	[=========================] 100%        95856 bytes
+image for alternate setting 0, (1 elements, total size = 132744)
+parsing element 1, address = 0x08000000, size = 132736
+Download	[=========================] 100%       132736 bytes
 Download done.
 done parsing DfuSe file
 ```
@@ -141,5 +140,5 @@ HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/
 Documentation updated October 22, 2016 using system:
 ```
 Laptop Asus N56VZ Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3
-Tested on Ubuntu 14.04.3 LTS and Ubuntu 16.04.1 LTS
+Tested on **Ubuntu 14.04.3 LTS** and **Ubuntu 16.04.1 LTS**
 ```
