@@ -231,7 +231,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
   - 1 USB port for NFC reader SCL3711 (or equivalent NFC reader)
   - 1 USB port shall be USB 2.0 HighSpeed for the FTDI interface C232HM-DDHSL-0
 - 1 NFC reader like [SCL3711](http://www.identiveusa.com/contactless-mobile-reader-scl3711.htm), android phone(which can read NFC tags)...
-- 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
+- 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications) with at least [HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta)
 - 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
 - 1 [FTDI interface C232HM-DDHSL-0](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HM_MPSSE_CABLE.PDF)
   - UART FTDI C32HM-DDHSL-0 to HydraBus connection:
