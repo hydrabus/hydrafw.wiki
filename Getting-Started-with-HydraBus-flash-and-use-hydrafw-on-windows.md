@@ -7,13 +7,16 @@
 * Optionally you can also build the firmware from source code see https://github.com/bvernoux/hydrafw/blob/master/README.md
 
 ###Flash hydrafw on Windows:
-![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
 
 ######1) PowerOff HydraBus board (disconnect all USB)
-######2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU
-> Note: If your board is a v1.0 Rev1_2 or if your board is a v1.0 Rev1_1 with firmware HydraFW v0.5 or more, you can just keep pressing UBTN button at PowerON/Reset in order to enter USB DFU and you do not need any jumper wire.
+######2) Keep pressing UBTN button at PowerON/RESET in order to enter USB DFU (you do not need any jumper wire)
+> Note: You can also do that step with an HydraNFC connected on Top (or any other official shield)
 
-> If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter.
+> If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter(it works on any revision of HydraBus Board).
+
+> **For very old HydraBus Board v1.0 Rev1 (those boards are not sold anymore since years)**
+![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
+> ######2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
 
 ######3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
 If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer and windows version.
@@ -32,7 +35,7 @@ Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
 
 _Note: If you have error to update the firmware, change USB port or try with an USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry this step._
 
-######6) Disconnect MicroUsb cable from HydraBus and Disconnect "BOOT0 to 3V3" and "BOOT1 to GND"
+######6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
 ######7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started.
  When hydrafw is running and connected on a Windows XP, Vista, 7 & 8, 
  you need to install HydraBus Virtual COM Port Driver (only the first time) from: 
