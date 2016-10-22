@@ -14,7 +14,7 @@
 
 > If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter(it works on any revision of HydraBus Board).
 
-> **For very old HydraBus Board v1.0 Rev1 (those boards are not sold anymore since years)**
+> **For very old HydraBus Board v1.0 Rev1 with HydraFW < v0.5 (those boards are not sold anymore since years)**
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
 > ######2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
 
