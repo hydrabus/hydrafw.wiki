@@ -140,5 +140,5 @@ HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/
 Documentation updated October 22, 2016 using system:
 ```
 Laptop Asus N56VZ Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3
-Tested on **Ubuntu 14.04.3 LTS** and **Ubuntu 16.04.1 LTS**
+Tested on Ubuntu 14.04.3 LTS and Ubuntu 16.04.1 LTS
 ```
