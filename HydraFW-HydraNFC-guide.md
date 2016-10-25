@@ -236,10 +236,10 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 - 1 [FTDI interface C232HM-DDHSL-0](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HM_MPSSE_CABLE.PDF)
   - UART FTDI C32HM-DDHSL-0 to HydraBus connection:
 
-    | C32HM-DDHSL-0 Pin | HydraBus Pin  |
-    |-------------------|---------------|
-    | Yellow ADBUS1 RX  | PA9 USART1 TX |
-    | Black GND         | GND           |
+    | C32HM-DDHSL-0 Pin | HydraBus Pin    |
+    |-------------------|-----------------|
+    | Yellow ADBUS1 RX  | PA9 / USART1_TX |
+    | Black GND         | GND (near PA9)  |
 
 
 2) The PC software:
