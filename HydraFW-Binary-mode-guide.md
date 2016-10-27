@@ -13,7 +13,7 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
      - 3-WIRE (Since [a9681c5e39155f7ae1b6e1b2668950ef70b1223b](https://github.com/bvernoux/hydrafw/commit/a9681c5e39155f7ae1b6e1b2668950ef70b1223b))
   - I2C (Since [53ab788fa02beac41ae7e1d3e392f5bc38fd8b83](https://github.com/bvernoux/hydrafw/commit/53ab788fa02beac41ae7e1d3e392f5bc38fd8b83))
   - SPI (Since [a6c9697a7f69feabd5f0452d7940fcfad4630b5e](https://github.com/bvernoux/hydrafw/commit/a6c9697a7f69feabd5f0452d7940fcfad4630b5e))
-  - JTAG/OpenOCD (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
+  - JTAG/[OpenOCD same as BusPirate](https://cybermashup.com/2014/05/01/jtag-debugging-made-easy-with-bus-pirate-and-openocd/) (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/bvernoux/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
   - CAN (Since [da87a52f0078185c5a3df9d2279181216ec442a1](https://github.com/bvernoux/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1))
   - PIN (Since [e9451c71dfbe44fe5623be493c0cfa1c307aae29](https://github.com/bvernoux/hydrafw/commit/e9451c71dfbe44fe5623be493c0cfa1c307aae29))
   - CAN (Since [2a776ba08dec93240f3ef9504aa0fddfe307270a](https://github.com/bvernoux/hydrafw/commit/2a776ba08dec93240f3ef9504aa0fddfe307270a))
