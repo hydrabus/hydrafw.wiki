@@ -14,6 +14,9 @@ Official web pages HydraBus
 * http://hydrabus.com/hydrabus-1-0-specifications
 * http://hydrabus.com/hydranfc-1-0-specifications
 
+HydraBus/HydraNFC official firmware HydraFW
+* https://github.com/bvernoux/hydrafw
+
 Wiki for HydraFW (Support HydraBus/HydraNFC)
 * https://github.com/bvernoux/hydrafw/wiki
 
