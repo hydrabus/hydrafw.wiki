@@ -7,8 +7,22 @@ If you have just received your [HydraBus (v1.0 Rev1_2)](https://github.com/bvern
 
 ***
 
-For more information see:
-- http://hydrabus.com
-- HydraFW Wiki: https://github.com/bvernoux/hydrafw/wiki
+For more details on HydraBus/HydraNFC and HydraFW (the official firmware for HydraBus/HydraNFC) see following links:
 
-For Issue/Question see HydraFW Issue: https://github.com/bvernoux/hydrafw/issues
+Official web pages HydraBus
+* http://hydrabus.com
+* http://hydrabus.com/hydrabus-1-0-specifications
+* http://hydrabus.com/hydranfc-1-0-specifications
+
+Wiki for HydraFW (Support HydraBus/HydraNFC)
+* https://github.com/bvernoux/hydrafw/wiki
+
+HydraBus Hardware
+* https://github.com/bvernoux/hydrabus
+
+HydraNFC Hardware
+* https://github.com/bvernoux/hydranfc
+
+For Issue/Question see HydraFW Issue
+* https://github.com/bvernoux/hydrafw/issues
+* https://hydrabus.com/contact
