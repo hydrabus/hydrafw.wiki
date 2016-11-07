@@ -5,6 +5,9 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ###HydraFW v0.9 Work In Progress:
 ##### Generic:
 ##### HydraBus specific:
+- [ ] New modes:
+  - [X] 1-Wire, read and write
+
 ##### HydraNFC specific:
 
 ###HydraFW TODO/IDEA:
