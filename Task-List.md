@@ -7,6 +7,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ##### HydraBus specific:
 - [ ] New modes:
   - [X] 1-Wire, read and write
+  - [X] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
 
 ##### HydraNFC specific:
 
@@ -47,7 +48,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 ##### HydraBus specific:
 - [ ] I2C binary mode
   - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
-- [ ] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
