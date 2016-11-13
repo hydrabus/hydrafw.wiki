@@ -8,6 +8,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] New modes:
   - [X] 1-Wire, read and write
   - [X] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
+- [ ] Enhancements:
+  - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/bvernoux/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
 
 ##### HydraNFC specific:
 
