@@ -59,9 +59,11 @@ This allows to set the following parameters :
 - `y` sets the clock phase
 - `z` sets the SPI device (0=SPI1 or 1=SPI2)
 
+> Since [2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f), the order has changed. It is now (0=SPI2 or 1=SPI1)
+
 See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
 
-This commands returns `0x01` if successful, `0x00` in case of error.
+This command returns `0x01` if successful, `0x00` in case of error.
 
 ##Example scripts
 1) Example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
