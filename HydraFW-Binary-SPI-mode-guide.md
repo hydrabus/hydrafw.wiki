@@ -39,6 +39,8 @@ To be done
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). The same number of bytes will be read and sent back to the user.
 Hydrabus will wait for the defined number of bytes, send a `0x01` (acknowledge) then the read bytes.
 
+> Since [9c9bd6d1f6923133470917bde1e2337d5cbaf45b](https://github.com/bvernoux/hydrafw/commit/9c9bd6d1f6923133470917bde1e2337d5cbaf45b), the ACK byte will be sent before accepting data.
+
 ###Set SPI speed (`0b01100xxx`)
 This command sets the SPI device bitrate.
 The three last bits will select the speed (int bits/sec) within the following list : 
