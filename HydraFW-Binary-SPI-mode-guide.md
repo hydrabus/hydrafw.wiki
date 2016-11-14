@@ -15,7 +15,14 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b0001xxxx` Bulk SPI transfer
 - `0b01000000` configure peripherals
 - `0b01100xxx` Set SPI speed
-- `0b10000xy0` Configure SPI port
+- `0b10000xyz` Configure SPI port
+
+> Since [9c9bd6d1f6923133470917bde1e2337d5cbaf45b](https://github.com/bvernoux/hydrafw/commit/9c9bd6d1f6923133470917bde1e2337d5cbaf45b), the following commands were added : 
+> - `0b00000001` Displays mode string. Responds with "SPI1"
+> - `0b00000110` AVR commands
+
+> Since [2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f), the following commands were added : 
+> - `0b0100000x` Configure SPI peripheral
 
 ##Command details
 ###Write-then-read operation (`0b00000100` - `0b00000101`)
@@ -66,6 +73,31 @@ This allows to set the following parameters :
 See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
 
 This command returns `0x01` if successful, `0x00` in case of error.
+
+
+###Configure SPI peripheral (`0b0100000x`)
+This commands allows to select or unselect the SPI slave. (0=unselect, 1=select)
+
+###AVR commands (`0b00000110`)
+Hydrabus can be used as an AVR ISP programmer with the help of AVRDude.
+Once this command has been issued, Hydrabus will send a `0x01` then wait for a subcommand.
+
+The following subcommands are available : 
+
+####NULL operation (`0b00000000`)
+Returns `0x01`
+
+####SPI AVR protocol version (`0b00000001`)
+Returns `0x01 0x00 0x01` (Protocol version 1)
+
+####AVR read from flash
+This command is a wrapper around the ISP "Read from flash" commands.
+After sending this command, Hydrabus will wait for : 
+ - 2 bytes representing the address to read 
+ - 2 bytes for the number of bytes to read from this address.
+
+Once these additional bytes were sent, Hydrabus will respond with the read bytes.
+
 
 ##Example scripts
 1) Example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
