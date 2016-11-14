@@ -108,4 +108,5 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [ ] 1-Wire scan command with multiple devices
+- [ ] AVR flash / dump (do more tests)
 - [X] [Binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
