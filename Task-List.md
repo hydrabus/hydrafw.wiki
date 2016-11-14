@@ -8,6 +8,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] New modes:
   - [X] 1-Wire, read and write
   - [X] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
+  - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
 - [ ] Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/bvernoux/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
 
