@@ -5,6 +5,8 @@ This guide is updated towards firmware [release HydraFW v0.8 Beta](https://githu
 ## Introduction
 In various modes, the `hd` command allows to read data and display it in a hexdump format instead of raw bytes.
 
+Since [613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/bvernoux/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae), the parameter value can be between 1 and 4294967295 (4GB)
+
 ## Example
 ```
 uart1> hd:31
