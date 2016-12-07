@@ -1,4 +1,4 @@
-If you have just received your [HydraBus (v1.0 Rev1_2)](https://github.com/bvernoux/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2), if you want the [latest features](https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/bvernoux/hydrafw/releases) with following steps:
+If you have just received your [HydraBus (v1.0 Rev1_2+)](https://github.com/bvernoux/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2plus), if you want the [latest features](https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/bvernoux/hydrafw/releases) with following steps:
 
 **Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus (you shall push it strongly to be fully connected).**
 
