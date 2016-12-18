@@ -1,9 +1,9 @@
-If you have just received your [HydraBus (v1.0 Rev1_2+)](https://github.com/bvernoux/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2plus), if you want the [latest features](https://github.com/bvernoux/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/bvernoux/hydrafw/releases) with following steps:
+If you have just received your [HydraBus (v1.0 Rev1_2+)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2plus), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
 
 **Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus (you shall push it strongly to be fully connected).**
 
-1. Follow the step [**Flash and use hydrafw on Windows**](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows) or [**Flash and use hydrafw on Linux**](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux) depending on your system.
-2. When a Host is connected to HydraBus USB1 or USB2 (with a PC or any device supporting USB Host(also OTG) communications device class also called Virtual Serial Port) with the help of a VT100 Terminal you can use HydraFW console commands described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands
+1. Follow the step [**Flash and use hydrafw on Windows**](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows) or [**Flash and use hydrafw on Linux**](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux) depending on your system.
+2. When a Host is connected to HydraBus USB1 or USB2 (with a PC or any device supporting USB Host(also OTG) communications device class also called Virtual Serial Port) with the help of a VT100 Terminal you can use HydraFW console commands described in wiki https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands
 
 ***
 
@@ -15,17 +15,17 @@ Official web pages HydraBus
 * http://hydrabus.com/hydranfc-1-0-specifications
 
 HydraBus/HydraNFC official firmware HydraFW
-* https://github.com/bvernoux/hydrafw
+* https://github.com/hydrabus/hydrafw
 
 Wiki for HydraFW (Support HydraBus/HydraNFC)
-* https://github.com/bvernoux/hydrafw/wiki
+* https://github.com/hydrabus/hydrafw/wiki
 
 HydraBus Hardware
-* https://github.com/bvernoux/hydrabus
+* https://github.com/hydrabus/hydrabus
 
 HydraNFC Hardware
-* https://github.com/bvernoux/hydranfc
+* https://github.com/hydrabus/hydranfc
 
 For Issue/Question see HydraFW Issue
-* https://github.com/bvernoux/hydrafw/issues
+* https://github.com/hydrabus/hydrafw/issues
 * https://hydrabus.com/contact
