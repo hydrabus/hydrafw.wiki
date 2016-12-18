@@ -9,6 +9,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [X] 1-Wire, read and write
   - [X] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
   - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
+  - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/bvernoux/hydrafw/issues/12))
 - [ ] Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/bvernoux/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
 
@@ -54,6 +55,8 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
+- [ ] 1-Wire:
+  - [ ] Add overdrive mode
 - [ ] i2c:
   - [ ] Slave mode
   - [ ] Number of bits (7, 8, 10)
@@ -65,7 +68,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - [ ] 1 or 3 Wire with mode sniffer, read and write (depending on feedback)
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
-  - [ ] Nand Flash x8 and x16 support (see [Nand support #12](https://github.com/bvernoux/hydrafw/issues/12))
+  - [ ] Nand Flash x16 support (see [Nand support #12](https://github.com/bvernoux/hydrafw/issues/12))
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/bvernoux/hydrafw/issues/21))
 
 ##### HydraNFC specific:
