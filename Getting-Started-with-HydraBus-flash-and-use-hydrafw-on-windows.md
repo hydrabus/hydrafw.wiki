@@ -3,8 +3,8 @@
 ###Prerequisites for Windows:
 
 * [Putty Terminal](http://www.putty.org) or other terminal to communicate with HydraBus board through USB called USB communications device class (or USB CDC).
-* Download the latest release (.zip archive example build_HydraFW.xxx.zip): https://github.com/bvernoux/hydrafw/releases
-* Optionally you can also build the firmware from source code see https://github.com/bvernoux/hydrafw/blob/master/README.md
+* Download the latest release (.zip archive example build_HydraFW.xxx.zip): https://github.com/hydrabus/hydrafw/releases
+* Optionally you can also build the firmware from source code see https://github.com/hydrabus/hydrafw/blob/master/README.md
 
 ###Flash hydrafw on Windows:
 
@@ -15,7 +15,7 @@
 > If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter(it works on any revision of HydraBus Board).
 
 > **For very old HydraBus Board v1.0 Rev1 with HydraFW < v0.5 (those boards are not sold anymore since years) do this step**
-![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
+![HydraBus board USB DFU mode](https://raw.githubusercontent.com/hydrabus/hydrafw/master/HydraBus_board.jpg)
 > ####2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
 
 ####3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
@@ -33,8 +33,8 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
   * Then repeat previous step to install USB DFU driver and other tools.
 
 ####5) Launch from current directory update_fw_usb_dfu_hydrafw.bat (will flash latest firmware during about 10s)
-Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/bvernoux/hydrafw/releases example `build_HydraFW.xxx.zip` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
-Steps to build the firmware are available in https://github.com/bvernoux/hydrafw
+Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/hydrabus/hydrafw/releases example `build_HydraFW.xxx.zip` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
+Steps to build the firmware are available in https://github.com/hydrabus/hydrafw
 
 _Note: If you have error to update the firmware, change USB port or try with an USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry this step._
 
@@ -42,14 +42,14 @@ _Note: If you have error to update the firmware, change USB port or try with an 
 ####7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
  When hydrafw is running and connected on a Windows XP, Vista, 7 & 8, 
  you need to install HydraBus Virtual COM Port Driver (only the first time) from: 
- [https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc](https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc)
+ [https://github.com/hydrabus/hydrafw/tree/master/driver_usb_cdc](https://github.com/hydrabus/hydrafw/tree/master/driver_usb_cdc)
 * Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB CDC driver is impossible.
  * Step by step tutorial to disable signed driver on Win8.x:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
- * Retry to install USB CDC driver (from https://github.com/bvernoux/hydrafw/tree/master/driver_usb_cdc)
+ * Retry to install USB CDC driver (from https://github.com/hydrabus/hydrafw/tree/master/driver_usb_cdc)
 
 ###Using HydraBus with Putty Terminal on Windows:
 1. In order to communicate with HydraBus (Through USB Virtual COM Port), I recommend the use of [Putty Terminal](http://www.putty.org)
-1. HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-console-commands
+1. HydraFW commands are described in wiki https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands
 
 ***
