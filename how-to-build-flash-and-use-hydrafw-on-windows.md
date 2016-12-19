@@ -1,6 +1,6 @@
 ##How to build, flash and use hydrafw on Windows:
 
-* Official compiler for hydrafw [v0.8beta release](https://github.com/bvernoux/hydrafw/tree/v0.8-beta) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
+* Official compiler for hydrafw [v0.8beta release](https://github.com/hydrabus/hydrafw/tree/v0.8-beta) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
 * This new version versus GCC ARM 4.7 2013 q3 improve lot of stuff (mainly it generate better/more compact code and GDB debugger support python ...)
 * WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
 
@@ -11,7 +11,7 @@
     *  Add in environment variable `PATH` the path to Default Install: `C:\Python27\`
 * Open a Command Prompt window (`cmd.exe`) and type following commands:
 ```
-    git clone https://github.com/bvernoux/hydrafw.git hydrafw
+    git clone https://github.com/hydrabus/hydrafw.git hydrafw
     cd hydrafw/
     git submodule init
     git submodule update
@@ -63,7 +63,7 @@ make[1]: *** [hydrafw_version.hdr] Error 1
 ```
 python -m pip install GitPython --upgrade
 ```
-3) Then execute again the step ["Build the firmware"](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows#build-the-firmware)
+3) Then execute again the step ["Build the firmware"](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows#build-the-firmware)
 
 ###Flash and use hydrafw on Windows with USB DFU:
-See the wiki https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows
+See the wiki https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows
