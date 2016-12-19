@@ -30,6 +30,7 @@
   * [CAN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide)
   * [SUMP guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)
   * [JTAG guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide)
+  * [NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash-guide)
   * [NFC/HydraNFC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide)
     * [Read UID of an ISO/IEC_14443 Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-of-an-isoiec_14443-tag-only-type-a-limited-to-4bytes-uid)
     * [Read UID and data of a MIFARE Ultralight Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-and-data-of-a-mifare-ultralight-tag)
