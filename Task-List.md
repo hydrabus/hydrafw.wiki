@@ -1,4 +1,4 @@
-The first place to look for open tasks that you can help with is the [Issues List](https://github.com/bvernoux/hydrafw/issues).
+The first place to look for open tasks that you can help with is the [Issues List](https://github.com/hydrabus/hydrafw/issues).
 
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
@@ -7,11 +7,11 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ##### HydraBus specific:
 - [ ] New modes:
   - [X] 1-Wire, read and write
-  - [X] [BBIO_1WIRE](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
-  - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
-  - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/bvernoux/hydrafw/issues/12))
+  - [X] [BBIO_1WIRE](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
+  - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/hydrabus/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
+  - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
 - [ ] Enhancements:
-  - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/bvernoux/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
+  - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
 
 ##### HydraNFC specific:
 
@@ -20,11 +20,11 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ##### Generic:
 
 - [ ] Add new utilities:
-  - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => Already supported by [Binary SPI mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
+  - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => Already supported by [Binary SPI mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
   - [ ] Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
 
-- [ ] Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/bvernoux/hydrafw/wiki#hydrabus-usb-vidpid):
+- [ ] Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/hydrabus/hydrafw/wiki#hydrabus-usb-vidpid):
   - [ ] USB DFU boot like implemented in actual firmware by keeping UBTN pressed during power ON.
   - [ ] Read a configuration file from SDcard(if present) and boot a custom firmware from SDcard(execution in SRAM).
   - [ ] other idea TBD.
@@ -51,7 +51,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 
 ##### HydraBus specific:
 - [ ] I2C binary mode
-  - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/bvernoux/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
+  - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
@@ -68,8 +68,8 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - [ ] 1 or 3 Wire with mode sniffer, read and write (depending on feedback)
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
-  - [ ] Nand Flash x16 support (see [Nand support #12](https://github.com/bvernoux/hydrafw/issues/12))
-- [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/bvernoux/hydrafw/issues/21))
+  - [ ] Nand Flash x16 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
+- [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/hydrabus/hydrafw/issues/21))
 
 ##### HydraNFC specific:
 - [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
@@ -77,9 +77,9 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
     - [ ] Read Mifare Ultra Light card then Emulate it 
     - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
 - [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
-- [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/bvernoux/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
+- [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/hydrabus/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
   - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
-    - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/bvernoux/hydrafw/issues/43) 
+    - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/hydrabus/hydrafw/issues/43) 
 - [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
  - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
    - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
@@ -93,8 +93,8 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
     - [ ] add optional timestamp global and relative(between data) with at least 73.75ns resolution(for 13.56MHz)
     - [ ] Mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode)
   - [ ] Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz)
-    - [ ] Emulation Tag Mifare One UID in Alpha (timings are not compliant, need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_mifare.c
-    - [ ] Emulation Tag ISO14443A Tag UID in Alpha (need more test...) is available https://github.com/bvernoux/hydrafw/blob/master/hydranfc/hydranfc_emul_14443a_sdd.c
+    - [ ] Emulation Tag Mifare One UID in Alpha (timings are not compliant, need more test...) is available https://github.com/hydrabus/hydrafw/blob/master/hydranfc/hydranfc_emul_mifare.c
+    - [ ] Emulation Tag ISO14443A Tag UID in Alpha (need more test...) is available https://github.com/hydrabus/hydrafw/blob/master/hydranfc/hydranfc_emul_14443a_sdd.c
   - [ ] Read MIFARE tag:
     - [ ] Read MIFARE Classic 1K tag data ...
 
@@ -107,9 +107,9 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
-###DONE (please test with [HydraFW v0.8](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta)):
+###DONE (please test with [HydraFW v0.8](https://github.com/hydrabus/hydrafw/releases/tag/v0.8-beta)):
 - [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [ ] 1-Wire scan command with multiple devices
 - [ ] AVR flash / dump (do more tests)
-- [X] [Binary mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
+- [X] [Binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
