@@ -56,6 +56,7 @@
     * [Binary raw-wire guide] (https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-raw-wire-mode-guide)
     * [Binary UART guide] (https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-UART-mode-guide)
     * [Binary CAN guide] (https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide)
+    * [Binary NAND guide] (https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-mode-guide)
 
 # How to Help
   * [Task List / TODO](https://github.com/hydrabus/hydrafw/wiki/Task-List)
