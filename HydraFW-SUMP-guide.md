@@ -4,7 +4,7 @@
 Logic Analyzer
 SUMP protocol
 Up to 16 channels (PC0 -> PC15)
-Sampling rate up to 1MHz
+Sampling rate up to 2MHz
 Maximum Voltage: 5.5volts (5volt safe).
 One trigger stage on any channel
 ```
@@ -54,4 +54,4 @@ http://www.sump.org/projects/analyzer/protocol/
 HydraFW supports extended SUMP from DP : 
 http://dangerousprototypes.com/docs/The_Logic_Sniffer's_extended_SUMP_protocol
 
-Samplig speed has been increased to 2MHz [see here](https://github.com/bvernoux/hydrafw/commit/9f92fa0a8ead972b43819732969f1f4909efaad0)
+Sampling speed has been increased to 2MHz [see here](https://github.com/bvernoux/hydrafw/commit/9f92fa0a8ead972b43819732969f1f4909efaad0)
