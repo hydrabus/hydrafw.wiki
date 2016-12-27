@@ -61,8 +61,8 @@ Status register : E0
 | 44       | PC7          | IO7                 |
 | 12       | 3.3v         | Vcc                 |
 | 37       | 3.3v         | Vcc                 |
-| 13       | GND          | Vdd                 |
-| 36       | GND          | Vdd                 |
+| 13       | GND          | Vss                 |
+| 36       | GND          | Vss                 |
 
 ##Additional informations about NAND Flash
 
