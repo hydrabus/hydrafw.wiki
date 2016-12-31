@@ -20,6 +20,13 @@ HydraBus/HydraNFC official firmware HydraFW
 Wiki for HydraFW (Support HydraBus/HydraNFC)
 * https://github.com/hydrabus/hydrafw/wiki
 
+Alternative firmware:
+* HydraBus microPython
+ * https://github.com/hydrabus/hydrabus#official-micro-python-port-for-hydrabus
+
+* HydraBus JTAG/SWD debugger (using Black Magic FW)
+ * https://github.com/hydrabus/hydrabus#official-black-magic-jtagswd-debugger-port-for-hydrabus
+
 HydraBus Hardware
 * https://github.com/hydrabus/hydrabus
 
