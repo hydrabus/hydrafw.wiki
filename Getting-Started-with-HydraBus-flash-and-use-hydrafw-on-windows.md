@@ -21,7 +21,7 @@
 ####3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
 > Note: USB DFU is working only on HydraBus USB1 (USB2 cannot be used for that)
 
-If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer and windows version.
+If windows have problem to detect the device use an **External** USB1.1 or 2.0 Hub as there is problem with USB3.0 port/internal USB Hub on some computer and windows version.
 
 ####4) Install the USB DFU driver
 1. Download and Extract archive STSW-STM32080 from URL: [http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916](http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916)
@@ -36,7 +36,7 @@ If windows have problem to detect the device use an USB1.1 or 2.0 Hub as there i
 Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/hydrabus/hydrafw/releases example `build_HydraFW.xxx.zip` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/hydrabus/hydrafw
 
-_Note: If you have error to update the firmware, change USB port or try with an USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry this step._
+_Note: If you have error to update the firmware, change USB port or try with an **External** USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry this step._
 
 ####6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
 ####7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
