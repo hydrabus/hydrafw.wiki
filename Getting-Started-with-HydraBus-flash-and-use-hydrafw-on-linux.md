@@ -47,7 +47,7 @@ Before to execute those steps you shall [Build the firmware](https://github.com/
 ####3) Connect MicroUsb cable from PC to HydraBus USB1 board
 > Note: USB DFU is working only on HydraBus USB1 (USB2 cannot be used for that)
 
-If Linux have problem to detect the device use an USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer.
+If Linux have problem to detect the device use an **External** USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer.
 
 ####4) Check Linux detect HydraBus in DFU mode, execute command:**
 ```
@@ -108,7 +108,7 @@ done parsing DfuSe file
 ####6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
 ####7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
 
-_Note: If you have error to update the firmware with `dfu-util`, change USB port or try with an USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry `dfu-util` line._
+_Note: If you have error to update the firmware with `dfu-util`, change USB port or try with an **External** USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry `dfu-util` line._
 
 ##Using HydraBus hydrafw
 Do not forget to add hydrabus rules to your linux distribution (shall be done only one time) in order to use /dev/ttyACM0 without needs to be root
