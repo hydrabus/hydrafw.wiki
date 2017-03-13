@@ -10,6 +10,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [X] [BBIO_1WIRE](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
   - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/hydrabus/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
   - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
+  - [X] Trigger mode for all major protocols (see [a982d6b2bc575f65d741c0e4a767f016577d2431](https://github.com/hydrabus/hydrafw/commit/a982d6b2bc575f65d741c0e4a767f016577d2431))
 - [ ] Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
 
