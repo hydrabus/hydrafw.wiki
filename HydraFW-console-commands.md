@@ -7,14 +7,14 @@ https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-performance
 
 Those commands are updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
-##HydraFW (HydraBus/HydraNFC) supported commands
+## HydraFW (HydraBus/HydraNFC) supported commands
 
 Note:
 * All commands shall be separated by a space.
 * During a blocking read or write which wait for data(for example Slave mode),
   you can abort the wait by pressing HydraBus `UBTN` button.
 
-##All Commands
+## All Commands
     > help           Available commands
        history        Command history
        clear          Clear screen
@@ -38,13 +38,13 @@ Note:
        random         Random number
        debug          Debug mode
     
-###show command
+### show command
 - `show system` Display system Info (MCU, Flash, Kernel, Compiler ...)
 - `show memory` Display chibios memory informations
 - `show threads` Display chibios thread informations
 - `show sd` Display SD card informations
 
-###logging command
+### logging command
 - Usage: `logging [sd <file>] <on/off>`
 
 Example logging all in/out text from terminal in SD card file test.txt in root dir:
@@ -54,7 +54,7 @@ Example logging all in/out text from terminal in SD card file test.txt in root d
 - Stop logging:
   - `logging off`
 
-###SD Card commands
+### SD Card commands
     > help sd
     SD card management
     show           Show SD information
@@ -71,7 +71,7 @@ Example logging all in/out text from terminal in SD card file test.txt in root d
     mkdir          Create new directory
     script         Execute script from file
 
-####SD scripting
+#### SD scripting
 It is possible to run predefined commands stored in a text file on the SD card using the command `sd script <filename>`. 
 
 - Each line will be passed as a console command and its output will be displayed in the console.
@@ -79,7 +79,7 @@ It is possible to run predefined commands stored in a text file on the SD card u
 
 It is also possible to execute an autorun script. Simply create a file called *initscript* in the root of the SD card. This file will be executed at the console initialization.
 
-###ADC commands
+### ADC commands
     > help adc
     Usage: adc <adc1/tempsensor/vrefint/vbat> [period (nb ms)] [samples (nb sample)/continuous]
        adc1           ADC1 (PA1)
@@ -92,7 +92,7 @@ It is also possible to execute an autorun script. Simply create a file called *i
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
 
-###DAC commands
+### DAC commands
     > help dac
     Usage: dac <dac1/dac2> <raw (0 to 4095)/volt (0 to 3.3V)/triangle/noise> [exit]
        help           DAC1, DAC2 (12bits DAC 0 to 4095/3.3V)
@@ -106,7 +106,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide
 
-###GPIO commands
+### GPIO commands
     > help gpio
     Configuration: gpio <PA0-15, PB0-11, PC0-15, PA*> <mode (in/out/open-drain)> [pull (up/down/floating)]
     Interaction: gpio <PA0-15, PB0-11, PC0-15, PA*> [period (nb ms)] <read/continuous> or <on/off>
@@ -121,7 +121,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
 
-###Protocol SPI commands
+### Protocol SPI commands
     > help spi
     Configuration: spi [device (1/2)] [pull (up/down/floating)] [mode (master/slave)] [frequency (value hz/khz/mhz)] [polarity 0/1] [phase 0/1] [msb-first/lsb-first]
     Interaction: [cs-on/cs-off] <read/write (value:repeat)> [exit]
@@ -136,7 +136,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
-###Protocol I2C commands
+### Protocol I2C commands
     > help i2c
     Configuration: i2c [pull (up/down/floating)] [frequency (value hz/khz/mhz)]
     Interaction: [<start>] [<stop>] <read/write (value:repeat)>
@@ -145,7 +145,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
-###Protocol 2-wire commands
+### Protocol 2-wire commands
     > help 2-wire 
     2-wire mode
        device         2-wire device (1)
@@ -155,7 +155,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide
 
-###Protocol 3-wire commands
+### Protocol 3-wire commands
     > help 3-wire 
     3-wire mode
        device         3-wire device (1)
@@ -165,7 +165,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guid
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-3wire-guide
 
-###Protocol UART commands
+### Protocol UART commands
     > help uart
     Configuration: uart [device (1/2)> [speed (value in bauds)] [parity (none/even/odd)] [stop-bits (1/2)]
     Interaction: <read/write (value:repeat)>
@@ -176,7 +176,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-3wire-guid
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
-###Protocol CAN commands
+### Protocol CAN commands
     > help can
     CAN mode
        device         CAN device (1/2)
@@ -184,13 +184,13 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-CAN-guide
 
-###SUMP mode
+### SUMP mode
     > help sump 
     SUMP mode
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SUMP-guide
 
-###Protocol JTAG commands
+### Protocol JTAG commands
     > help jtag 
     JTAG mode
        device         JTAG device (1)
@@ -200,14 +200,14 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SUMP-guide
 
 For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-JTAG-guide
 
-###Random number
+### Random number
 - `random` returns a 32bit random number from the MCU TRNG
 - `~` command in any mode sends a random byte
 
-###HydraFW Binary mode
+### HydraFW Binary mode
 For more details see  https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide
 
-###Additional commands for HydraBus+HydraNFC:
+### Additional commands for HydraBus+HydraNFC:
     > nfc
     NFC> help
     show           Show NFC parameters
