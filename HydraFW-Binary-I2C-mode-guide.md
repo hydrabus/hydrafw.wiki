@@ -1,8 +1,8 @@
-#HydraFW binary I2C mode guide
+# HydraFW binary I2C mode guide
 
 This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
 
-##Commands
+## Commands
 Once the I2C mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
 - `0b00000010` I2C start bit
@@ -16,26 +16,26 @@ Once the I2C mode has been selected, the following commands are available :
 - `0b01000x00` Configure I2C peripheral
 - `0b011000xx` Set I2C speed
 
-##Command details
+## Command details
 
-###I2C start bit (`0b00000010`)
+### I2C start bit (`0b00000010`)
 Send an I2C start bit. Returns `0x01`
 
-###I2C stop bit (`0b00000011`)
+### I2C stop bit (`0b00000011`)
 Send an I2C stop bit. Returns `0x01`
 
-###I2C read byte (`0b00000100`)
+### I2C read byte (`0b00000100`)
 Reads a byte from the I2C bus, returns the byte. You must ACK or NACK each byte manually!
 
-###I2C ACK bit (`0b00000110`)
+### I2C ACK bit (`0b00000110`)
 Send an I2C ACK bit after reading a byte. Tells a slave device that you will read another byte.
 Returns `0x01`
 
-###I2C NACK bit (`0b00000111`)
+### I2C NACK bit (`0b00000111`)
 Send an I2C NACK bit after reading a byte. Tells a slave device that you will stop reading, next bit should be an I2C stop bit.
 Returns `0x01`
 
-###I2C Write-then-read (`0b00001000`)
+### I2C Write-then-read (`0b00001000`)
 This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
 Format : 
 ```
@@ -52,14 +52,14 @@ The bytes to read/write are in big-endian format.
 
 More information can be found here : http://dangerousprototypes.com/docs/I2C_(binary)#0x08_-_Write_then_read
 
-###Sniff all I2C traffic (`0b00001111`)
+### Sniff all I2C traffic (`0b00001111`)
 To be done
 
-###Bulk I2C write (`0b0001xxxx`)
+### Bulk I2C write (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte).
 Hydrabus replies `0x01` to the bulk I2C command. After each data byte the Hydrabus returns the ACK `0x00` or NACK `0x01` bit from the slave device. 
 
-###Set I2C speed (`0b011000xx`)
+### Set I2C speed (`0b011000xx`)
 This command sets the I2C device speed.
 The two last bits will select the speed (in kHz) within the following list : 
 - `0b00` => 50 kHz
@@ -69,7 +69,7 @@ The two last bits will select the speed (in kHz) within the following list :
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Configure I2C peripheral (`0b01000x00`)
+### Configure I2C peripheral (`0b01000x00`)
 This allows to set the following parameters : 
 - `x` sets the pull-up resistors (if 1 use internal on-board pull-up resistors about 50Kohm else use external on-board pull-up resistors) 
 
@@ -77,17 +77,17 @@ See https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide for explanation.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-##Example script
+## Example script
 The following python script can be used to read 4096 bytes from an I2C EEPROM : 
 ```python
 import hexdump
 import serial
 import struct
 
-#Open serial port
+# Open serial port
 ser = serial.Serial('/dev/ttyACM0', 115200)
 
-#Open binary mode
+# Open binary mode
 for i in xrange(20):
     ser.write("\x00")
 if "BBIO1" not in ser.read(5):
@@ -113,7 +113,7 @@ buff += ser.read(4096)
 
 print hexdump.hexdump(buff)
 
-#Return to main binary mode
+# Return to main binary mode
 ser.write('\x00')
 #reset to console mode
 ser.write('\x0F\n')
