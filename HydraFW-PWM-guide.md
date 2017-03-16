@@ -1,4 +1,4 @@
-#HydraFW PWM (Pulse Width Modulation)
+# HydraFW PWM (Pulse Width Modulation)
 
 ```
 Output type: 0 or 3.3volt
@@ -6,7 +6,7 @@ Output type: 0 or 3.3volt
 
 This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
 
-##PWM configuration syntax description:
+## PWM configuration syntax description:
 
 - `Usage: pwm <frequency (1Hz to 42MHz)> [duty-cycle (0 to 100%)] [exit]`
 - PWM1 is mapped on PB11 pin
@@ -20,7 +20,7 @@ Syntax:
 
 - `exit` Exit PWM mode (reinit PWM1 pin to safe mode/in)
 
-###PWM examples:
+### PWM examples:
 
 ```
 > pwm frequency 12 duty-cycle 33
