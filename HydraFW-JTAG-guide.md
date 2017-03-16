@@ -1,4 +1,4 @@
-#HydraFW Bus JTAG (Joint Test Action Group)
+# HydraFW Bus JTAG (Joint Test Action Group)
 
 ```
 Bus: JTAG
@@ -11,7 +11,7 @@ Maximum Voltage: 5.5volts (5volt safe).
 
 This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show JTAG parameters or `show pins` Show pins used in this mode
 
@@ -38,7 +38,7 @@ GPIO resistor: floating
 Bit order: LSB first
 ```
 
-##Configuration options:
+## Configuration options:
 
 **Hardware Informations:**
 ```
@@ -50,7 +50,7 @@ TDO: PB9
 TRST: PB7
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 
 `r` or `read` Read one packet. (r:1…255 for bulk reads)
 
@@ -96,7 +96,7 @@ Any combination is fine, delimiter is required between each number/command, Exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-###**Protocol interaction example usage JTAG1 to discover JTAG pins:**
+### **Protocol interaction example usage JTAG1 to discover JTAG pins:**
 Connect several test pins on the board to analyze on HydraBus PBx pins, and run : 
 ```
 jtag1> brute idcode 12
@@ -109,7 +109,7 @@ Bruteforce on 12 pins.
 TMS: PB8 TCK: PB9 TDI: PB6 TDO: PB7
 ```
 
-##Additional informations about JTAG
+## Additional informations about JTAG
 
 For more details on JTAG see:
 https://en.wikipedia.org/wiki/Joint_Test_Action_Group
