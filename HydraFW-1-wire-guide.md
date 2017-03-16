@@ -1,4 +1,4 @@
-#HydraFW Bus 1-wire
+# HydraFW Bus 1-wire
 
 ```
 Bus: 1-wire
@@ -11,7 +11,7 @@ Maximum voltage: 5.5volts (5volt safe)
 
 This guide is updated towards Development firmware
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show 1-wire parameters or `show pins` Show pins used in this mode
 
@@ -31,7 +31,7 @@ Note default value:
     Bit order: LSB first
 ```
 
-###Configuration options:
+### Configuration options:
 
 **Hardware Informations:**
 ```
@@ -39,7 +39,7 @@ onewire1> show pins
 PIN: PB11
 ```
 
-###Protocol configuration example:
+### Protocol configuration example:
 
 **Configuration of onewire1 wit internal pullup :**
 ```
@@ -55,7 +55,7 @@ Bit order: LSB first
 onewire1> 
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
@@ -85,7 +85,7 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-###**Protocol interaction example usage onewire1 write/read:**
+### **Protocol interaction example usage onewire1 write/read:**
 ```
 onewire1> scan 
 Discovered devices : 28 FF 10 2E A6 15 01 3B 
@@ -94,7 +94,7 @@ WRITE: 0x33
 28 FF 10 2E A6 15 01 3B                           |  (......; 
 ```
 
-##Additional informations about 1-wire
+## Additional informations about 1-wire
 
 For more information about the 1-wire protocol, see : 
 https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796
