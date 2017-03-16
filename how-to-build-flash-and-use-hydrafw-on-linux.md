@@ -1,10 +1,10 @@
-##How to build, flash and use hydrafw on Linux (Debian/Ubuntu):
+## How to build, flash and use hydrafw on Linux (Debian/Ubuntu):
 
 * Official compiler for hydrafw [v0.8beta release](https://github.com/hydrabus/hydrafw/tree/v0.8-beta) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
 * This new version versus GCC ARM 4.7 2013 q3 improve lot of stuff (mainly it generate better/more compact code and GDB debugger support python ...)
 * WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
 
-###Prerequisites for Linux:
+### Prerequisites for Linux:
 
     cd ~
     sudo apt-get install git dfu-util python putty
@@ -34,13 +34,13 @@ export https_proxy=https://proxy.myproxy.com
 sudo -E python get-pip.py
 ```
 
-###Build hydrafw on Linux:
+### Build hydrafw on Linux:
 
     cd ~/hydrafw
     make clean
     make
 
-####In case of error during build like:
+#### In case of error during build like:
 ```
 Traceback (most recent call last):
   File "../scripts/hydrafw-version.py", line 14, in <module>
@@ -54,10 +54,10 @@ sudo python -m pip install GitPython --upgrade
 ```
 Then relaunch the [build](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux#build-hydrafw-on-linux)
 
-###Flash and use hydrafw on Linux:
+### Flash and use hydrafw on Linux:
 See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux)
 
-###Alternative simplified way to Build & Flash hydrafw on Linux Debian (thanks to Mashu):
+### Alternative simplified way to Build & Flash hydrafw on Linux Debian (thanks to Mashu):
     sudo su
     apt-get install python-pip python git python-git dfu-util gcc-arm-none-eabi binutils-arm-none-eabi
     pip install intelhex
