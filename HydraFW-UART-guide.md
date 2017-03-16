@@ -1,4 +1,4 @@
-#HydraFW Bus UART (Universal Asynchronous Receiver/Transmitter)
+# HydraFW Bus UART (Universal Asynchronous Receiver/Transmitter)
 
 ```
 Bus: UART, MIDI (universal asynchronous receiver transmitter).
@@ -15,7 +15,7 @@ The PC serial port operates at full RS232 voltage levels
 
 This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show UART parameters or `show pins` Show pins used in this mode
 
@@ -53,7 +53,7 @@ Parity: none
 Stop bits: 1
 ```
 
-##Configuration options:
+## Configuration options:
 
 **Hardware Informations:**
 ```
@@ -66,7 +66,7 @@ TX: PA2
 RX: PA3
 ```
 
-###Protocol configuration example:
+### Protocol configuration example:
 
 **Configuration of UART1 9600bauds 8bits data, 1stop, no parity:**
 ```
@@ -78,7 +78,7 @@ Parity: none
 Stop bits: 1
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
@@ -106,13 +106,13 @@ Any combination is fine, delimiter is required between each number/command, Exam
 
 `%` Delay 1mS. (%:1…1000000 for multiple delays)
 
-###**Protocol interaction example usage UART1 write:**
+### **Protocol interaction example usage UART1 write:**
 ```
 uart1> 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4
 WRITE: 0xFF 0x00 0x01 0x80 0x55 0xAA 0xFF 0x11 0x11 0x11 0x11
 ```
 
-##Bridge mode
+## Bridge mode
 Hydrabus can be used as a USB to UART bridge with the `bridge` command : 
 
     > uart 
@@ -123,7 +123,7 @@ Hydrabus can be used as a USB to UART bridge with the `bridge` command :
     uart1> bridge 
     Interrupt by pressing user button.
 
-##UART baudrate and error
+## UART baudrate and error
 
 Example of baudrates and related error:
 
@@ -148,7 +148,7 @@ Standard baudrate example:
 
 baudrate from 33,600 to 2400 bauds 0% error
 
-##Additional informations about UART
+## Additional informations about UART
 
 For more details on UARTprotocol see:
 http://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter
