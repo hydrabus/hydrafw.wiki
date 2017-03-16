@@ -1,8 +1,8 @@
-#HydraFW binary CAN mode guide
+# HydraFW binary CAN mode guide
 
 This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
 
-##Commands
+## Commands
 Once the SPI mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
 - `0b00000010` Read CAN packet
@@ -13,8 +13,8 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b00001xxx` Write CAN packet
 - `0b01100xxx` Set CAN speed
 
-##Command details
-###Read CAN Packet (`0b00000010`)
+## Command details
+### Read CAN Packet (`0b00000010`)
 Once the command has been issued, Hydrabus will send a status byte (`0x01` if success, `0x00` otherwise). If request is successful, The following data will be sent : 
 ```
 Byte 1           2          3          4          5         6        ...
@@ -25,35 +25,35 @@ Byte 1           2          3          4          5         6        ...
 [length] is the number of data bytes
 [data] is between 0 and 8 bytes long
 
-###Set CAN ID (`0b00000011`)
+### Set CAN ID (`0b00000011`)
 This command must be followed by 4 bytes, representing the identifier further written packets must have. This command always takes 4 bytes and accepts standard and extended IDs.
 
-###Filter commands
+### Filter commands
 By default, Hydrabus does not accept any packets until a filter is set. The filter is based on the packet identifier.
 The following commands will take care of the filter setup.
 
-####Disable filter (`0b00000100`)
+#### Disable filter (`0b00000100`)
 Disables the filter. All packets will be captured by Hydrabus once this command is sent.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-####Enable filter (`0b00000101`)
+#### Enable filter (`0b00000101`)
 Enables the filter. All packets matching the filter will be captured. All other will be discarded
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-####Set filter value (`0b0000011x`)
+#### Set filter value (`0b0000011x`)
 Two slots are available (with `x` either `0` or `1`).
 This command takes 4 bytes representing the identifier to accept.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Write CAN packet (`0b00001xxx`)
+### Write CAN packet (`0b00001xxx`)
 In this mode, the last 3 bits of the command define the number of bytes to write (from 1 to 8) (Command `0b00001000` will send 1 byte). Once this command has been sent, Hydrabus expects the according number of data bytes to be sent.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Set CAN speed (`0b01100xxx`)
+### Set CAN speed (`0b01100xxx`)
 This command sets the CAN device bitrate.
 The three last bits will select the speed (int bits/sec) within the following list : 
 - `0b000` => 2000000
@@ -69,7 +69,7 @@ The default speed is still 500000 b/s.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-##Example script
+## Example script
 The following Python script can be used to query the vehicle speed and current RPM
 
 ```python
