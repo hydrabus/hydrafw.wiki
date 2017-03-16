@@ -100,16 +100,16 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Read MIFARE tag:
     - [ ] Read MIFARE Classic 1K tag data ...
 
-###Hardware Extension/Shield
+### Hardware Extension/Shield
 - [ ] Extension using EEPROM:
   - [ ] Implement support of EEPROM extension detection with same hw & content as Beagle bone defined [here](https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md)
 
-###Development Environment:
+### Development Environment:
 - [ ] Tutorial for [EmBitz](http://www.emblocks.org/web/downloads-main) to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
-###DONE (please test with [HydraFW v0.8](https://github.com/hydrabus/hydrafw/releases/tag/v0.8-beta)):
+### DONE (please test with [HydraFW v0.8](https://github.com/hydrabus/hydrafw/releases/tag/v0.8-beta)):
 - [ ] CAN1 and CAN2 with HydraOBD Shield
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [ ] 1-Wire scan command with multiple devices
