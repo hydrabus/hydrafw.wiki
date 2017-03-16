@@ -1,8 +1,8 @@
-#HydraFW Binary mode guide
+# HydraFW Binary mode guide
 
 This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-10 (May 12, 2016)**
 
-##Binary mode description:
+## Binary mode description:
 
 Like the bus pirate, HydraBus can be used inwith a more compact protocol which allows scripting its usage
 - Syntax is similar to bus pirate (where applicable)
@@ -20,11 +20,11 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
 
 **Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
 
-##Usage
-###Enter binary mode
+## Usage
+### Enter binary mode
 Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string `BBIO1`
 
-###Main mode commands
+### Main mode commands
 - `0b00000000` Reset binary mode. Returns `BBIO1`
 - `0b00000001` [SPI mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) Returns `SPI1`
 - `0b00000010` [I2C mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide) Returns `I2C1`
@@ -36,6 +36,6 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00001001` [PIN mode](https://github.com/bvernoux/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) Returns `PIN1`
 - `0b00001111` Returns to console mode.
 
-##Related information
+## Related information
 Information about the bus pirate binary mode is available here : 
 http://dangerousprototypes.com/2009/10/09/bus-pirate-raw-bitbang-mode/
