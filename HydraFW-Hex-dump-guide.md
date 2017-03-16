@@ -14,8 +14,8 @@ uart1> hd:31
 53 61 6D 70 6C 65 20 48  65 78 64 75 6D 70 0A     |  Sample Hexdump.
 ```
 
-##Convert hexdump data to binary
-It is possible to convert the output from HydraFW to a binary file using the `xxd` utility.
+## Convert hexdump data to binary
+It is possible to convert the output from HydraFW to a binary file using the Linux `xxd` utility.
 Copy the output in a text file, save it then run the following command to convert :
 
 ```
