@@ -1,4 +1,4 @@
-#HydraFW GPIO (General Purpose Input/Output)
+# HydraFW GPIO (General Purpose Input/Output)
 
 ```
 Input type:  0 to 5V
@@ -16,7 +16,7 @@ for multi-voltage interfacing.
 
 This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
 
-##GPIO configuration syntax description:
+## GPIO configuration syntax description:
 
 `Configuration: gpio <PA0-15, PB0-11, PC0-15, PA*> <mode (in/out/open-drain)> [pull (up/down/floating)]`
 
@@ -37,7 +37,7 @@ Syntax:
 
 - `off` Clear GPIO pin (work only for GPIO configured as `out` or `open-drain`)
 
-###GPIO configuration & interaction example:
+### GPIO configuration & interaction example:
 
 **Configuration & interaction on HydraNFC GPIO:**
 ```
