@@ -1,4 +1,4 @@
-#HydraFW Bus 3-wire
+# HydraFW Bus 3-wire
 
 ```
 Bus: 3-wire
@@ -13,7 +13,7 @@ This is a raw 3-wire communication mode (similar to SPI, but with full pin contr
 
 This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show 3-wire parameters or `show pins` Show pins used in this mode
 
@@ -36,7 +36,7 @@ Note default value:
     Bit order: MSB first
 ```
 
-###Configuration options:
+### Configuration options:
 
 **Hardware Informations:**
 ```
@@ -46,7 +46,7 @@ SDI: PB4
 SDO: PB5
 ```
 
-###Protocol configuration example:
+### Protocol configuration example:
 
 **Configuration of threewire1 500KHz:**
 ```
@@ -58,7 +58,7 @@ Device: threewire1
 Frequency : 500000Hz
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
@@ -88,7 +88,7 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-###**Protocol interaction example usage threewire1 write/read:**
+### **Protocol interaction example usage threewire1 write/read:**
 ```
 threewire1> 0x01 0x02 ~ r 0x00:4
 WRITE: 0x01 0x02 0xFF 
@@ -96,7 +96,7 @@ READ: 0xFF
 WRITE: 0x00 0x00 0x00 0x00 
 ```
 
-##Additional informations about 3-wire
+## Additional informations about 3-wire
 
 For more information about its usage, see : 
 http://dangerousprototypes.com/docs/Raw_3-wire
