@@ -1,8 +1,8 @@
-#HydraFW binary SPI mode guide
+# HydraFW binary SPI mode guide
 
 This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-20**
 
-##Commands
+## Commands
 Once the SPI mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
 - `0b00000010` Puts the CS pin low. Returns `0x01`
@@ -24,8 +24,8 @@ Once the SPI mode has been selected, the following commands are available :
 > Since [2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f), the following commands were added : 
 > - `0b0100000x` Configure SPI peripheral
 
-##Command details
-###Write-then-read operation (`0b00000100` - `0b00000101`)
+## Command details
+### Write-then-read operation (`0b00000100` - `0b00000101`)
 This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
 Format : 
 ```
@@ -39,16 +39,16 @@ In normal mode (`0b00000100`), CS is pulled low before sending the data. In no C
 
 More information can be found here : http://dangerousprototypes.com/docs/SPI_(binary)#00000100_-_Write_then_read
 
-###SPI sniffer (`0b00001101` - `0b00001110` - `0b00001111`)
+### SPI sniffer (`0b00001101` - `0b00001110` - `0b00001111`)
 To be done
 
-###Bulk SPI transfer (`0b0001xxxx`)
+### Bulk SPI transfer (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). The same number of bytes will be read and sent back to the user.
 Hydrabus will wait for the defined number of bytes, send a `0x01` (acknowledge) then the read bytes.
 
 > Since [9c9bd6d1f6923133470917bde1e2337d5cbaf45b](https://github.com/bvernoux/hydrafw/commit/9c9bd6d1f6923133470917bde1e2337d5cbaf45b), the ACK byte will be sent before accepting data.
 
-###Set SPI speed (`0b01100xxx`)
+### Set SPI speed (`0b01100xxx`)
 This command sets the SPI device bitrate.
 The three last bits will select the speed (int bits/sec) within the following list : 
 - `0b000` => 320kHz SPI1 / 160kHz SPI2
@@ -62,7 +62,7 @@ The three last bits will select the speed (int bits/sec) within the following li
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-###Configure SPI port (`0b10000xyz`)
+### Configure SPI port (`0b10000xyz`)
 This allows to set the following parameters : 
 - `x` sets the polarity value
 - `y` sets the clock phase
@@ -75,22 +75,22 @@ See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
 This command returns `0x01` if successful, `0x00` in case of error.
 
 
-###Configure SPI peripheral (`0b0100000x`)
+### Configure SPI peripheral (`0b0100000x`)
 This commands allows to select or unselect the SPI slave. (0=unselect, 1=select)
 
-###AVR commands (`0b00000110`)
+### AVR commands (`0b00000110`)
 Hydrabus can be used as an AVR ISP programmer with the help of AVRDude.
 Once this command has been issued, Hydrabus will send a `0x01` then wait for a subcommand.
 
 The following subcommands are available : 
 
-####NULL operation (`0b00000000`)
+#### NULL operation (`0b00000000`)
 Returns `0x01`
 
-####SPI AVR protocol version (`0b00000001`)
+#### SPI AVR protocol version (`0b00000001`)
 Returns `0x01 0x00 0x01` (Protocol version 1)
 
-####AVR read from flash
+#### AVR read from flash
 This command is a wrapper around the ISP "Read from flash" commands.
 After sending this command, Hydrabus will wait for : 
  - 2 bytes representing the address to read 
@@ -99,7 +99,7 @@ After sending this command, Hydrabus will wait for :
 Once these additional bytes were sent, Hydrabus will respond with the read bytes.
 
 
-##Example scripts
+## Example scripts
 1) Example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
 
 2) The following python script can be used to read 4096 bytes from a SPI EEPROM : 
