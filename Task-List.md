@@ -2,8 +2,11 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
-###HydraFW v0.9 Work In Progress:
+
+### HydraFW v0.9 Work In Progress:
 ##### Generic:
+- [ ] Update to latest [ChibiOS](https://github.com/ChibiOS) version with new FatFS 0.12c
+
 ##### HydraBus specific:
 - [ ] New modes:
   - [X] 1-Wire, read and write
@@ -13,8 +16,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [X] Trigger mode for all major protocols (see [a982d6b2bc575f65d741c0e4a767f016577d2431](https://github.com/hydrabus/hydrafw/commit/a982d6b2bc575f65d741c0e4a767f016577d2431))
 - [ ] Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
-
-##### HydraNFC specific:
 
 ###HydraFW TODO/IDEA:
 
