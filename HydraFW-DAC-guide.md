@@ -1,4 +1,4 @@
-#HydraFW DAC (Digital to Analog Converter)
+# HydraFW DAC (Digital to Analog Converter)
 
 ```
 Output: 0 to 3.3V
@@ -7,7 +7,7 @@ Resolution: 12bits
 
 This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
 
-##DAC configuration syntax description:
+## DAC configuration syntax description:
 
 - `Usage: dac <dac1/dac2> <raw (0 to 4095)/volt (0 to 3.3V)/triangle/noise> [exit]`
 - DAC1 is mapped on PA4 pin (used by ULED)
@@ -29,7 +29,7 @@ Syntax:
 
 - `exit` Exit DAC mode (reinit DAC1&2 pins to safe mode/in)
 
-###DAC example:
+### DAC example:
 
 ```
 > dac dac1 raw 1
