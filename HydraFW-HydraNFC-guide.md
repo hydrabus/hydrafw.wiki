@@ -2,7 +2,7 @@
 
 This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
-#Read UID of an [ISO/IEC_14443](http://en.wikipedia.org/wiki/ISO/IEC_14443) Tag (Only Type A, 4 or 7Bytes UID)
+# Read UID of an [ISO/IEC_14443](http://en.wikipedia.org/wiki/ISO/IEC_14443) Tag (Only Type A, 4 or 7Bytes UID)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to read Mifare UID type following commands:
 ```
@@ -16,7 +16,7 @@ You can also define options for `scan` like `continuous` mode and its `period` (
 
 To stop a `scan continuous` just press `UBTN`.
 
-#Read UID and data of a [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag
+# Read UID and data of a [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to read MIFARE Ultralight UID + 64bytes data, type following commands:
 ```
@@ -55,7 +55,7 @@ write file 0:mf-ul-64bytes-data.mfd with success
 ```
 In this example the file **mf-ul-64bytes-data.mfd** is created in root directory of microSD card, the file contains all data read from the tag, it is a full dump compatible/same as [Libnfc Mifare Dump](http://nfc-tools.org/index.php?title=Libnfc:nfc-mfclassic)(but for MIFARE Ultralight) 
 
-#Read UID of an [ISO/IEC 15693](http://en.wikipedia.org/wiki/ISO/IEC_15693) Tag
+# Read UID of an [ISO/IEC 15693](http://en.wikipedia.org/wiki/ISO/IEC_15693) Tag
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to read Vicinity UID type following commands:
 ```
@@ -67,7 +67,7 @@ You can also define options for `scan` like `continuous` mode and its `period` (
 
 To stop a `scan continuous` just press `UBTN`.
 
-#Emul ISO 14443A Tag UID (Alpha version WIP)
+# Emul ISO 14443A Tag UID (Alpha version WIP)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate ISO 14443A tag UID type following commands:
 ```
@@ -103,7 +103,7 @@ ATQA: 0004
  SAK: 20
 ```
 
-#Emul [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag (Alpha version WIP)
+# Emul [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag (Alpha version WIP)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate MIFARE Ultralight tag (previously read using **read-mf-ul mf-ul-64bytes-data.mfd**) type following commands:
 ```
@@ -137,7 +137,7 @@ Done, 0 of 16 pages readed.
 As this feature is alpha and need a rewrite see https://github.com/bvernoux/hydrafw/issues/43, data cannot be read accurately/correctly today(because of timing problem in emulation...) with reader like SCM Micro / SCL3711-NFC&RW.
 It is mainly for POC.
 
-#Emul Mifare Classic Tag UID (Alpha version WIP)
+# Emul Mifare Classic Tag UID (Alpha version WIP)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate Mifare One tag UID type following commands:
 ```
@@ -172,7 +172,7 @@ ATQA: 0004
 ```
 Note: Timing can be adjusted to be compliant as expected **Response after** shall be 1172 cycles.
 
-#Unique NFC sniffer design
+# Unique NFC sniffer design
 
 HydraNFC firmware called HydraFW (requires HydraBus) can sniff ISO14443A PICC and PCD both sides in real-time without any loss (with an ultra optimized synchronization, LUT and asm optimization and of course with the help of TI TRF7970A special raw mode with data sampled @3.39MHz using SPI slave with DMA circular buffer).
 
@@ -193,13 +193,13 @@ So there is room to decode/encode any protocol at up to 1MHz (when NFC is limite
 
 Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to encode anything at 13.56MHz (limited by NFC) and define/create custom NFC encoder/decoder.
 
-#Launch NFC sniffer from console
+# Launch NFC sniffer from console
 * Using console type `nfc sniff` + **Enter** (or pressing & releasing HydraNFC `K3 button` to start the sniffer, sniff ISO14443A)
 * Stop the sniffer by pressing & releasing HydraNFC `K4 button` 
   * All sniffed data are displayed in console
   * If a MicroSD is present, it will automatically save the trace in a txt file when sniffer is stopped (K4 is pressed & released).
 
-#Autonomous/stand-alone sniffer mode
+# Autonomous/stand-alone sniffer mode
 1) The hardware:
 - 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
 - 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
@@ -224,7 +224,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 
    * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
 
-#Sniffer ISO14443A with unique hard real-time infinite trace mode
+# Sniffer ISO14443A with unique hard real-time infinite trace mode
 1) The hardware:
 - 1 PC (Windows or Linux) with up to 3 USB port available (or a USB 2.0 HS Hub).
   - 1 USB port for HydraBus/hydrafw console to configure the sniffer
