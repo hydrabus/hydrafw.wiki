@@ -1,4 +1,4 @@
-#HydraFW Bus I2C (Inter-Integrated Circuit)
+# HydraFW Bus I2C (Inter-Integrated Circuit)
 
 ```
 Bus: I2C (Inter-Integrated Circuit)
@@ -13,7 +13,7 @@ I2C is a common 2-wire bus for low speed interfaces.
 
 This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show I2C parameters or `show pins` Show pins used in this mode
 
@@ -33,7 +33,7 @@ GPIO resistor: pull-up
 Frequency: 100khz (50khz, 400khz, 1mhz)
 ```
 
-###Configuration options:
+### Configuration options:
 
 **Hardware Informations:**
 ```
@@ -42,7 +42,7 @@ SCL: PB6
 SDA: PB7
 ```
 
-###Protocol configuration example:
+### Protocol configuration example:
 
 **Configuration of I2C1 400KHz(using internal MCU pull up):**
 ```
@@ -55,7 +55,7 @@ GPIO resistor: pull-up
 Frequency: 400khz (50khz, 100khz, 1mhz)
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 
 `start` or `[` Send I2C Start or Re-Start condition.
 
@@ -89,7 +89,7 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-###**Protocol interaction example usage I2C1 write/read:**
+### **Protocol interaction example usage I2C1 write/read:**
 ```
 i2c1> [ 0x01 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4 [ 0x00 r:4 ]
 I2C START
@@ -103,7 +103,7 @@ READ: 0x00 NACK
 I2C STOP
 ```
 
-##Additional informations about I2C
+## Additional informations about I2C
 
 ACK/NACK management is same as BusPirate I2C see chapter ACK/NACK management:
 http://dangerousprototypes.com/docs/I2C
