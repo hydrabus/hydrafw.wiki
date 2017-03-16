@@ -1,4 +1,4 @@
-#HydraFW NAND Flash
+# HydraFW NAND Flash
 
 ```
 Bus: 8x NAND flash
@@ -8,13 +8,13 @@ Output types: 3.3volt normal
 
 This guide is updated towards Development firmware
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show flash parameters or `show pins` Show pins used in this mode
 
 - `exit` to exit flash mode
 
-###Configuration options:
+### Configuration options:
 
 **Hardware Informations:**
 Data connections (D0-D7) are mapped to PC0-PC7 on Hydrabus
@@ -28,18 +28,18 @@ AL: PB2
 CL: PB3
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 
 `id` Displays the result of a *Read ID* command on the NAND flash
 
-###**Protocol interaction example**
+### **Protocol interaction example**
 ```
 nandflash> id
 IDCode : AD 73 AD 73 AD 
 Status register : E0
 ```
 
-##Wiring example
+## Wiring example
 
 
 | NAND PIN | Hydrabus PIN | Signal              |
@@ -64,6 +64,6 @@ Status register : E0
 | 13       | GND          | Vss                 |
 | 36       | GND          | Vss                 |
 
-##Additional informations about NAND Flash
+## Additional informations about NAND Flash
 
 This mode is meant to be used using [binary NAND mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-mode-guide)
