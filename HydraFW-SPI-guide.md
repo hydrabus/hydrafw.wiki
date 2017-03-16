@@ -1,4 +1,4 @@
-#HydraFW Bus SPI (Serial Peripheral Interface)
+# HydraFW Bus SPI (Serial Peripheral Interface)
 
 ```
 Connections: four pins (MOSI/MISO/CLOCK/CS) and ground(GND).
@@ -16,7 +16,7 @@ for multi-voltage interfacing.
 
 This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show SPI parameters or `show pins` Show pins used in this mode
 
@@ -63,7 +63,7 @@ Phase: 0
 Bit order: MSB first
 ```
 
-###Configuration options:
+### Configuration options:
 
 **Hardware Informations:**
 ```
@@ -80,7 +80,7 @@ MISO: PC2
 MOSI: PC3
 ```
 
-###Protocol configuration example:
+### Protocol configuration example:
 
 **Configuration of SPI1 650KHz(using internal MCU pull down):**
 ```
@@ -104,7 +104,7 @@ Phase: 0
 Bit order: MSB first
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 
 `cs on` or `[` Chip select(CS) enable/active (low=state 0/GND).
 
@@ -138,7 +138,7 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-###**Protocol interaction example usage SPI1 write/read:**
+### **Protocol interaction example usage SPI1 write/read:**
 ```
 spi1> [ 0xFF r ] [ 0 r ] [ 1 r ] [ 0x80 r ] [ 0x55 r 0xAA r 0xFF r 0x11:4 r:4 ]
 /CS ENABLED
@@ -169,7 +169,7 @@ READ: 0x00 0x00 0x00 0x00
 /CS DISABLED
 ```
 
-##Additional informations about SPI
+## Additional informations about SPI
 
 For more details on SPI protocol see:
 http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus
