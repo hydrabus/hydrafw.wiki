@@ -1,4 +1,4 @@
-#HydraFW Bus CAN (Controller Area Network)
+# HydraFW Bus CAN (Controller Area Network)
 
 ```
 Bus: CAN
@@ -11,7 +11,7 @@ Maximum Voltage: 5.5volts (5volt safe).
 
 This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 - `show` Show CAN parameters or `show pins` Show pins used in this mode
 
@@ -38,7 +38,7 @@ Device: CAN2
 Speed: 500000 bps
 ```
 
-##Configuration options:
+## Configuration options:
 
 **Hardware Informations:**
 ```
@@ -51,7 +51,7 @@ TX: PB13
 RX: PB12
 ```
 
-##Protocol interaction syntax description:
+## Protocol interaction syntax description:
 For writing, all data is split by 8 bytes (max frame data size). 
 for example, writing ten bytes will resuilt in sending a frame with the first eight bytes and a second with the last two bytes.
 
@@ -81,12 +81,12 @@ Any combination is fine, delimiter is required between each number/command, Exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-###**Protocol interaction example usage CAN1 write:**
+### **Protocol interaction example usage CAN1 write:**
 ```
 TBD
 ```
 
-##Additional informations about CAN bus
+## Additional informations about CAN bus
 
 To be used with a real CAN bus, a CAN transceiver mus be used. See HydraOBD shield : 
 https://github.com/smillier/HydraOBD
