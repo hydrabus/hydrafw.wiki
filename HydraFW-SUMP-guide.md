@@ -1,4 +1,4 @@
-#HydraFW SUMP support
+# HydraFW SUMP support
 
 ```
 Logic Analyzer
@@ -11,11 +11,11 @@ One trigger stage on any channel
 
 This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
 
-##Protocol configuration syntax description:
+## Protocol configuration syntax description:
 
 Since this is a binary-only mode, no configuration can be made in the console.
 
-##Usage example OLS client
+## Usage example OLS client
 - Download [OLS client](http://ols.lxtreme.nl/#download) and copy [ols.profile-hydrabus.cfg](https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg) in the `plugins/` directory.
 - Using `screen`, connect to HydraFW console and enter SUMP mode : 
     ```
@@ -30,7 +30,7 @@ Since this is a binary-only mode, no configuration can be made in the console.
 
 To return to the command line (exit SUMP), just press UBTN
 
-##Usage example sigrok / Pulseview
+## Usage example sigrok / Pulseview
 - Download [sigrok-cli or PulseView](http://sigrok.org/wiki/Downloads)
 - Using `screen`, connect to HydraFW console and enter SUMP mode : 
     ```
@@ -46,7 +46,7 @@ To return to the command line (exit SUMP), just press UBTN
 
 To return to the command line (exit SUMP), just press UBTN
 
-##Additional information
+## Additional information
 
 For information about the SUMP protocol : 
 http://www.sump.org/projects/analyzer/protocol/
