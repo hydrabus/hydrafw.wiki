@@ -1,10 +1,10 @@
-##How to build, flash and use hydrafw on Windows:
+## How to build, flash and use hydrafw on Windows:
 
 * Official compiler for hydrafw [v0.8beta release](https://github.com/hydrabus/hydrafw/tree/v0.8-beta) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
 * This new version versus GCC ARM 4.7 2013 q3 improve lot of stuff (mainly it generate better/more compact code and GDB debugger support python ...)
 * WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
 
-###Prerequisites for Windows (install git, python and clone hydrafw):
+### Prerequisites for Windows (install git, python and clone hydrafw):
 * Install git from http://msysgit.github.io
 * Install Python 2.7.x see https://www.python.org/downloads/windows
     *  Default Install: `C:\Python27\`
@@ -30,12 +30,12 @@ set http_proxy=http://proxy.myproxy.com
 set https_proxy=https://proxy.myproxy.com
 ```
 
-###To build hydrafw firmware (with mingw):
+### To build hydrafw firmware (with mingw):
 
 MinGW (http://www.mingw.org) is required.
 The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_9_2015q3.
 
-####Prerequisites for Windows (install gcc arm, mingw):
+#### Prerequisites for Windows (install gcc arm, mingw):
 * Install GCC toolchain GNU_ARM_4_9_2015q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update
     *  At end of Installation `Install wizard Complete` choose only `Add path to environment variable`
 * Install MinGW from http://sourceforge.net/projects/mingw/files/latest/download?source=files
@@ -43,14 +43,14 @@ The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_9_2015q3
     * During MinGW install choose `msys-base` (it includes minimal tools and make 3.81)
     * Launch msys shell from Default Install: `C:\MinGW\msys\1.0\msys.bat`
 
-####Build the firmware
+#### Build the firmware
 ```
     cd in root directory(which contains directories common, fatfs, hydrabus, hydranfc ...)
     make clean
     make
 ```
 
-####In case of error during the step "Build the firmware"
+#### In case of error during the step "Build the firmware"
 1) With error:
 ```
 Traceback (most recent call last):
@@ -65,5 +65,5 @@ python -m pip install GitPython --upgrade
 ```
 3) Then execute again the step ["Build the firmware"](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows#build-the-firmware)
 
-###Flash and use hydrafw on Windows with USB DFU:
+### Flash and use hydrafw on Windows with USB DFU:
 See the wiki https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows
