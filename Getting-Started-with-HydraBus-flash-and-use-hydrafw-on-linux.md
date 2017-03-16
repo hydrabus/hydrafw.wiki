@@ -1,8 +1,8 @@
-##Flash and use hydrafw on Linux
+## Flash and use hydrafw on Linux
 
-###Prerequisites for Linux:
+### Prerequisites for Linux:
 
-####Download, build & install dfu-util:
+#### Download, build & install dfu-util:
 ```
 cd ~
 rm -rf ~/dfu-util
@@ -12,7 +12,7 @@ cd ~/dfu-util
 ./configure
 sudo make install
 ```
-####Download and extract hydrafw build release:
+#### Download and extract hydrafw build release:
 ```
 export hydrafw_build_name=build_HydraFW_v0.8-beta-0-ga2aab9d_HydraBus_HydraNFC
 export hydrafw_build_name_ext="$hydrafw_build_name".zip
@@ -30,26 +30,26 @@ wget https://raw.githubusercontent.com/bvernoux/hydrafw/master/09-hydrabus.rules
 
 Alternative way is to build yourself hydrafw see https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux
 
-###Flash hydrafw on Linux:
+### Flash hydrafw on Linux:
 
 Before to execute those steps you shall [Build the firmware](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux) or [Download and extract hydrafw build release](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux#download-and-extract-hydrafw-build-release).
 
-####1) PowerOff HydraBus board (disconnect all USB)
-####2) Keep pressing UBTN button at PowerON/RESET in order to enter USB DFU (you do not need any jumper wire)
+#### 1) PowerOff HydraBus board (disconnect all USB)
+#### 2) Keep pressing UBTN button at PowerON/RESET in order to enter USB DFU (you do not need any jumper wire)
 > Note: You can also do that step with an HydraNFC connected on Top (or any other official shield)
 
 > If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter(it works on any revision of HydraBus Board).
 
 > **For very old HydraBus Board v1.0 Rev1 with HydraFW < v0.5 (those boards are not sold anymore since years) do this step**
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
-> ####2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
+> #### 2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
 
-####3) Connect MicroUsb cable from PC to HydraBus USB1 board
+#### 3) Connect MicroUsb cable from PC to HydraBus USB1 board
 > Note: USB DFU is working only on HydraBus USB1 (USB2 cannot be used for that)
 
 If Linux have problem to detect the device use an **External** USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer.
 
-####4) Check Linux detect HydraBus in DFU mode, execute command:**
+#### 4) Check Linux detect HydraBus in DFU mode, execute command:**
 ```
 sudo dfu-util -l
 ```
@@ -69,7 +69,7 @@ Found DFU: [0483:df11] ver=2200, devnum=4, cfg=1, intf=0, alt=1, name="@Option B
 Found DFU: [0483:df11] ver=2200, devnum=4, cfg=1, intf=0, alt=0, name="@Internal Flash  /0x08000000/04*016Kg,01*064Kg,07*128Kg", serial="385636783233"
 ```
 
-####5) Flash hydrafw, execute command:
+#### 5) Flash hydrafw, execute command:
 ```
 cd ~/hydrafw
 sudo dfu-util -i 0 -a 0 -d 0483:df11 -D ./build/hydrafw.dfu
@@ -105,26 +105,26 @@ Download done.
 done parsing DfuSe file
 ```
 
-####6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
-####7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
+#### 6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
+#### 7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
 
 _Note: If you have error to update the firmware with `dfu-util`, change USB port or try with an **External** USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry `dfu-util` line._
 
-##Using HydraBus hydrafw
+## Using HydraBus hydrafw
 Do not forget to add hydrabus rules to your linux distribution (shall be done only one time) in order to use /dev/ttyACM0 without needs to be root
 ```
 sudo cp 09-hydrabus.rules /etc/udev/rules.d/09-hydrabus.rules
 sudo udevadm trigger
 ```
 
-###Using HydraBus with Putty Terminal on Ubuntu/Xubuntu...
+### Using HydraBus with Putty Terminal on Ubuntu/Xubuntu...
 ```
 sudo apt-get install putty
 putty /dev/ttyACM0
 ```
 Note: On some systems putty does not work fine so choose screen ...
 
-###Using HydraBus, alternative method using screen for Ubuntu/Debian...
+### Using HydraBus, alternative method using screen for Ubuntu/Debian...
 ```
 sudo apt-get install screen
 screen /dev/ttyACM0
