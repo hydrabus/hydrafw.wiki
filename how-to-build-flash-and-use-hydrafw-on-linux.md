@@ -67,3 +67,12 @@ See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](http
     git submodule update
     make
     dfu-util -d 0483:df11 -a 0 -D build/hydrafw.dfu
+
+# LTO errors
+There is a bug (https://gcc.gnu.org/bugzilla/show_bug.cgi?id=69866) that prevents ChibiOS to be compiled with ARM GCC in versions 5.x and 6.x. If the build fails with a message like :
+
+```
+lto1: internal compiler error: in add_symbol_to_partition_1, at lto/lto-partition.c:xxx
+```
+
+Please downgrade your ARM GCC package to a 4.x version
