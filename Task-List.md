@@ -5,7 +5,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ### HydraFW v0.9 Work In Progress:
 ##### Generic:
-- [ ] Update to latest [ChibiOS](https://github.com/ChibiOS) version with new FatFS 0.12c
+- [x] Update to latest [ChibiOS](https://github.com/ChibiOS) version with new FatFS 0.12c
 
 ##### HydraBus specific:
 - [ ] New modes:
