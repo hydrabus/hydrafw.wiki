@@ -8,35 +8,35 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [x] Update to latest [ChibiOS](https://github.com/ChibiOS) version with new FatFS 0.12c
 
 ##### HydraBus specific:
-- [ ] New modes:
+- New modes:
   - [X] 1-Wire, read and write
   - [X] [BBIO_1WIRE](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
   - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/hydrabus/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
   - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
   - [X] Trigger mode for all major protocols (see [a982d6b2bc575f65d741c0e4a767f016577d2431](https://github.com/hydrabus/hydrafw/commit/a982d6b2bc575f65d741c0e4a767f016577d2431))
-- [ ] Enhancements:
+- Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
 
 ### HydraFW TODO/IDEA:
 
 ##### Generic:
 
-- [ ] Add new utilities:
+- Add new utilities:
   - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => Already supported by [Binary SPI mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
   - [ ] Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
 
-- [ ] Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/hydrabus/hydrafw/wiki#hydrabus-usb-vidpid):
+- Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/hydrabus/hydrafw/wiki#hydrabus-usb-vidpid):
   - [ ] USB DFU boot like implemented in actual firmware by keeping UBTN pressed during power ON.
   - [ ] Read a configuration file from SDcard(if present) and boot a custom firmware from SDcard(execution in SRAM).
   - [ ] other idea TBD.
 
-- [ ] Protection/Debug features(for developer):
+- Protection/Debug features(for developer):
   - [ ] Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
   - [ ] Implement advanced stack overflow/underflow protection using M4F MPU
 
 To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.com/ChibiOS/ChibiOS) USB CDC driver performances.
-- [ ] Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
+- Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement for USB1, USB Composite with:
     - [ ] USB CDC(for terminal)
     - [ ] Raw Bulk IN/OUT(used for binary mode)
@@ -52,7 +52,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
 ##### HydraBus specific:
-- [ ] I2C binary mode
+- I2C binary mode
   - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
 - [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
