@@ -66,6 +66,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Number of bits (any number)
 - [ ] Waveform generator
 - [ ] Measure time between two pin states using hardware timer
+- [ ] LIN mode
 - [ ] New modes:
   - [ ] Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - [ ] 1 or 3 Wire with mode sniffer, read and write (depending on feedback)
