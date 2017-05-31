@@ -1,3 +1,10 @@
+Video related to HydraBus / HydraNFC:
+* [HydraBus Assembly Video](https://www.youtube.com/watch?v=9lFEPG8EG6w)
+  * See also https://lab401.com/development/15-hydrabus.html
+* [HydraNFC Getting Started Video](https://www.youtube.com/watch?v=-bYXXqPaB4s)
+* [HydraBus / HydraNFC unboxing & Assembly Video](https://www.youtube.com/watch?v=D-alGCsmqPU)
+  * See also https://lab401.com/development/16-hydrabus.html
+
 If you have just received your [HydraBus (v1.0 Rev1_2+)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2plus), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
 
 **Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus (you shall push it strongly to be fully connected).**
