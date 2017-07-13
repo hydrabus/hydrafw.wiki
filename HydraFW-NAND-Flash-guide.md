@@ -8,6 +8,8 @@ Output types: 3.3volt normal
 
 This guide is updated towards Development firmware
 
+For hardware shield supported see https://github.com/Baldanos/HydraFlash
+
 ## Protocol configuration syntax description:
 
 - `show` Show flash parameters or `show pins` Show pins used in this mode
