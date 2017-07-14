@@ -99,7 +99,10 @@ Once these additional bytes were sent, Hydrabus will respond with the read bytes
 
 
 ## Example scripts
-1) [AVRDude](http://www.nongnu.org/avrdude) ISP programming for Arduino/AVR MCU
+1) Example [AVRDude](http://www.nongnu.org/avrdude) ISP programming for Arduino/AVR MCU
+
+`avrdude -c buspirate -P <hydrabus comm port> -p <chipname>  ...`
+
 See http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming for more details as this mode if fully compatible with Bus Pirate AVR Programming and tested with success with ATMEGA328P/Nano board
 
 2) Example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
