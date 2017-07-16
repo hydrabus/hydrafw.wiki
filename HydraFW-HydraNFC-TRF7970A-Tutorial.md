@@ -14,7 +14,7 @@ This step is mandatory to communicate with TRF7970A and later read Tag.
 
 See also Python script (requires firmware v0.7-beta-20 or more) example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
 
-###Configure NFC/TRF7970A in SPI mode with Chip Select
+### Configure NFC/TRF7970A in SPI mode with Chip Select
  * TRF7970A IO0 / HydraBus PA3 (To set to "0" for SPI) 
  * TRF7970A IO1 / HydraBus PA2 (To set to "1" for SPI)
  * TRF7970A IO0 / HydraBus PC0 (To set to "1" for SPI)
@@ -41,7 +41,7 @@ PC0     1
 PC1     1
 ```
 
-###Configure HydraBus SPI2 to communicate with TRF7970A
+### Configure HydraBus SPI2 to communicate with TRF7970A
 ```
 spi device 2 frequency 1.31m polarity 0 phase 1
 ```
