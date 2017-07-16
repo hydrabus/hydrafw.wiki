@@ -85,7 +85,7 @@ First move an ISO15693/Vicinity Tag on the TRF7970A Antenna then do following st
 1. Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
 1. Read RSSI levels and oscillator status(0x0F/0x4F) `[ 0x4F r ]`
 
-###**All commands:**
+### **All commands:**
 **Initialize chipset in ISO15693**
 ```
 [ 0x83 ] % [ 0x09 0x31 ] [ 0x49 r ]
@@ -199,7 +199,7 @@ First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do followi
 1. Reset FIFO(0x0F/0x8F) `[ 0x8F ]`
 1. Read RSSI levels and oscillator status(0x0F/0x4F) `[ 0x4F r ]`
 
-###**All commands:**
+### **All commands:**
 **Initialize the chipset in ISO14443A (Mifare One)**
 ```
 [ 0x83 ] % [ 0x09 0x31 ] [ 0x49 r ]
