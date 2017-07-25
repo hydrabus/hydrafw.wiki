@@ -225,7 +225,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
    * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
 
 # Sniffer ISO14443A with unique hard real-time infinite trace mode
-1) The hardware:
+## 1) Hardware required
 - 1 PC (Windows or Linux) with up to 3 USB port available (or a USB 2.0 HS Hub).
   - 1 USB port for HydraBus/hydrafw console to configure the sniffer
   - 1 USB port shall be USB 2.0 HighSpeed for the FTDI interface C232HM-DDHSL-0
@@ -244,7 +244,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 
   <img src="https://hydrabus.com/wp-content/uploads/2016/10/HydraBus_HydraNFC_FTDI_C232HM_DDHSL-0_lowres.jpg" width="520" height="292" />
 
-2) The PC software:
+## 2) PC software required
 - [libnfc tools](http://nfc-tools.org/index.php?title=Libnfc) (working with the NFC reader mainly to generate some traffic read tag ...)
   - Can be also done with any NFC reader like android phone with application to read tags ...
 - [Putty](http://www.putty.org) or other VT100 serial(USB CDC) terminal to configure the sniffer
@@ -252,4 +252,18 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 
   <img src="http://hydrabus.com/hydratool/hydratool_v0_2_sniff_mifare_classic.png" width="467" height="370" />
 
-See setup and results obtained here using an old version of hydratool [13Oct2016_live_sniff_mf_classic.md](https://gist.github.com/bvernoux/8e4bd4a8485a9d8bc9b1883fcc4f2913)
+## 3) Setup Hardware & PC Software
+### 3-1) Check you have latest HydraBus firmware flashed (or at least HydraFW v0.8 Beta)
+* Check the HydraBus+HydraNFC work fine by reading a tag for example and sniffing an exchange to be sure all work fine.
+* Connect to HydraBus USB (not the FTDI USB) and use command like nfc sniff bin frame-time
+  * You can also use hydratool and click on the Terminal icon (which display help saying 2nd Terminal) and select the HydraBus COM port and Apply then enter the command nfc sniff bin frame-time
+  * Now the HydraBus is in HydraNFC sniffer mode and any NFC Type A activity is capture in real-time and transmitted over FTDI UART to USB @8.4Mbauds
+
+### 3-2) Configure the serial port in [hydratool](https://github.com/hydrabus/hydratool) 
+* In main Window called "HydraNFC real-time sniffer" press settings icon to configure the COM port linked to the FTDI interface C232HM-DDHSL-0 connected to your PC
+* Set BaudRate to FTDI 8.4M and click on Apply
+
+### 3-3) Use the sniffer with HydraBus/HydraNFC
+* If you present an active NFC Type A reader (with Tag if you want to sniff both way) on HydraNFC Antenna you shall see some decoded data displayed in "HydraNFC real-time sniffer" main window
+
+* See setup and results obtained here using an old version of hydratool [13Oct2016_live_sniff_mf_classic.md](https://gist.github.com/bvernoux/8e4bd4a8485a9d8bc9b1883fcc4f2913)
