@@ -248,9 +248,8 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 - [libnfc tools](http://nfc-tools.org/index.php?title=Libnfc) (working with the NFC reader mainly to generate some traffic read tag ...)
   - Can be also done with any NFC reader like android phone with application to read tags ...
 - [Putty](http://www.putty.org) or other VT100 serial(USB CDC) terminal to configure the sniffer
-- hydratool v0.2 or more (it is for internal use today, contact me by email info@hydrabus.com for this beta version) to retrieve and decode the sniffed data from HydraBus/HydraNFC(@8.4Megabauds 8N1) in real-time.
+- [hydratool](https://github.com/hydrabus/hydratool) to retrieve and decode the sniffed data from HydraBus/HydraNFC(@8.4Megabauds 8N1) in real-time.
 
   <img src="http://hydrabus.com/hydratool/hydratool_v0_2_sniff_mifare_classic.png" width="467" height="370" />
 
-See setup and results obtained here [13Oct2016_live_sniff_mf_classic.md](https://gist.github.com/bvernoux/8e4bd4a8485a9d8bc9b1883fcc4f2913)
-
+See setup and results obtained here using an old version of hydratool [13Oct2016_live_sniff_mf_classic.md](https://gist.github.com/bvernoux/8e4bd4a8485a9d8bc9b1883fcc4f2913)
