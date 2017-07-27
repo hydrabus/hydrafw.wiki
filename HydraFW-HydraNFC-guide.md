@@ -253,15 +253,16 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
   <img src="http://hydrabus.com/hydratool/hydratool_v0_2_sniff_mifare_classic.png" width="467" height="370" />
 
 ## 3) Setup Hardware & PC Software
-### 3-1) Check you have latest HydraBus firmware flashed (or at least HydraFW v0.8 Beta)
+### 3-1) Check you have [latest HydraBus firmware flashed](https://github.com/hydrabus/hydrafw/releases) (or at least HydraFW v0.8 Beta)
 * Check the HydraBus+HydraNFC work fine by reading a tag for example and sniffing an exchange to be sure all work fine.
-* Connect to HydraBus USB (not the FTDI USB) and use command like nfc sniff bin frame-time
-  * You can also use hydratool and click on the Terminal icon (which display help saying 2nd Terminal) and select the HydraBus COM port and Apply then enter the command nfc sniff bin frame-time
-  * Now the HydraBus is in HydraNFC sniffer mode and any NFC Type A activity is capture in real-time and transmitted over FTDI UART to USB @8.4Mbauds
+* Connect to HydraBus USB (not the FTDI USB) and use command like `nfc sniff bin frame-time`
+  * You can also use hydratool and click on the Terminal icon(toolTip display 2nd Terminal) and select the HydraBus COM port and **Apply** then enter the command `nfc sniff bin frame-time`
+  * Now the HydraBus is in HydraNFC sniffer mode and any NFC Type A activity is captured in real-time and transmitted over FTDI UART to USB @8.4Mbauds
 
 ### 3-2) Configure the serial port in [hydratool](https://github.com/hydrabus/hydratool) 
 * In main Window called "HydraNFC real-time sniffer" press settings icon to configure the COM port linked to the FTDI interface C232HM-DDHSL-0 connected to your PC
-* Set BaudRate to FTDI 8.4M and click on Apply
+  * Under `Select Serial Port` when you click on **Combo Box** you shall see available COM port else click on Refresh button to refresh them
+* Set `BaudRate` **Combo Box** to **FTDI 8.4M** and click on **Apply**
 
 ### 3-3) Use the sniffer with HydraBus/HydraNFC
 * If you present an active NFC Type A reader (with Tag if you want to sniff both way) on HydraNFC Antenna you shall see some decoded data displayed in "HydraNFC real-time sniffer" main window
