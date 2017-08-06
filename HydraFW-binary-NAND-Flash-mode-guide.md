@@ -1,4 +1,4 @@
-# HydraFW binary NAND mode guide
+# HydraFW binary NAND Flash mode guide
 
 This guide is updated towards development firmware
 
