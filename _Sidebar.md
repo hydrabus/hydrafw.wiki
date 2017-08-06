@@ -39,7 +39,7 @@
     * [Binary raw-wire guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-raw-wire-mode-guide)
     * [Binary UART guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-UART-mode-guide)
     * [Binary CAN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide)
-    * [Binary NAND guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-mode-guide)
+    * [Binary NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide)
   * [NFC/HydraNFC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide)
     * [Read UID of an ISO/IEC_14443 Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-of-an-isoiec_14443-tag-only-type-a-limited-to-4bytes-uid)
     * [Read UID and data of a MIFARE Ultralight Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-and-data-of-a-mifare-ultralight-tag)
