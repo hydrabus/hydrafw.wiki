@@ -68,4 +68,4 @@ Status register : E0
 
 ## Additional informations about NAND Flash
 
-This mode is meant to be used using [binary NAND mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-mode-guide)
+This mode is meant to be used using [binary NAND mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide)
