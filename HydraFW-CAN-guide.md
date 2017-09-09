@@ -24,6 +24,14 @@ For hardware shield supported see https://github.com/smillier/HydraLINCAN
 
 - `id` with value specifies the frame identifier to be set
 
+- `ts1` with value specifies the Time sequence 1 value
+
+- `ts2` with value specifies the Time sequence 2 value
+
+- `sjw` with value specifies the resynchronization jump width value
+
+- `slcan` switch to LAWICEL/SLCAN mode
+
 - `exit` to exit CAN mode
 
 ```
@@ -42,6 +50,14 @@ Speed: 500000 bps
 
 ## Configuration options:
 
+### Timing requirements
+
+CAN bus operation depend on timing parameters which determine the accuracy of the bus sampling, but also when the node (Hydrabus) must send the ACK bit. Wrong settings in the timing parameters can lead to a bus malfunction and perturbate all other nodes on the bus.
+
+To mitigate the impact on the bus, the CAN mode initially starts in *silent mode*, which allows to read frames but does not send ACK bit. As soon as the first frame must be sent, the controller is set to *normal mode* for the rest of the session.
+
+To get more information about CAN bus timings, please see https://vector.com/portal/medien/cmc/application_notes/AN-AND-1-106_Basic_CAN_Bit_Timing.pdf
+
 **Hardware Informations:**
 ```
 can1> show pins 
@@ -55,7 +71,7 @@ RX: PB12
 
 ## Protocol interaction syntax description:
 For writing, all data is split by 8 bytes (max frame data size). 
-for example, writing ten bytes will resuilt in sending a frame with the first eight bytes and a second with the last two bytes.
+for example, writing ten bytes will result in sending a frame with the first eight bytes and a second with the last two bytes.
 
 `r` or `read` Read one packet. (r:1…255 for bulk reads)
 
@@ -77,11 +93,27 @@ Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same va
 Use a space to separate numbers/commands.
 Any combination is fine, delimiter is required between each number/command, Example: `0x1 0xff 0 10 0b11 077`
 
-`&` Delay 1uS. (&:1…1000000 for multiple delays)
-
-`%` Delay 1mS. (%:1…1000000 for multiple delays)
-
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
+
+#### SLCAN 
+
+Since [da84d5085a6307558bb004a9232f140f6e7b05a7](https://github.com/hydrabus/hydrafw/commit/da84d5085a6307558bb004a9232f140f6e7b05a7), it is also possible to write packets using the LAWICEL/SLCAN format : 
+
+`txxxyzz...` Send a standard CAN frame using `xxx` as ID, `y` as data length and `zz` as data
+
+`Txxxxxxxxyzz...` Send a standard CAN frame using `xxx` as extended ID, `y` as data length and `zz` as data
+
+`rxxxyzz...` Send a RTR CAN frame using `xxx` as ID, `y` as data length and `zz` as data
+
+`Rxxxxxxxxyzz...` Send a RTR CAN frame using `xxx` as extended ID, `y` as data length and `zz` as data
+
+Example : 
+
+`t1230` Sends a standard CAN frame with `0x123` as ID and no data length
+
+`T12345678411223344` Sends a standard CAN frame with extended ID of `0x12345678`, with 4 bytes of data of value `0x11223344`
+
+If the value cannot be interpreted as a valid LAWICEL command, the data will be sent as an ASCII string in CAN frames
 
 ### **Protocol interaction example usage CAN1 write:**
 ```
