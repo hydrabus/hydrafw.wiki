@@ -16,7 +16,7 @@ This guide is updated towards firmware [release HydraFW v0.6 Beta](https://githu
 Since this is a binary-only mode, no configuration can be made in the console.
 
 ## Usage example OLS client
-- Download [OLS client](http://ols.lxtreme.nl/#download) and copy [ols.profile-hydrabus.cfg](https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg) in the `plugins/` directory.
+- Download [OLS client](https://lxtreme.nl/projects/ols/) and copy [ols.profile-hydrabus.cfg](https://github.com/bvernoux/hydrafw/blob/master/ols.profile-hydrabus.cfg) in the `plugins/` directory.
 - Using `screen`, connect to HydraFW console and enter SUMP mode : 
     ```
     > sump 
