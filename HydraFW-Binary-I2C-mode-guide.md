@@ -78,7 +78,7 @@ See https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide for explanation.
 This commands returns `0x01` if successful, `0x00` in case of error.
 
 ## Example script
-The following python script can be used to read 4096 bytes from an I2C EEPROM : 
+The following python script can be used to read 4096 bytes from a 24AA I2C EEPROM : 
 ```python
 import hexdump
 import serial
@@ -102,14 +102,14 @@ if "I2C1" not in ser.read(4):
 
 # Reading information
 while (addr < 4096*size):
-#Write-then-read. 4 bytes to write, 4096 bytes to read 
-ser.write('\x08\x00\x04\x10\x00')
-#Read command(\x03) and starting address (\x00\x00\x00)
-ser.write('\x03\x00\x00\x00')
-#Hydrabus will send \x01 in case of success...
-ser.read(1)
-#...followed by 4096 read bytes
-buff += ser.read(4096)
+    #Write-then-read. 4 bytes to write, 4096 bytes to read 
+    ser.write('\x08\x00\x04\x10\x00')
+    #Read command(\x03) and starting address (\x00\x00\x00)
+    ser.write('\x03\x00\x00\x00')
+    #Hydrabus will send \x01 in case of success...
+    ser.read(1)
+    #...followed by 4096 read bytes
+    buff += ser.read(4096)
 
 print hexdump.hexdump(buff)
 
