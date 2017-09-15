@@ -32,7 +32,7 @@ If windows have problem to detect the device use an **External** USB1.1 or 2.0 H
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
   * Then repeat previous step to install USB DFU driver and other tools.
 
-#### 5) Launch from current directory update_fw_usb_dfu_hydrafw.bat (will flash latest firmware during about 10s)
+#### 5) go into the utils\windows_dfu_util folder and run update_fw_usb_dfu_hydrafw.bat (will flash latest firmware during about 10s)
 Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/hydrabus/hydrafw/releases example `build_HydraFW.xxx.zip` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/hydrabus/hydrafw
 
