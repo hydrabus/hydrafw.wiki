@@ -36,7 +36,7 @@ sudo -E python get-pip.py
 
 ### Build hydrafw on Linux:
 
-    cd ~/hydrafw
+    cd ~/hydrafw/src
     make clean
     make
 
