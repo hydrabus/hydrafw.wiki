@@ -62,7 +62,7 @@ See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](http
     apt-get install python-pip python git python-git dfu-util gcc-arm-none-eabi binutils-arm-none-eabi
     pip install intelhex
     git clone https://github.com/hydrabus/hydrafw
-    cd hydrafw
+    cd hydrafw/src
     git submodule init
     git submodule update
     make
