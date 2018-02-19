@@ -12,14 +12,14 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 
 * [Getting Started with HydraBus/HydraNFC and native firmware HydraFW](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus)
 * How to Build/Flash/Use HydraFW:
- * [Windows](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
- * [Linux](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
+  * [Windows](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
+  * [Linux](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 * Hardware:
- * [Documentations, schematics...](https://github.com/hydrabus/hydrabus/tree/master/hardware)
+  * [Documentations, schematics...](https://github.com/hydrabus/hydrabus/tree/master/hardware)
 * Firmware (HydraFW):
- * [HydraFW console commands](https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands)
- * [HydraFW binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide)
- * [Tutorial HydraNFC](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
+  * [HydraFW console commands](https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands)
+  * [HydraFW binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide)
+  * [Tutorial HydraNFC](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
 
 ## How to Help
 
