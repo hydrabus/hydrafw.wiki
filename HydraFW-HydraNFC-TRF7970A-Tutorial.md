@@ -307,8 +307,8 @@ READ: 0x7F
 * The last data line `READ: 0x7F` correspond to RSSI levels.
   * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7438025
 
-# TRF7970A commands (SLOS743K – August 2011 – revised April 2014 )
-See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) ["Table 6-11 Address and Command Word Bit Distribution"](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7438262) for more details.
+# TRF7970A commands (SLOS743L – August 2011 – revised March 2017)
+See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) ["Table 6-20 Address and Command Word Bit Distribution"](http://www.ti.com/product/TRF7970A/datasheet/detailed-description#SLOS74320) for more details.
 
 | Bit | Description             | Bit Function        | Address | Command |
 |-----|-------------------------|---------------------|---------|---------|
@@ -338,14 +338,14 @@ The Command Mode is used to enter a command resulting in reader action (for exam
 transmission, enable reader, and turn reader on or off).
 
 ## Example commands:
-[Direct Command description](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7435399)
+[Direct Command description](http://www.ti.com/product/TRF7970A/datasheet/detailed-description#SLOS74320)
 
 * SpiDirectCommand:
  * 1stByte = ((0x80 | CommandCode)) & 0x9f
 * Software Initialization (0x03): 1stByte = 0x83 `[ 0x83 ]`
 * Reset 0x09 (Reset FIFO): `[ 0x89 ]`
 
-[Register description](http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7437224)
+[Register description](http://www.ti.com/product/TRF7970A/datasheet/detailed-description#SLOS7437224)
 
 ### Read/Write Test register 0x1A/0x1B
 
