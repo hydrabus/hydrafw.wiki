@@ -305,7 +305,7 @@ READ: 0x7F
  * In this example line `READ: 0xCD 0x81 0x5F 0x76 0x65`
  * 0xCD **xor** 0x81 **xor** 0x5F **xor** 0x76 = 0x65 (BCC) so UID is correct
 * The last data line `READ: 0x7F` correspond to RSSI levels.
-  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7438025
+  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed-description#SLOS7438025
 
 # TRF7970A commands (SLOS743L – August 2011 – revised March 2017)
 See [TRF7970A](http://www.ti.com/product/TRF7970A/datasheet) ["Table 6-20 Address and Command Word Bit Distribution"](http://www.ti.com/product/TRF7970A/datasheet/detailed-description#SLOS74320) for more details.
