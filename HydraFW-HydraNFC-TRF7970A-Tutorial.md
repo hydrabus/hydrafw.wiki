@@ -168,7 +168,7 @@ READ: 0x7E
 
 * UID: In this example line `READ: 0x00 0x00 0x6A 0x15 0x3A 0x18 0x00 0x00 0x07 0xE0` corresponds to NFC Tag ID to be read from right 0xE0 to left, up to 0x6A, the first 2 bytes 0x00 0x00 are not used.
 * The last data line `READ: 0x7E` correspond to RSSI levels.
-  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed_description#SLOS7438025
+  * For more details see http://www.ti.com/product/TRF7970A/datasheet/detailed-description#SLOS7438025
 
 # Initialize & read ISO14443A/Mifare Tag
 First move an ISO14443A / Mifare One Tag on the TRF7970A Antenna then do following steps.
