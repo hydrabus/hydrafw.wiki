@@ -12,7 +12,7 @@ If you want to easily Read UID for Mifare/Vicinity NFC tags see https://github.c
 # Initialize GPIO & SPI to communicate with TRF7970A
 This step is mandatory to communicate with TRF7970A and later read Tag.
 
-See also Python script (requires firmware v0.7-beta-20 or more) example [bbio_hydranfc_init.py](https://github.com/bvernoux/hydrafw/blob/master/scripts/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
+See also Python script (requires firmware v0.7-beta-20 or more) example [bbio_hydranfc_init.py](https://github.com/hydrabus/hydrafw/blob/master/contrib/bbio_hydranfc/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
 
 ### Configure NFC/TRF7970A in SPI mode with Chip Select
  * TRF7970A IO0 / HydraBus PA3 (To set to "0" for SPI) 
