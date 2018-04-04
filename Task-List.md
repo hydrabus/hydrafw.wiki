@@ -16,7 +16,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [X] Trigger mode for all major protocols (see [a982d6b2bc575f65d741c0e4a767f016577d2431](https://github.com/hydrabus/hydrafw/commit/a982d6b2bc575f65d741c0e4a767f016577d2431))
 - Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
-  - [X] Add SLCAN protocol support to CAN mode  
+  - [X] Add SLCAN protocol support to CAN mode
+  - [X] Add BBIO CAN timing settings
 
 ### HydraFW TODO/IDEA:
 
@@ -67,7 +68,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Number of bits (any number)
 - [ ] can:
   - [ ] Replace the ID filter to a mask filter
-  - [ ] Add BBIO CAN timing settings
 - [ ] Waveform generator
 - [ ] Measure time between two pin states using hardware timer
 - [ ] LIN mode
