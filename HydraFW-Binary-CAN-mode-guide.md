@@ -14,6 +14,7 @@ Once the CAN mode has been selected, the following commands are available :
 - `0b0000011x` Set filter value
 - `0b00001xxx` Write CAN packet
 - `0b01100xxx` Set CAN speed
+- `0b11000000` Set CAN timings
 
 ## Command details
 ### Read CAN Packet (`0b00000010`)
@@ -68,6 +69,17 @@ The three last bits will select the speed (int bits/sec) within the following li
 - `0b111` => 40000
 
 The default speed is still 500000 b/s.
+
+This commands returns `0x01` if successful, `0x00` in case of error.
+
+### Set CAN timings (`0b11000000`)
+This command takes 3 bytes representing the different Time quanta values.
+
+ - Byte 1 sets the *TQ1* value (1 to 15)
+ - Byte 2 sets the *TQ2* value (1 to 7)
+ - Byte 3 sets the *SJW* value (1 to 3)
+
+(see https://en.wikipedia.org/wiki/CAN_bus#Bit_timing for more information)
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
