@@ -45,3 +45,59 @@ This command will read a byte from the flash, send a `0x01` (acknowledge), then 
 ### Wait for RB# (`0b00001000`)
 
 This command will wait until thr RB# line is high, then send a `0x01` (acknowledge).
+
+## Usage with DumpFlash
+
+We forked [DumpFlash](https://github.com/hydrabus/DumpFlash-Hydrabus) to make it work with Hydrabus Flash binary mode. Here are a few examples to make it work.
+
+### Read chip information
+
+```
+$ python2 DumpFlash.py -d /dev/hydrabus -i                                                                                                                                                  [master]
+Into BBIO mode
+Switching to flash mode
+Setting chip enable
+Full ID:	AD73AD73AD73
+ID Length:	6
+Name:		NAND 16MiB 3,3V 8-bit
+ID:		0x73
+Page size:	0x200
+OOB size:	0x10
+Page count:	0x8000
+Size:		0x10
+Erase size:	0x4000
+Block count:	1024
+Options:	0
+Address cycle:	3
+Bits per Cell:	4
+Manufacturer:	Hynix
+```
+
+### Read sequential data
+
+```
+$ python2 DumpFlash.py -d /dev/hydrabus -r /tmp/dump-bin -s                                                                                                                                 [master]
+Into BBIO mode
+Switching to flash mode
+Setting chip enable
+Full ID:	AD73AD73AD73
+ID Length:	6
+Name:		NAND 16MiB 3,3V 8-bit
+ID:		0x73
+Page size:	0x200
+OOB size:	0x10
+Page count:	0x8000
+Size:		0x10
+Erase size:	0x4000
+Block count:	1024
+Options:	0
+Address cycle:	3
+Bits per Cell:	4
+Manufacturer:	Hynix
+
+* ReadPages: -1 ~ -1
+Reading 0% Page: 0/32768 Block: 0/1024 Speed: 156710 bytes/s
+Reading 0% Page: 32/32768 Block: 1/1024 Speed: 156998 bytes/s
+Reading 0% Page: 64/32768 Block: 2/1024 Speed: 156800 bytes/s
+[...]
+```
