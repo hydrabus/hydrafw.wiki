@@ -10,6 +10,8 @@ This guide is updated towards Development firmware
 
 For hardware shield supported see https://github.com/Baldanos/HydraFlash
 
+Shield is now available for purchase : https://lab401.com/collections/hardware/products/hydraflash
+
 ## Protocol configuration syntax description:
 
 - `show` Show flash parameters or `show pins` Show pins used in this mode
