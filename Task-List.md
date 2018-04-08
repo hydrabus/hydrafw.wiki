@@ -14,6 +14,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/hydrabus/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
   - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
   - [X] Trigger mode for all major protocols (see [a982d6b2bc575f65d741c0e4a767f016577d2431](https://github.com/hydrabus/hydrafw/commit/a982d6b2bc575f65d741c0e4a767f016577d2431))
+  - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => [Binary SPI mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
 - Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
   - [X] Add SLCAN protocol support to CAN mode
@@ -24,7 +25,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 ##### Generic:
 
 - Add new utilities:
-  - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => Already supported by [Binary SPI mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
+
   - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
   - [ ] Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
 
@@ -50,13 +51,12 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] Implement new SD card driver(replace the one from chibios) based on [STM32Cube HAL](http://www.st.com/web/en/catalog/tools/PF259243)
   - [ ] Implement detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz).
   - [ ] Check possibility to avoid IRQ and use DMA for microSD access in order to use microSD to read/write during real-time task (SPI/UART/I2C sniffer, read ADC, read GPIO, NFC sniffer/log...)
-- [ ] Implemente Binary Mode (Raw Bulk IN/OUT):
+- [ ] Implement Binary Mode (Raw Bulk IN/OUT):
   - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
 ##### HydraBus specific:
 - I2C binary mode
   - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
-- [ ] Use "SPI1", "UART2" etc instead of 1/2 when specifying device to use the same for "DAC1" & "DAC2"...
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
 - [ ] 1-Wire:
@@ -68,6 +68,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Number of bits (any number)
 - [ ] can:
   - [ ] Replace the ID filter to a mask filter
+  - [ ] Use the new callback features of the ST drivers to allow multiple slcan instances
 - [ ] Waveform generator
 - [ ] Measure time between two pin states using hardware timer
 - [ ] LIN mode
@@ -75,7 +76,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
   - [ ] 1 or 3 Wire with mode sniffer, read and write (depending on feedback)
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
-  - [ ] Nand Flash x16 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
+  - [ ] Nand Flash x16 support (WILL NOT BER SUPPORTED, see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12)) 
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/hydrabus/hydrafw/issues/21))
 
 ##### HydraNFC specific:
