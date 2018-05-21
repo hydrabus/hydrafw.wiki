@@ -66,7 +66,7 @@ This commands returns `0x01` if successful, `0x00` in case of error.
 This allows to set the following parameters : 
 - `x` sets the polarity value
 - `y` sets the clock phase
-- `z` sets the SPI device (0=SPI1 or 1=SPI2)
+- `z` sets the SPI device (0=SPI2 or 1=SPI1)
 
 > Since [2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f), the order has changed. It is now (0=SPI2 or 1=SPI1)
 
