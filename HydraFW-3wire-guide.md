@@ -11,7 +11,7 @@ Maximum voltage: 5.5volts (5volt safe)
 This is a raw 3-wire communication mode (similar to SPI, but with full pin control)
 ```
 
-This guide is updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
 
 ## Protocol configuration syntax description:
 
@@ -59,6 +59,8 @@ Frequency : 500000Hz
 ```
 
 ## Protocol interaction syntax description:
+
+`trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
 
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
