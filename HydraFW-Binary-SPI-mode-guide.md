@@ -1,6 +1,6 @@
 # HydraFW binary SPI mode guide
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
 ## Commands
 Once the SPI mode has been selected, the following commands are available : 
@@ -42,7 +42,7 @@ To be done
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). The same number of bytes will be read and sent back to the user.
 Hydrabus will wait for the defined number of bytes, send a `0x01` (acknowledge) then the read bytes.
 
-> Since [9c9bd6d1f6923133470917bde1e2337d5cbaf45b](https://github.com/bvernoux/hydrafw/commit/9c9bd6d1f6923133470917bde1e2337d5cbaf45b), the ACK byte will be sent before accepting data.
+> Since [9c9bd6d1f6923133470917bde1e2337d5cbaf45b](https://github.com/hydrabus/hydrafw/commit/9c9bd6d1f6923133470917bde1e2337d5cbaf45b), the ACK byte will be sent before accepting data.
 
 ### Set SPI speed (`0b01100xxx`)
 This command sets the SPI device bitrate.
@@ -64,9 +64,9 @@ This allows to set the following parameters :
 - `y` sets the clock phase
 - `z` sets the SPI device (0=SPI2 or 1=SPI1)
 
-> Since [2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f), the order has changed. It is now (0=SPI2 or 1=SPI1)
+> Since [2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/hydrabus/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f), the order has changed. It is now (0=SPI2 or 1=SPI1)
 
-See https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide for explanation.
+See https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide for explanation.
 
 This command returns `0x01` if successful, `0x00` in case of error.
 
