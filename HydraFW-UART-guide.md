@@ -13,7 +13,7 @@ The PC serial port operates at full RS232 voltage levels
 (-13volts to +13volts) though, which are not compatible with the HydraBus.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
 ## Protocol configuration syntax description:
 
@@ -84,7 +84,7 @@ Stop bits: 1
 
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
-`hd` Read one byte. (hd:1…255 for bulk reads). Displays a hexdump of the result (See [Hexdump guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Hex-dump-guide))
+`hd` Read one byte. (hd:1…255 for bulk reads). Displays a hexdump of the result (See [Hexdump guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Hex-dump-guide))
 
 `w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
