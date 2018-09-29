@@ -9,7 +9,7 @@ Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 ```
 
-This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
 For hardware shield supported see https://github.com/smillier/HydraLINCAN
 
