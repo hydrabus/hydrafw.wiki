@@ -1,6 +1,6 @@
 # HydraFW binary I2C mode guide
 
-This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
 ## Commands
 Once the I2C mode has been selected, the following commands are available : 
@@ -73,7 +73,7 @@ This commands returns `0x01` if successful, `0x00` in case of error.
 This allows to set the following parameters : 
 - `x` sets the pull-up resistors (if 1 use internal on-board pull-up resistors about 50Kohm else use external on-board pull-up resistors) 
 
-See https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide for explanation.
+See https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide for explanation.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
