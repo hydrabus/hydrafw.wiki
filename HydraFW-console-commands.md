@@ -3,9 +3,9 @@ I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(fi
 * When connected type h for help and use TAB key for completion, you can also use arrow up or down for history.
 
 * For microSD read performance test results (command sd_rperfo) see:
-https://github.com/bvernoux/hydrafw/wiki/HydraBus-microSD-read-performance
+https://github.com/hydrabus/hydrafw/wiki/HydraBus-microSD-read-performance
 
-Those commands are updated towards firmware [release HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta): **HydraFW (HydraBus) v0.8-beta-0-ga2aab9d 2016-10-13**
+Those commands are updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
 ## HydraFW (HydraBus/HydraNFC) supported commands
 
@@ -15,7 +15,9 @@ Note:
   you can abort the wait by pressing HydraBus `UBTN` button.
 
 ## All Commands
-    > help           Available commands
+    > help
+    Available commands
+       help           Available commands
        history        Command history
        clear          Clear screen
        show           Show information
@@ -28,6 +30,7 @@ Note:
        gpio           Get or set GPIO pins
        spi            SPI mode
        i2c            I2C mode
+       1-wire         1-wire mode
        2-wire         2-wire mode
        3-wire         3-wire mode
        uart           UART mode
@@ -36,6 +39,9 @@ Note:
        sump           SUMP mode
        jtag           JTAG mode
        random         Random number
+       flash          NAND flash mode
+       wiegand        Wiegand mode
+       lin            LIN mode
        debug          Debug mode
     
 ### show command
@@ -90,7 +96,7 @@ It is also possible to execute an autorun script. Simply create a file called *i
        samples        Number of samples
        continuous     Read continuously
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-ADC-guide
 
 ### DAC commands
     > help dac
@@ -104,7 +110,22 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-ADC-guide
        noise          Noise output (amplitude 3.3V)
        exit           Exit DAC mode (reinit DAC1&2 pins to safe mode/in)
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-DAC-guide
+
+### PWM commands
+    > help pwm 
+    Usage: pwm <frequency (1Hz to 42MHz)> [duty-cycle (0 to 100%)] [exit]
+       help           PWM1 (PB11)
+       frequency      PWM frequency <value 1Hz to 42MHz>
+       duty-cycle     Duty Cycle in % <value 0 to 100>
+       exit           Exit PWM mode (reinit PWM1 pin to safe mode/in)
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-PWM-guide
+
+### frequency commands
+    > help frequency 
+    Usage: frequency
+       help           FREQ1 (PC6)
 
 ### GPIO commands
     > help gpio
@@ -119,7 +140,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-DAC-guide
        on             Set GPIO pin
        off            Clear GPIO pin
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-GPIO-guide
 
 ### Protocol SPI commands
     > help spi
@@ -134,7 +155,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-GPIO-guide
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide
 
 ### Protocol I2C commands
     > help i2c
@@ -143,7 +164,17 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SPI-guide
        pull           GPIO pull (up/down/floating)
        frequency      Bus frequency
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide
+
+### Protocol 1-wire commands
+    > help 1-wire 
+    1-wire mode
+       device         1-wire device (1)
+       pull           GPIO pull (up/down/floating)
+       msb-first      Send/receive MSB first
+       lsb-first      Send/receive LSB first
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-1-wire-guide
 
 ### Protocol 2-wire commands
     > help 2-wire 
@@ -153,7 +184,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-I2C-guide
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-2wire-guide
 
 ### Protocol 3-wire commands
     > help 3-wire 
@@ -163,7 +194,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-2wire-guid
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-3wire-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-3wire-guide
 
 ### Protocol UART commands
     > help uart
@@ -174,7 +205,7 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-3wire-guid
        parity         Parity (none/even/odd)
        stop-bits      Stop bits (1/2)
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide
 
 ### Protocol CAN commands
     > help can
@@ -182,13 +213,13 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide
        device         CAN device (1/2)
        speed          Bus bitrate
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-CAN-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide
 
 ### SUMP mode
     > help sump 
     SUMP mode
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SUMP-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide
 
 ### Protocol JTAG commands
     > help jtag 
@@ -198,14 +229,36 @@ For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-SUMP-guide
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-JTAG-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide
 
 ### Random number
 - `random` returns a 32bit random number from the MCU TRNG
 - `~` command in any mode sends a random byte
 
+### Protocol Flash commands
+    > help flash 
+    NAND flash mode
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash-guide
+
+### Protocol Wiegand commands
+    > help wiegand 
+    Wiegand mode
+       device         Wiegand device (1)
+       pull           GPIO pull (up/down/floating)
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-guide
+
+### Protocol LIN commands
+    > help lin 
+    Configuration: uart [device (1/2)>
+    Interaction: <read/write (value:repeat)>
+       device         LIN device (1/2)
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-LIN-guide
+
 ### HydraFW Binary mode
-For more details see  https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mode-guide
+For more details see  https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide
 
 ### Additional commands for HydraBus+HydraNFC:
     > nfc
@@ -222,4 +275,4 @@ For more details see  https://github.com/bvernoux/hydrafw/wiki/HydraFW-Binary-mo
     emul-3a        Emul Tag ISO14443A SDD UID
     exit           Exit NFC mode
 
-For more details see https://github.com/bvernoux/hydrafw/wiki/HydraFW-HYDRANFC-guide
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide
