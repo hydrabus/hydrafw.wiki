@@ -16,7 +16,7 @@ sudo make install
 ```
 export hydrafw_build_name=build_HydraFW_v0.8-beta-0-ga2aab9d_HydraBus_HydraNFC
 export hydrafw_build_name_ext="$hydrafw_build_name".zip
-export hydrafw_build_url=https://github.com/bvernoux/hydrafw/releases/download/v0.8-beta/$hydrafw_build_name_ext
+export hydrafw_build_url=https://github.com/hydrabus/hydrafw/releases/download/v0.8-beta/$hydrafw_build_name_ext
 rm -rf ~/hydrafw
 rm -rf ~/$hydrafw_build_name
 rm -rf ~/$hydrafw_build_name_ext
@@ -28,11 +28,11 @@ mv $hydrafw_build_name hydrafw
 wget https://github.com/hydrabus/hydrafw/blob/master/utils/udev-rules/09-hydrabus.rules -O ~/hydrafw/09-hydrabus.rules
 ```
 
-Alternative way is to build yourself hydrafw see https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux
+Alternative way is to build yourself hydrafw see https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux
 
 ### Flash hydrafw on Linux:
 
-Before to execute those steps you shall [Build the firmware](https://github.com/bvernoux/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux) or [Download and extract hydrafw build release](https://github.com/bvernoux/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux#download-and-extract-hydrafw-build-release).
+Before to execute those steps you shall [Build the firmware](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux) or [Download and extract hydrafw build release](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux#download-and-extract-hydrafw-build-release).
 
 #### 1) PowerOff HydraBus board (disconnect all USB)
 #### 2) Keep pressing UBTN button at PowerON/RESET in order to enter USB DFU (you do not need any jumper wire)
@@ -41,7 +41,7 @@ Before to execute those steps you shall [Build the firmware](https://github.com/
 > If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter(it works on any revision of HydraBus Board).
 
 > **For very old HydraBus Board v1.0 Rev1 with HydraFW < v0.5 (those boards are not sold anymore since years) do this step**
-![HydraBus board USB DFU mode](https://raw.githubusercontent.com/bvernoux/hydrafw/master/HydraBus_board.jpg)
+![HydraBus board USB DFU mode](https://raw.githubusercontent.com/hydrabus/hydrafw/master/HydraBus_board.jpg)
 > #### 2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
 
 #### 3) Connect MicroUsb cable from PC to HydraBus USB1 board
@@ -136,7 +136,7 @@ If you have error to open the device add sudo
 sudo screen /dev/ttyACM0
 ```
 
-HydraFW commands are described in wiki https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands
+HydraFW commands are described in wiki https://github.com/hydrabus/hydrafw/wiki/HydraFW-commands
 
 
 Documentation updated October 22, 2016 using system:
