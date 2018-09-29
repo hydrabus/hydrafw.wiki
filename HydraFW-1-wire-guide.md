@@ -9,7 +9,7 @@ Pull-up/down resistors Integrated in MCU: Between 30 to 50K (Typical 40K).
 Maximum voltage: 5.5volts (5volt safe)
 ```
 
-This guide is updated towards Development firmware
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
 
 ## Protocol configuration syntax description:
 
@@ -56,6 +56,8 @@ onewire1>
 ```
 
 ## Protocol interaction syntax description:
+
+`trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
 
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
