@@ -1,8 +1,8 @@
 # HydraFW binary UART mode guide
 
-This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-0-gc5567bd 2016-04-16**
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
-Default STM32 UART used is uart2 see https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide#configuration-options for more details
+Default STM32 UART used is uart2 see https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide#configuration-options for more details
 
 ## Commands
 Once the UART mode has been selected, the following commands are available : 
@@ -41,7 +41,7 @@ The following value for the `xx``bits configure the following parameters :
 - `0b01` => Even parity
 - `0b10` => Odd parity
 
-See https://github.com/bvernoux/hydrafw/wiki/HydraFW-UART-guide for explanation.
+See https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide for explanation.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
