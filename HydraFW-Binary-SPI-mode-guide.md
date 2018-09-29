@@ -1,6 +1,6 @@
 # HydraFW binary SPI mode guide
 
-This guide is updated towards firmware [release HydraFW v0.7 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.7-beta): **HydraFW (HydraBus) v0.7-beta-20**
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
 
 ## Commands
 Once the SPI mode has been selected, the following commands are available : 
@@ -16,13 +16,9 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b01000000` configure peripherals
 - `0b01100xxx` Set SPI speed
 - `0b10000xyz` Configure SPI port
-
-> Since [9c9bd6d1f6923133470917bde1e2337d5cbaf45b](https://github.com/bvernoux/hydrafw/commit/9c9bd6d1f6923133470917bde1e2337d5cbaf45b), the following commands were added : 
-> - `0b00000001` Displays mode string. Responds with "SPI1"
-> - `0b00000110` AVR commands
-
-> Since [2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/bvernoux/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f), the following commands were added : 
-> - `0b0100000x` Configure SPI peripheral
+- `0b00000001` Displays mode string. Responds with "SPI1"
+- `0b00000110` AVR commands
+- `0b0100000x` Configure SPI peripheral
 
 ## Command details
 ### Write-then-read operation (`0b00000100` - `0b00000101`)
