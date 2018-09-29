@@ -15,6 +15,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
   - [X] Trigger mode for all major protocols (see [a982d6b2bc575f65d741c0e4a767f016577d2431](https://github.com/hydrabus/hydrafw/commit/a982d6b2bc575f65d741c0e4a767f016577d2431))
   - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => [Binary SPI mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
+  - [x] Wiegand mode (see [b3f3e1ba90d120ff5ec2b987667753ab1dca5947](https://github.com/hydrabus/hydrafw/commit/b3f3e1ba90d120ff5ec2b987667753ab1dca5947)
+  - [x] LIN mode (see [1b8398660c11c9a295ef0ea7c3be1aa6f3ec5b03](https://github.com/hydrabus/hydrafw/commit/1b8398660c11c9a295ef0ea7c3be1aa6f3ec5b03)
 - Enhancements:
   - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
   - [X] Add SLCAN protocol support to CAN mode
