@@ -22,8 +22,6 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 - `exit` to exit wiegand mode
 
 ```
-
-```
 Note default value: 
     > wiegand 
     Device: wiegand1
