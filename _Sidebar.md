@@ -31,6 +31,7 @@
   * [SUMP guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)
   * [JTAG guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide)
   * [NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash-guide)
+  * [Wiegand guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-guide)
   * [Binary mode guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide)
     * [Binary PIN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-PIN-mode-guide)
     * [Binary SPI guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide)
