@@ -14,7 +14,7 @@ Use open drain/open collector output types with pull-up resistors
 for multi-voltage interfacing.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.6 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.6-beta): **HydraFW (HydraBus) v0.6-beta-0-g897f173 2015-11-29**
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
 ## GPIO configuration syntax description:
 
