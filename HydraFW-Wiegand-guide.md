@@ -41,14 +41,6 @@ D1: PB9
 
 ### Protocol configuration example:
 
-**Configuration of twowire1 500KHz:**
-```
-> wiegand 
-Device: wiegand1
-GPIO resistor: floating
-Pulse timing: 100us
-Pulse gap timing: 20000us
-```
 
 ## Protocol interaction syntax description:
 
@@ -80,7 +72,7 @@ Any combination is fine, delimiter is required between each number/command, exam
 
 `~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
-### **Protocol interaction example usage twowire1 write/read:**
+### **Protocol interaction example usage wiegand1 write/read:**
 ```
 wiegand1> 0x01 0x02 ~ r 0x00:4
 WRITE: 0x01 0x02 0x8B 
