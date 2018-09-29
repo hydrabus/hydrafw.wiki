@@ -52,6 +52,8 @@ RX: PA3
 
 ## Protocol interaction syntax description:
 
+`trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
+
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
 `hd` Read one byte. (hd:1…255 for bulk reads). Displays a hexdump of the result (See [Hexdump guide](https://github.com/bvernoux/hydrafw/wiki/HydraFW-Hex-dump-guide))
