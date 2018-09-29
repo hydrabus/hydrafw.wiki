@@ -70,15 +70,13 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Number of bits (any number)
 - [ ] can:
   - [ ] Replace the ID filter to a mask filter
-  - [ ] Use the new callback features of the ST drivers to allow multiple slcan instances
 - [ ] Waveform generator
 - [ ] Measure time between two pin states using hardware timer
-- [ ] LIN mode
 - [ ] New modes:
   - [ ] Parallel Bus (2 to 32bits) with mode sniffer, read and write (with option to log data in realtime to MicroSD) (depending on feedback)
-  - [ ] 1 or 3 Wire with mode sniffer, read and write (depending on feedback)
+  - [ ] 1 or 3 Wire with mode sniffer
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
-  - [ ] Nand Flash x16 support (WILL NOT BER SUPPORTED, see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12)) 
+  - [-] Nand Flash x16 support (WILL NOT BE SUPPORTED, see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12)) 
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/hydrabus/hydrafw/issues/21))
 
 ##### HydraNFC specific:
