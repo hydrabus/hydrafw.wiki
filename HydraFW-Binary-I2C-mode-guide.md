@@ -5,6 +5,7 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 ## Commands
 Once the I2C mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
+- `0b00000010` Mode identification. Returns `I2C1`
 - `0b00000010` I2C start bit
 - `0b00000011` I2C stop bit
 - `0b00000100` I2C read byte
