@@ -7,7 +7,7 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 Once the NAND mode has been selected, the following commands are available :
 
  * `0b00000000` Return to main mode. Returns BBIO1
- * `0b00000001` Displays the current mode. Returns FLA1
+ * `0b00000010` Mode identification. Returns `FLA1`
  * `0b00000010` Puts the CE pin low. Returns 0x01
  * `0b00000011` Puts the CE pin high. Returns 0x01
  * `0b00000100` Write-then-read (see below)
