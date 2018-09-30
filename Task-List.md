@@ -99,9 +99,12 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
-### DONE (please test with [HydraFW v0.8](https://github.com/hydrabus/hydrafw/releases/tag/v0.8-beta)):
-- [ ] CAN1 and CAN2 with HydraOBD Shield
+### DONE (please test with [HydraFW v0.9](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)):
 - [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
-- [ ] 1-Wire scan command with multiple devices
-- [ ] AVR flash / dump (do more tests)
+- [ ] NAND flash mode. To test with more flash memories
+- [ ] Wiegand mode
+- [ ] LIN mode with [HydraLINCAN shield](https://github.com/smillier/HydraLINCAN)
+- [X] CAN1 and CAN2 with [HydraLINCAN Shield](https://github.com/smillier/HydraLINCAN)
+- [X] 1-Wire scan command with multiple devices
+- [X] AVR flash / dump (do more tests)
 - [X] [Binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
