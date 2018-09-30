@@ -5,6 +5,7 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 ## Commands
 Once the raw-wire mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
+- `0b00000010` Mode identification. Returns `RAW1`
 - `0b00000110` Read byte
 - `0b00000111` Read bit
 - `0b00001000` Peek input pin
