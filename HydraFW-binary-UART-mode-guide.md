@@ -7,6 +7,7 @@ Default STM32 UART used is uart2 see https://github.com/hydrabus/hydrafw/wiki/Hy
 ## Commands
 Once the UART mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
+- `0b00000010` Mode identification. Returns `ART1`
 - `0b00000010` Start echo UART RX
 - `0b00000011` Stop echo UART RX
 - `0b0001xxxx` Bulk UART transfer
