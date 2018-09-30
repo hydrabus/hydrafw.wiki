@@ -3,24 +3,8 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
 
-### HydraFW v0.9 Work In Progress:
-##### Generic:
-- [x] Update to latest [ChibiOS](https://github.com/ChibiOS) version with new FatFS 0.13b
-
-##### HydraBus specific:
-- New modes:
-  - [X] 1-Wire, read and write
-  - [X] [BBIO_1WIRE](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio.c#L57) code
-  - [X] AVRDude compatibility ([2f3aecbca7e619e4b20d13694c992d8c5f2dc64f](https://github.com/hydrabus/hydrafw/commit/2f3aecbca7e619e4b20d13694c992d8c5f2dc64f))
-  - [X] Nand Flash x8 support (see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12))
-  - [X] Trigger mode for all major protocols (see [a982d6b2bc575f65d741c0e4a767f016577d2431](https://github.com/hydrabus/hydrafw/commit/a982d6b2bc575f65d741c0e4a767f016577d2431))
-  - [x] SPI for non intrusive sniffer for MISO/MOSI line (with support of /CS) => [Binary SPI mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) 
-  - [x] Wiegand mode (see [b3f3e1ba90d120ff5ec2b987667753ab1dca5947](https://github.com/hydrabus/hydrafw/commit/b3f3e1ba90d120ff5ec2b987667753ab1dca5947)
-  - [x] LIN mode (see [1b8398660c11c9a295ef0ea7c3be1aa6f3ec5b03](https://github.com/hydrabus/hydrafw/commit/1b8398660c11c9a295ef0ea7c3be1aa6f3ec5b03)
-- Enhancements:
-  - [X] `hd` command can now dump up to 4Gb of data at once ([613bde17bbb00f4fe82f7d0550538eeb8b2517ae](https://github.com/hydrabus/hydrafw/commit/613bde17bbb00f4fe82f7d0550538eeb8b2517ae))
-  - [X] Add SLCAN protocol support to CAN mode
-  - [X] Add BBIO CAN timing settings
+### HydraFW v1.0 Work In Progress:
+- [ ] TBD
 
 ### HydraFW TODO/IDEA:
 
