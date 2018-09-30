@@ -7,6 +7,7 @@ For hardware shield supported see https://github.com/smillier/HydraLINCAN
 ## Commands
 Once the CAN mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
+- `0b00000010` Mode identification. Returns `CAN1`
 - `0b00000010` Read CAN packet
 - `0b00000011` Set CAN ID
 - `0b00000100` Disable filter (accept all packets)
