@@ -4,6 +4,7 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 
 ## Introduction
 In various modes, the `hd` command allows to read data and display it in a hexdump format instead of raw bytes.
+hd:1…4294967295 for bulk reads up to (2^32)-1
 
 ## Example
 ```
