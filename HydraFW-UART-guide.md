@@ -84,7 +84,7 @@ Stop bits: 1
 
 `r` or `read` Read one byte. (r:1…255 for bulk reads)
 
-`hd` Read one byte. (hd:1…255 for bulk reads). Displays a hexdump of the result (See [Hexdump guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Hex-dump-guide))
+`hd` Read one byte. (hd:1…4294967295 for bulk reads). Displays a hexdump of the result (See [Hexdump guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Hex-dump-guide))
 
 `w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
 
