@@ -5,6 +5,12 @@ Video related to HydraBus / HydraNFC:
 * [HydraBus / HydraNFC unboxing & Assembly Video](https://www.youtube.com/watch?v=D-alGCsmqPU)
   * See also https://lab401.com/development/16-hydrabus.html
 
+Tutorial related to HydraBus:
+* https://ark444.github.io/posts/HydraBus_presentation
+
+Tutorial related to HydraBus & HydraNFC:
+* https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial
+
 ***
 
 If you have just received your [HydraBus (v1.0 Rev1_2+)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2plus), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
