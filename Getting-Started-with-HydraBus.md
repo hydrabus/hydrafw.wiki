@@ -11,6 +11,12 @@ Tutorial related to HydraBus:
 Tutorial related to HydraBus & HydraNFC:
 * https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial
 
+Hack/Challenge using HydraBus:
+* [Riscure Rhme-2016](https://github.com/Riscure/Rhme-2016)
+  * [GPIO/Timing (WhackTheMole)](https://github.com/hydrabus/rhme-2016/blob/master/Other/WhackTheMole.md)
+  * [Fault Injection (Fiasco)](https://github.com/hydrabus/rhme-2016/blob/263ea8ecab2302e6ab194601c67d2fb8902b469d/FaultInjection/Fiasco.md)
+  * [Password/Timing Attack (SecretSauce)](https://github.com/hydrabus/rhme-2016/blob/263ea8ecab2302e6ab194601c67d2fb8902b469d/Other/SecretSauce.md)
+
 ***
 
 If you have just received your [HydraBus (v1.0 Rev1_2+)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2plus), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
