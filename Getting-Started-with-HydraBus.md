@@ -5,7 +5,7 @@ Video related to HydraBus / HydraNFC:
 * [HydraBus / HydraNFC unboxing & Assembly Video](https://www.youtube.com/watch?v=D-alGCsmqPU)
   * See also https://lab401.com/development/16-hydrabus.html
 
-Press related to HydraBus/HydraNFC:
+Press/Blogs related to HydraBus/HydraNFC:
 * [24 Oct 2018 - Hackaday building-a-proof-of-concept-hardware-implant](https://hackaday.com/2018/10/24/building-a-proof-of-concept-hardware-implant)
 * [23 Oct 2018 - kudelskisecurity build-your-own-hardware-implant](https://research.kudelskisecurity.com/2018/10/23/build-your-own-hardware-implant)
 * [8 Oct 2018 - HydraBus RTL-SDR tuner R820T2](https://eax.me/r820t2-module/)
