@@ -6,13 +6,13 @@ Video related to HydraBus / HydraNFC:
   * See also https://lab401.com/development/16-hydrabus.html
 
 Press related to HydraBus/HydraNFC:
-* [Hackaday building-a-proof-of-concept-hardware-implant](https://hackaday.com/2018/10/24/building-a-proof-of-concept-hardware-implant)
-* [kudelskisecurity build-your-own-hardware-implant](https://research.kudelskisecurity.com/2018/10/23/build-your-own-hardware-implant)
-* [HydraBus/HydraNFC "How to steal money from a contactless card and Apple Pay" HABR(Russian)](https://habr.com/post/422551/)
-* [HydraBus RTL-SDR tuner R820T2(Russian)](https://eax.me/r820t2-module/)
-* [HydraBus Presentation(Russian)](https://eax.me/hydrabus/)
-* [grandideastudio tools_of_the_hardware_hacking_trade_slides PDF](http://www.grandideastudio.com/wp-content/uploads/tools_of_the_hardware_hacking_trade_slides.pdf)
-* [rfid-security-workshop-v016-short](https://www.slideshare.net/phdays/rfid-security-workshop-v016-short)
+* [24 Oct 2018 - Hackaday building-a-proof-of-concept-hardware-implant](https://hackaday.com/2018/10/24/building-a-proof-of-concept-hardware-implant)
+* [23 Oct 2018 - kudelskisecurity build-your-own-hardware-implant](https://research.kudelskisecurity.com/2018/10/23/build-your-own-hardware-implant)
+* [8 Oct 2018 - HydraBus RTL-SDR tuner R820T2](https://eax.me/r820t2-module/)
+* [3 Oct 2018 - HydraBus/HydraNFC "How to steal money from a contactless card and Apple Pay" zhovner/HABR (Russian)](https://habr.com/post/422551/)
+* [16 Jul 2018 - HydraBus Presentation (Russian)](https://eax.me/hydrabus/)
+* [2 Oct 2017 - HydraBus Presentation](https://ark444.github.io/posts/HydraBus_presentation)
+* [1 Oct 2014 - cnx-software HydraBus/HydraNFC](https://www.cnx-software.com/2014/10/01/hydrabus-is-an-open-source-hardware-stm32-devkit-with-support-for-nfc-via-hydranfc-shield/)
 
 Tutorial related to HydraBus:
 * https://ark444.github.io/posts/HydraBus_presentation
