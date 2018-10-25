@@ -5,6 +5,15 @@ Video related to HydraBus / HydraNFC:
 * [HydraBus / HydraNFC unboxing & Assembly Video](https://www.youtube.com/watch?v=D-alGCsmqPU)
   * See also https://lab401.com/development/16-hydrabus.html
 
+Press related to HydraBus/HydraNFC:
+* [Hackaday building-a-proof-of-concept-hardware-implant](https://hackaday.com/2018/10/24/building-a-proof-of-concept-hardware-implant)
+* [kudelskisecurity build-your-own-hardware-implant](https://research.kudelskisecurity.com/2018/10/23/build-your-own-hardware-implant)
+* [HydraBus/HydraNFC "How to steal money from a contactless card and Apple Pay" HABR(Russian)](https://habr.com/post/422551/)
+* [HydraBus RTL-SDR tuner R820T2(Russian)](https://eax.me/r820t2-module/)
+* [HydraBus Presentation(Russian)](https://eax.me/hydrabus/)
+* [grandideastudio tools_of_the_hardware_hacking_trade_slides PDF](http://www.grandideastudio.com/wp-content/uploads/tools_of_the_hardware_hacking_trade_slides.pdf)
+* [rfid-security-workshop-v016-short](https://www.slideshare.net/phdays/rfid-security-workshop-v016-short)
+
 Tutorial related to HydraBus:
 * https://ark444.github.io/posts/HydraBus_presentation
 
