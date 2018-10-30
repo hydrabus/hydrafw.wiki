@@ -27,7 +27,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000001` [SPI mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide) Returns `SPI1`
 - `0b00000010` [I2C mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-I2C-mode-guide) Returns `I2C1`
 - `0b00000011` [UART mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-UART-mode-guide) Returns `ART1`
-- `0b00000100` 1-Wire mode. Returns `1W01` TO BE DONE
+- `0b00000100` 1-Wire mode. Returns `1W01`
 - `0b00000101` [Raw-wire mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-raw-wire-mode-guide) Returns `RAW1`
 - `0b00000110` JTAG mode. Returns `OCD1`
 - `0b00001000` [CAN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) Returns `CAN1`
