@@ -57,3 +57,7 @@ PB11    1
 PC0     1
 PC1     1
 ```
+
+### Warning with PA9 in open-drain with internal pull up on
+> gpio pa9 mode open-drain pull up on
+If we measure the PA9 we should think it output +3v3 but in fact the output is +1.1V it seems linked to the fact this pin is special like defined in datasheet https://www.st.com/resource/en/datasheet/stm32f415rg.pdf see Table 58. USB OTG FS DC electrical characteristics => it seems linked to RPD / RPU for PA9 to be confirmed
