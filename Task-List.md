@@ -4,6 +4,8 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
 
 ### HydraFW v1.0 Work In Progress:
+- [X] Smart Card support (Big thanks to the contributors [Baldanos](https://github.com/Baldanos)/[sylvainpelissier](https://github.com/sylvainpelissier)/[Azox](https://github.com/0x8008135))
+  - From commit [97ab4b4](https://github.com/hydrabus/hydrafw/commit/97ab4b4d11d7f1809a86373cdf3cd80cabac75f1) up to [e93be6c](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e)
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
