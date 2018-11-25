@@ -112,3 +112,4 @@ TBD
 
 * [Wikipedia Smart_card](https://en.wikipedia.org/wiki/Smart_card)
 * [Wikipedia ISO/IEC_7816](https://en.wikipedia.org/wiki/ISO/IEC_7816)
+* [Designing a smartcard interface using an STM32F0xx microcontroller (AN4100)](https://www.st.com/resource/en/application_note/dm00053351.pdf)
