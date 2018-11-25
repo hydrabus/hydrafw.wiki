@@ -7,6 +7,7 @@ Video related to HydraBus / HydraNFC:
 
 Press/Blogs related to HydraBus/HydraNFC:
 * [24 Oct 2018 - Hackaday building-a-proof-of-concept-hardware-implant](https://hackaday.com/2018/10/24/building-a-proof-of-concept-hardware-implant)
+  * [14 Nov 2018 Video BlackAlps 2018: Build Your Own Hardware Implant - Nicolas Oberli](https://www.youtube.com/watch?v=28iSZRN30rw)
 * [23 Oct 2018 - kudelskisecurity build-your-own-hardware-implant](https://research.kudelskisecurity.com/2018/10/23/build-your-own-hardware-implant)
 * [8 Oct 2018 - HydraBus RTL-SDR tuner R820T2 (Russian)](https://eax.me/r820t2-module/)
 * [3 Oct 2018 - HydraBus/HydraNFC "How to steal money from a contactless card and Apple Pay" zhovner/HABR (Russian)](https://habr.com/post/422551/)
