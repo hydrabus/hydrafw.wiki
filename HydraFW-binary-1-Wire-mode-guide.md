@@ -5,7 +5,7 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 ## Commands
 Once the raw-wire mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` Mode identification. Returns `1W01`
+- `0b00000001` Mode identification. Returns `1W01`
 - `0b00000010` Bus reset
 - `0b00000100` Read byte
 - `0b0001xxxx` Bulk raw-wire transfer
