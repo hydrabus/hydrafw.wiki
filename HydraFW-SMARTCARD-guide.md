@@ -118,7 +118,19 @@ PA8  <--> | CLK |     |  IO | <--> PB6
 
 ### **Protocol interaction example usage SMARTCARD1 write:**
 ```
-TBD
+> smartcard 
+Device: SMARTCARD1
+Speed: 9600 bps
+Parity: even
+Stop bits: 1.5
+Convention: normal
+Prescaler: 12 / 3.50mhz
+smartcard1> atr
+Timing information:
+Fi=372, Di=4, 93 cycles/ETU
+37634 bits/s at 3.50mhz, 53763 bits/s for fMax=5 MHz)
+3B 9F 13 81 B1 80 37 1F  03 80 31 F8 69 4D 54 43  |  ;.....7...1.iMTC 
+4F 53 70 02 01 02 81 07  86                       |  OSp...... 
 ```
 
 ## Additional informations about SMARTCARD
