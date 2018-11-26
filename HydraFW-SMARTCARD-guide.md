@@ -102,6 +102,19 @@ Any combination is fine, delimiter is required between each number/command, Exam
 
 `_` Toggle CMDVCC pin low
 
+### **Wiring guide**
+Hydrabus <--> smartcard interface can be connected with the following schema :
+```
+           _________________
+3.3v <--> | VCC |       GND | <--> GND
+          |-----|     |-----|
+PA6  <--> | RST |     |     |
+          |-----|     |-----|
+PA8  <--> | CLK |     |  IO | <--> PB6
+          |-----|     |-----|
+          |_____|_____|_____|
+```
+`CD` pin (PA7) is used to connect to the *Card Detect* pins of a smartcard socket.
 
 ### **Protocol interaction example usage SMARTCARD1 write:**
 ```
