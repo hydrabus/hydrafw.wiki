@@ -14,6 +14,7 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
   - JTAG/[OpenOCD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide) (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/hydrabus/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
   - CAN (Since [da87a52f0078185c5a3df9d2279181216ec442a1](https://github.com/hydrabus/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1))
   - PIN (Since [e9451c71dfbe44fe5623be493c0cfa1c307aae29](https://github.com/hydrabus/hydrafw/commit/e9451c71dfbe44fe5623be493c0cfa1c307aae29))
+  - NAND Flash (Since [0685c439a9765073dd5848872f7f174ed7bbe8aa](https://github.com/hydrabus/hydrafw/commit/0685c439a9765073dd5848872f7f174ed7bbe8aa))
   - SMARTCARD (Since [e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e))
 
 **Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
