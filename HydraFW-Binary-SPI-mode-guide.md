@@ -5,7 +5,7 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 ## Commands
 Once the SPI mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` Mode identification. Returns `SPI1`
+- `0b00000001` Mode identification. Returns `SPI1`
 - `0b00000010` Puts the CS pin low. Returns `0x01`
 - `0b00000011` Puts the CS pin high. Returns `0x01`
 - `0b00000100` Write-then-read (see below)
