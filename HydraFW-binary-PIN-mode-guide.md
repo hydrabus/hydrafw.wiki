@@ -7,7 +7,7 @@ This mode allows to freely control the HydraBus pins PA0 to PA7 (also called GPI
 ## Commands
 Once the PIN mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
-- `0b00000010` Mode identification. Returns `PIN1`
+- `0b00000001` Mode identification. Returns `PIN1`
 - `0b00000010` Read all pin
 - `0b00000011` Set pin mode on selected pins
 - `0b00000100` Disable pull on selected pins
