@@ -14,7 +14,7 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
   - JTAG/[OpenOCD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide) (Since [f5350d1e25358f6e86d496d035a172ea5c7baa81](https://github.com/hydrabus/hydrafw/commit/f5350d1e25358f6e86d496d035a172ea5c7baa81))
   - CAN (Since [da87a52f0078185c5a3df9d2279181216ec442a1](https://github.com/hydrabus/hydrafw/commit/da87a52f0078185c5a3df9d2279181216ec442a1))
   - PIN (Since [e9451c71dfbe44fe5623be493c0cfa1c307aae29](https://github.com/hydrabus/hydrafw/commit/e9451c71dfbe44fe5623be493c0cfa1c307aae29))
-  - CAN (Since [2a776ba08dec93240f3ef9504aa0fddfe307270a](https://github.com/hydrabus/hydrafw/commit/2a776ba08dec93240f3ef9504aa0fddfe307270a))
+  - SMARTCARD (Since [e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e))
 
 **Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
 
@@ -32,6 +32,8 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000110` JTAG mode. Returns `OCD1`
 - `0b00001000` [CAN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) Returns `CAN1`
 - `0b00001001` [PIN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) Returns `PIN1`
+- `0b00001010` [NAND mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide) Returns `FLA1`
+- `0b00001011` [SMARTCARD mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide) Returns `CRD1`
 - `0b00001111` Returns to console mode.
 
 ## Related information
