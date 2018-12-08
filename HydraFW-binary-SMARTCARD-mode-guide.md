@@ -16,7 +16,7 @@ Once the SMARTCARD mode has been selected, the following commands are available 
 
 ## Command details
 ### Set SMARTCARD speed (`01100000`)
-This command sets the SMARTCARD device bitrate. It must be followed by 4 bytes, representing the speed in bauds.
+This command sets the SMARTCARD device bitrate. It must be followed by 4 bytes, representing the speed in bauds (little-endian).
 This commands returns `0x01` if successful, `0x00` in case of error.
 
 ### Write-then-read operation (`0b00000100`)
