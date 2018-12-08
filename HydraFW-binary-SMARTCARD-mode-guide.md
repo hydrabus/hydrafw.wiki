@@ -11,7 +11,7 @@ Once the SMARTCARD mode has been selected, the following commands are available 
 - `0b00000100` Write-then-read (see below)
 - `0b00000110` Set CLK prescaler (see below)
 - `0b00000111` Set Guard Time (see below)
-- `0b0110xxxx` Set SMARTCARD speed
+- `0b01100000` Set SMARTCARD speed
 - `0b1000wxyz` Configure SMARTCARD port
 
 ## Command details
