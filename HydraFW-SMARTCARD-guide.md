@@ -3,7 +3,7 @@
 ```
 Bus: Similar to UART (universal asynchronous receiver transmitter) but half duplex.
 Connections: Up to 5 pins and ground.
-Output types: 1.8volt, 3V & 5V (By default we support only 3v3 else it will required a shield)
+Output types: 1.8volt, 3V & 5V (By default we support only 3v3 else it will requires a shield)
 normal output, or open drain
 (pull-up/pull-down resistors integrated in MCU or external).
 Pull-up resistors: required for open collector output mode (2K – 10K).
@@ -138,3 +138,5 @@ Fi=372, Di=4, 93 cycles/ETU
 * [Wikipedia Smart_card](https://en.wikipedia.org/wiki/Smart_card)
 * [Wikipedia ISO/IEC_7816](https://en.wikipedia.org/wiki/ISO/IEC_7816)
 * [Designing a smartcard interface using an STM32F0xx microcontroller (AN4100)](https://www.st.com/resource/en/application_note/dm00053351.pdf)
+* [What is a Smart Card (embeddedsecuritynews.com)](https://embeddedsecuritynews.com/2017/02/what-is-a-smart-card/)
+* [How a Smart Card is Made Part1 to 4 (embeddedsecuritynews.com)](https://embeddedsecuritynews.com/2017/03/how-a-smart-card-is-made-part-1/)
