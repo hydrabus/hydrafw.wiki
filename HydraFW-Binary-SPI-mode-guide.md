@@ -17,7 +17,6 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b01000000` configure peripherals
 - `0b01100xxx` Set SPI speed
 - `0b10000xyz` Configure SPI port
-- `0b00000001` Displays mode string. Responds with "SPI1"
 - `0b00000110` AVR commands
 - `0b0100000x` Configure SPI peripheral
 
