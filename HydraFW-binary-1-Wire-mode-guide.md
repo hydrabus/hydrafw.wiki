@@ -11,7 +11,7 @@ Once the raw-wire mode has been selected, the following commands are available :
 - `0b0001xxxx` Bulk raw-wire transfer
 
 ## Command details
-###Bus reset (`0b00000010`)
+### Bus reset (`0b00000010`)
 This command sends a bus reset signal on the 1-Wire bus. No value is sent back.
 
 ### Read byte (`0b00000100`)
