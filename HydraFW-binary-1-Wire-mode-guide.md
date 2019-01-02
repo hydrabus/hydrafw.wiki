@@ -19,3 +19,11 @@ This command reads a byte on the 1-Wire bus, and sends it back to the user.
 
 ### Bulk 1-Wire transfer (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). Hydrabus will wait for the defined number of bytes, then send a `0x01` (acknowledge).
+
+### Configure 1-Wire peripheral (`0b01000x00`)
+This allows to set the following parameters : 
+- `x` sets the pull-up resistors (if 1 use internal on-board pull-up resistors about 50Kohm else use external on-board pull-up resistors) 
+
+See https://github.com/hydrabus/hydrafw/wiki/HydraFW-1-wire-guide for explanation.
+
+This commands returns `0x01` if successful, `0x00` in case of error.
