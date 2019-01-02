@@ -37,6 +37,10 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00001011` [SMARTCARD mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide) Returns `CRD1`
 - `0b00001111` Returns to console mode.
 
+### Utilities
+- `0b00010100` Read ADC (PA1). Returns 2 bytes with the ADC value (big-endian).
+- `0b00010101` Read ADC (PA1) continuously. Returns ADC values continuously. Stop by sending `0x00`.
+
 ## Related information
 Information about the bus pirate binary mode is available here : 
 http://dangerousprototypes.com/2009/10/09/bus-pirate-raw-bitbang-mode/
