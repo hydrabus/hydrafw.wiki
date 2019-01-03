@@ -10,6 +10,7 @@ Once the UART mode has been selected, the following commands are available :
 - `0b00000001` Mode identification. Returns `ART1`
 - `0b00000010` Start echo UART RX
 - `0b00000011` Stop echo UART RX
+- `0b00000111` Manual baud rate
 - `0b0001xxxx` Bulk UART transfer
 - `0b0110xxxx` Set UART speed
 - `0b1000xx00` Configure UART port (see below)
@@ -18,6 +19,14 @@ Once the UART mode has been selected, the following commands are available :
 ### Start / Stop echo UART RX (`0b00000010` / `0b00000011`)
 Once the local echo is started, each received byte on the UART will be sent to the user. Local echo is stopped by default.
 Returns `0x01`
+
+### Manual baud rate (`0b00000111`)
+> This mode differs from the Bus Pirate.
+
+This command takes 4 bytes, containing the desired baud rate value (big-endian).
+If the selected baud rate is not possible, the UART will be reset to 9600 bauds.
+
+This commands returns `0x01` if successful, `0x00` in case of error.
 
 ### Bulk UART transfer (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte). Hydrabus will read the defined number of bytes, send a `0x01` (acknowledge) after each read bytes.
