@@ -25,7 +25,7 @@ cd ~
 wget $hydrafw_build_url
 unzip $hydrafw_build_name_ext
 mv $hydrafw_build_name hydrafw
-wget https://github.com/hydrabus/hydrafw/blob/master/utils/udev-rules/09-hydrabus.rules -O ~/hydrafw/09-hydrabus.rules
+wget https://raw.githubusercontent.com/hydrabus/hydrafw/master/utils/udev-rules/09-hydrabus.rules -O ~/hydrafw/09-hydrabus.rules
 ```
 
 Alternative way is to build yourself hydrafw see https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux
