@@ -1,5 +1,7 @@
 # OpenOCD mode
 
+This guide is updated towards development firmware 
+
 OpenOCD can be used with the same protocol as the bus pirate. An example configuration file can be : 
 
 ```
