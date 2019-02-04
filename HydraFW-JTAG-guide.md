@@ -9,7 +9,7 @@ Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 ```
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards development firmware 
 
 ## Protocol configuration syntax description:
 
@@ -43,11 +43,7 @@ Bit order: LSB first
 **Hardware Informations:**
 ```
 jtag1> show pins 
-TMS: PB10
-TCK: PB11
-TDI: PB8
-TDO: PB9
-TRST: PB7
+TMS:PB10  TCK:PB11  TDI:PB8  TDO:PB9  TRST:PB7
 ```
 
 ## Protocol interaction syntax description:
@@ -99,14 +95,19 @@ Any combination is fine, delimiter is required between each number/command, Exam
 ### **Protocol interaction example usage JTAG1 to discover JTAG pins:**
 Connect several test pins on the board to analyze on HydraBus PBx pins, and run : 
 ```
-jtag1> brute idcode 12
-Bruteforce on 12 pins.
-Device found. IDCODE : FC300037
-TMS: PB8 TCK: PB9 TDO: PB7
+jtag1> brute idcode 10
+Bruteforce on 10 pins.
+TMS:PB0  TCK:PB3  TDI:Unused  TDO:PB2  TRST:Unused  
 
-jtag1> brute bypass 12
-Bruteforce on 12 pins.
-TMS: PB8 TCK: PB9 TDI: PB6 TDO: PB7
+jtag1> brute bypass 8
+Bruteforce on 8 pins.
+TMS:PB0  TCK:PB3  TDI:PB1  TDO:PB2  TRST:Unused  
+
+jtag1> idcode 
+Device found. IDCODE : 3F0F0F0F
+
+jtag1> bypass 
+Number of devices found : 1
 ```
 
 ## Additional informations about JTAG
