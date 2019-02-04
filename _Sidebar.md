@@ -31,6 +31,7 @@
   * [CAN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide)
   * [SUMP guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)
   * [JTAG guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide)
+    * [OpenOCD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
   * [NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash-guide)
   * [Wiegand guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-guide)
   * [LIN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-LIN-guide)
