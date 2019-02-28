@@ -3,7 +3,7 @@
 ```
 Logic Analyzer
 SUMP protocol
-Up to 16 channels (PC0 -> PC15)
+Up to 16 channels (PC0 -> PC15) (Just a warning as PC8 to PC12 are used by MicroSD with 10K PullUp by default)
 Sampling rate up to 2MHz
 Maximum Voltage: 5.5volts (5volt safe).
 One trigger stage on any channel
