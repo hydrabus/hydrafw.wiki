@@ -57,7 +57,7 @@
     * [Launch NFC sniffer from console](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-guide#launch-nfc-sniffer-from-console)
     * [Autonomous/stand-alone sniffer mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-guide#autonomousstand-alone-sniffer-mode)
     * [Sniffer ISO14443A real-time infinite trace mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#sniffer-iso14443a-with-unique-hard-real-time-infinite-trace-mode)
-  * [Tutorial HydraNFC](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
+  * [Tutorial HydraNFC v1.x TRF7970A](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
     * [Python NFC reader pyNFCReader](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#python-nfc-reader-pynfcreader-for-hydrabushydranfc)
     * [Init GPIO/SPI](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize-gpio--spi-to-communicate-with-trf7970a)
     * [Read ISO15693 Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial#initialize--read-iso15693vicinity-tag)
