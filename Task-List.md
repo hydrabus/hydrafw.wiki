@@ -7,6 +7,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] Smart Card support (Big thanks to the contributors [Baldanos](https://github.com/Baldanos)/[sylvainpelissier](https://github.com/sylvainpelissier)/[Azox](https://github.com/0x8008135))
   - From commit [97ab4b4](https://github.com/hydrabus/hydrafw/commit/97ab4b4d11d7f1809a86373cdf3cd80cabac75f1) up to [e93be6c](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e)
   - Wiki documentation [Smart Card guide(Console)](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide) and [Binary Smart Card guide(Binary mode)](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide)
+- [X] Auxiliary pin support in binary mode
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
@@ -65,6 +66,7 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
   - [-] Nand Flash x16 support (WILL NOT BE SUPPORTED, see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12)) 
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/hydrabus/hydrafw/issues/21))
+- [ ] Auxiliary pin support in CLI mode
 
 ##### HydraNFC specific:
 - [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
