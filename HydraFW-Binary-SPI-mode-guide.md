@@ -19,6 +19,7 @@ Once the SPI mode has been selected, the following commands are available :
 - `0b10000xyz` Configure SPI port
 - `0b00000110` AVR commands
 - `0b0100000x` Configure SPI peripheral
+- `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
 ### Write-then-read operation (`0b00000100` - `0b00000101`)
