@@ -15,7 +15,7 @@ Once the CAN mode has been selected, the following commands are available :
 - `0b0000011x` Set filter value
 - `0b00001xxx` Write CAN packet
 - `0b01100xxx` Set CAN speed
-- `0b11000000` Set CAN timings
+- `0b00010000` Set CAN timings - CHANGED IN [858de3f1fe260b07ad0d0893f3bded5ee730b018](https://github.com/hydrabus/hydrafw/commit/858de3f1fe260b07ad0d0893f3bded5ee730b018)
 
 ## Command details
 ### Read CAN Packet (`0b00000010`)
@@ -73,7 +73,10 @@ The default speed is still 500000 b/s.
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-### Set CAN timings (`0b11000000`)
+### Set CAN timings (`0b00010000`)
+
+> This command changed from `0b11000000` since [858de3f1fe260b07ad0d0893f3bded5ee730b018](https://github.com/hydrabus/hydrafw/commit/858de3f1fe260b07ad0d0893f3bded5ee730b018)
+
 This command takes 3 bytes representing the different Time quanta values.
 
  - Byte 1 sets the *TQ1* value (1 to 15)
