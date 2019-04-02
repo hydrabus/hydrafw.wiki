@@ -13,6 +13,7 @@ Once the SMARTCARD mode has been selected, the following commands are available 
 - `0b00000111` Set Guard Time (see below)
 - `0b01100000` Set SMARTCARD speed
 - `0b1000wxyz` Configure SMARTCARD port
+- `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
 ### Set SMARTCARD speed (`0b01100000`)
