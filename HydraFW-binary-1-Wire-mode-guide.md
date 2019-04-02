@@ -9,6 +9,7 @@ Once the raw-wire mode has been selected, the following commands are available :
 - `0b00000010` Bus reset
 - `0b00000100` Read byte
 - `0b0001xxxx` Bulk raw-wire transfer
+- `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
 ### Bus reset (`0b00000010`)
