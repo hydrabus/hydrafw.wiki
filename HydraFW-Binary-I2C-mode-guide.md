@@ -16,6 +16,7 @@ Once the I2C mode has been selected, the following commands are available :
 - `0b0001xxxx` Bulk I2C write
 - `0b01000x00` Configure I2C peripheral
 - `0b011000xx` Set I2C speed
+- `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
 
