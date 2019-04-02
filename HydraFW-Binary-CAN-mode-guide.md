@@ -16,6 +16,7 @@ Once the CAN mode has been selected, the following commands are available :
 - `0b00001xxx` Write CAN packet
 - `0b01100xxx` Set CAN speed
 - `0b00010000` Set CAN timings - CHANGED IN [858de3f1fe260b07ad0d0893f3bded5ee730b018](https://github.com/hydrabus/hydrafw/commit/858de3f1fe260b07ad0d0893f3bded5ee730b018)
+- `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
 ### Read CAN Packet (`0b00000010`)
