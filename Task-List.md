@@ -105,7 +105,6 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [ ] Tutorial for Eclipse to load project and debug it (Linux)
 
 ### DONE (please test with [HydraFW v0.9](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)):
-- [ ] JTAG (with different MCU/CPU and report what work what do not work ...)
 - [ ] NAND flash mode. To test with more flash memories
 - [ ] Wiegand mode
 - [ ] LIN mode with [HydraLINCAN shield](https://github.com/smillier/HydraLINCAN)
@@ -113,3 +112,4 @@ To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.co
 - [X] 1-Wire scan command with multiple devices
 - [X] AVR flash / dump (do more tests)
 - [X] [Binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide) (to do more tests)
+- [X] JTAG (with different MCU/CPU and report what work what do not work ...)
