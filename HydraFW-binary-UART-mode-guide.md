@@ -14,6 +14,7 @@ Once the UART mode has been selected, the following commands are available :
 - `0b0001xxxx` Bulk UART transfer
 - `0b0110xxxx` Set UART speed
 - `0b1000xx00` Configure UART port (see below)
+- `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
 ### Start / Stop echo UART RX (`0b00000010` / `0b00000011`)
