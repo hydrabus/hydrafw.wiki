@@ -18,6 +18,7 @@ Once the raw-wire mode has been selected, the following commands are available :
 - `0b01000000` Configure peripherals
 - `0b011000xx` Set raw-wire speed
 - `0b10000xy0` Configure raw-wire port
+- `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
 ###Read byte (`0b00000110`)
