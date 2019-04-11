@@ -49,9 +49,9 @@ This commands returns `0x01` if successful, `0x00` in case of error.
 
 ### Configure SMARTCARD port (`0b1000wxyz`)
 This allows to set the following parameters : 
-- `w` sets the clock polarity value (`0` or `1`)
-- `x` sets the stop bits (`0` or `1`)
-- `y` sets the parity bit (`0` = even, `1` = odd)
+- `x` sets the parity bit (`0` = even, `1` = odd)
+- `y` sets the stop bits (`0` or `1`)
+- `z` sets the clock polarity value (`0` or `1`)
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
