@@ -7,7 +7,9 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] Smart Card support (Big thanks to the contributors [Baldanos](https://github.com/Baldanos)/[sylvainpelissier](https://github.com/sylvainpelissier)/[Azox](https://github.com/0x8008135))
   - From commit [97ab4b4](https://github.com/hydrabus/hydrafw/commit/97ab4b4d11d7f1809a86373cdf3cd80cabac75f1) up to [e93be6c](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e)
   - Wiki documentation [Smart Card guide(Console)](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide) and [Binary Smart Card guide(Binary mode)](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide)
+- [X] pyHydrabus Python bindings
 - [X] Auxiliary pin support in binary mode
+- [X] ADC trigger mode
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
@@ -27,22 +29,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - Protection/Debug features(for developer):
   - [ ] Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
   - [ ] Implement advanced stack overflow/underflow protection using M4F MPU
-
-To be checked depending on latest [ChibiOS v16.1.4 or v16.2.0](https://github.com/ChibiOS/ChibiOS) USB CDC driver performances.
-- Implement new USB stack(replace the one from chibios) based on [STM32Cube USB Host/Device](http://www.st.com/web/en/catalog/tools/PF259243)
-  - [ ] Implement for USB1, USB Composite with:
-    - [ ] USB CDC(for terminal)
-    - [ ] Raw Bulk IN/OUT(used for binary mode)
-  - [ ] Implement for USB2, USB Composite with:
-    - [ ] USB CDC(for terminal)
-    - [ ] Raw Bulk IN/OUT(used for binary mode)
-    - [ ] Mass Storage (using microSD card)
-  - [ ] Implement Ctrl-C Abort which work like UBTN press to stop waiting.
-- [ ] Implement new SD card driver(replace the one from chibios) based on [STM32Cube HAL](http://www.st.com/web/en/catalog/tools/PF259243)
-  - [ ] Implement detection & setting of high-speed microSD, in order to set frequency to 48MHz (instead of default 24MHz).
-  - [ ] Check possibility to avoid IRQ and use DMA for microSD access in order to use microSD to read/write during real-time task (SPI/UART/I2C sniffer, read ADC, read GPIO, NFC sniffer/log...)
-- [ ] Implement Binary Mode (Raw Bulk IN/OUT):
-  - [ ] In Host tools(Windows/Linux... using libusb) to communicate with binary mode SPI, I2C, UART.
 
 ##### HydraBus specific:
 - I2C binary mode
