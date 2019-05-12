@@ -10,6 +10,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] pyHydrabus Python bindings
 - [X] Auxiliary pin support in binary mode
 - [X] ADC trigger mode
+- [X] SWD bruteforce
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
