@@ -79,4 +79,3 @@ lto1: internal compiler error: in add_symbol_to_partition_1, at lto/lto-partitio
 Please downgrade your ARM GCC package to a 4.x version
 
 Note: This issue shall be fixed with https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major or more to be confirmed
-https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major
