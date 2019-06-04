@@ -11,6 +11,17 @@ One trigger stage on any channel
 
 This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
+### Configuration options:
+
+**Hardware Informations:**
+
+| Hydrabus pin | SUMP channel |
+|--------------|--------------|
+| PC0 | 0 |
+| PC1 | 1 |
+| ... |
+| PC15 | 15 |
+
 ## Protocol configuration syntax description:
 
 Since this is a binary-only mode, no configuration can be made in the console.
