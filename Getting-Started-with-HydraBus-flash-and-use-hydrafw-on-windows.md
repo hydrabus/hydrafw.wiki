@@ -46,7 +46,7 @@ _Note: If you have error to update the firmware, change USB port or try with an 
 * Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB CDC driver is impossible.
  * Step by step tutorial to disable signed driver on Win8.x:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
- * Retry to install USB CDC driver (from https://github.com/hydrabus/hydrafw/tree/master/driver_usb_cdc)
+ * Retry to install USB CDC driver (from https://github.com/hydrabus/hydrafw/tree/master/utils/windows_usb_driver)
 
 ### Using HydraBus with Putty Terminal on Windows:
 1. In order to communicate with HydraBus (Through USB Virtual COM Port), I recommend the use of [Putty Terminal](http://www.putty.org)
