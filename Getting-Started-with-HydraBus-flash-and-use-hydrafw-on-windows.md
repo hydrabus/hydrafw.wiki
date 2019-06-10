@@ -48,6 +48,7 @@ _Note: If you have error to update the firmware, change USB port or try with an 
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
  * Retry to install USB CDC driver (from https://github.com/hydrabus/hydrafw/tree/master/utils/windows_usb_driver)
    * You can follow this tutorial to explain how to install USB CDC Driver on Windows https://startingelectronics.org/articles/atmel-ARM/SAM-BA-USB-CDC-driver-install/ thanks to choose https://github.com/hydrabus/hydrafw/tree/master/utils/windows_usb_driver
+   * Note: You shall have only one file hydrabus_usb_cdc.inf in its own directory windows_usb_driver before to install the driver (the best is to clone https://github.com/hydrabus/hydrafw/tree/master/utils/windows_usb_driver directory)
 
 ### Using HydraBus with Putty Terminal on Windows:
 1. In order to communicate with HydraBus (Through USB Virtual COM Port), I recommend the use of [Putty Terminal](http://www.putty.org)
