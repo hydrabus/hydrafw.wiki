@@ -150,6 +150,11 @@ Standard baudrate example:
 
 baudrate from 33,600 to 2400 bauds 0% error
 
+Additional information about baudrate error:
+- https://www.robotroom.com/Asynchronous-Serial-Communication-2.html
+- Important information:
+> Therefore, to be fair, each device is only allowed to be less than 2.5% in error, to ensure that the total difference in timing between devices is less than 5%. To provide a safer margin, Atmel recommends a 2% error or less per device. 
+
 ## Additional informations about UART
 
 For more details on UARTprotocol see:
