@@ -22,7 +22,9 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 - `frequency` with floating frequency value (support `k` (for khz), `m` (for mhz) suffix or no suffix)
     - Frequencies available: `50khz`, `100khz`, `400khz`, `1mhz`
 
-- `scan` search I2C device(s) from address 0x01 to address 0x77
+- `scan` search I2C device(s) from address 0x01 to address 0x77 
+  - Note: returned scan hexadecimal value corresponds to I2C 7bits address so it shall be converted to 8bits R or W address before usage
+  - Example: `scan` returned value 0x3c shall be converted to 8bits address 0x78(Write) or 0x79(Read) see https://github.com/hydrabus/hydrafw/issues/102
 
 - `exit` to exit I2C mode
 
