@@ -1,7 +1,9 @@
 The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https://github.com/hydrabus/hydrafw) are used as an open source multi-tool for anyone interested in learning/developping/debugging/hacking/Penetration Testing for basic or advanced embedded hardware.
 
 The MCU is one of the fastest Cortex M4F on the market and is more than 40X faster than an Arduino (STM32F415, 32bits@168MHz=210DMIPS vs Arduino Uno, 8bits@16MHz=5.2DMIPS).
+
 HydraBus can be also used as Test Bench for hardware validation/test with help of embedded python script or native C/C++ firmware and it is a perfect tool for hardware pentesting.
+
 HydraBus is evolutive with the help of “Shield” hardware extensions:
 * NFC 13.56MHz Shield (Reader/Programmer/Emulation...) see [HydraNFC](https://github.com/hydrabus/hydranfc)
 * LIN / Dual CAN Bus Shield see [HydraLINCAN](https://github.com/smillier/HydraLINCAN)
@@ -10,7 +12,7 @@ HydraBus is evolutive with the help of “Shield” hardware extensions:
 
 HydraBus use cases:
 * Communicate with multiple protocols: UART, SPI, I²C, JTAG, SWD, CAN…
-* I²C sniffing with sigrok/pulseview in logic analyzer mode (which I want to write about in a future post!)
+* I²C sniffing with [sigrok](https://sigrok.org)/[PulseView](https://sigrok.org/wiki/PulseView) in logic analyzer mode (using [SUMP protocol](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)) 
 * Python scripting using the binary interface (we will probably discuss this in another post too)
 * Save/Read data to/from micro SD card
 * USB OTG port
