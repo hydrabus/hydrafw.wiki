@@ -1,4 +1,4 @@
-The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https://github.com/hydrabus/hydrafw) are used as an open source multi-tool for anyone interested in learning/developping/debugging/hacking/Penetration Testing for basic or advanced embedded hardware.
+The [HydraBus (hardware)](https://hydrabus.com/hydrabus-1-0-specifications) with [HydraFW (firmware)](https://github.com/hydrabus/hydrafw) are used as an open source multi-tool for anyone interested in learning/developping/debugging/hacking/Penetration Testing for basic or advanced embedded hardware.
 
 The MCU is one of the fastest Cortex M4F on the market and is more than 40X faster than an Arduino (STM32F415, 32bits@168MHz=210DMIPS vs Arduino Uno, 8bits@16MHz=5.2DMIPS).
 
