@@ -11,10 +11,12 @@ HydraBus is evolutive with the help of “Shield” hardware extensions:
 * SPI/I2C SOIC8 EEPROM (Reader/Programmer) Shield see [HydraEEPROM](https://github.com/Baldanos/HydraEEPROM)
 
 HydraBus use cases:
-* Communicate with multiple protocols: UART, SPI, I²C, JTAG, SWD, CAN…
+* Communicate with multiple protocols/hardware: 
+  *  [1-wire](https://github.com/hydrabus/hydrafw/wiki/HydraFW-1-wire-guide), [2-wire](https://github.com/hydrabus/hydrafw/wiki/HydraFW-2wire-guide), [3-wire](https://github.com/hydrabus/hydrafw/wiki/HydraFW-3wire-guide), [UART](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide), [SPI](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide), [I²C](https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide), [JTAG/SWD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide), [CAN](https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide), [SMARTCARD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide) …
+
 * I²C sniffing with [sigrok](https://sigrok.org)/[PulseView](https://sigrok.org/wiki/PulseView) in logic analyzer mode (using [SUMP protocol](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)) 
-* Python scripting using the binary interface (we will probably discuss this in another post too)
-* Save/Read data to/from micro SD card
+* Python scripting using the [Binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide)
+* Save/Read data to/from [micro SD card](https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands)
 * USB OTG port
 ...
 
