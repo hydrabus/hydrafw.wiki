@@ -28,6 +28,8 @@ Video related to HydraBus / HydraNFC:
   * See also https://lab401.com/development/16-hydrabus.html
 
 Press/Blogs related to HydraBus/HydraNFC:
+* [31 Jul 2019 SWD part 2 : the MEM-AP (Nicolas Oberli)](https://research.kudelskisecurity.com/2019/07/31/swd-part-2-the-mem-ap)
+* [16 May 2019 SWD – ARM’s alternative to JTAG (Nicolas Oberli)](https://research.kudelskisecurity.com/2019/05/16/swd-arms-alternative-to-jtag)
 * [24 Oct 2018 - Hackaday building-a-proof-of-concept-hardware-implant](https://hackaday.com/2018/10/24/building-a-proof-of-concept-hardware-implant)
   * [14 Nov 2018 Video BlackAlps 2018: Build Your Own Hardware Implant - Nicolas Oberli](https://www.youtube.com/watch?v=28iSZRN30rw)
 * [23 Oct 2018 - kudelskisecurity build-your-own-hardware-implant](https://research.kudelskisecurity.com/2018/10/23/build-your-own-hardware-implant)
