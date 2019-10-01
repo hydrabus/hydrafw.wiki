@@ -108,9 +108,9 @@ Bit order: MSB first
 
 `trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
 
-`cs on` or `[` Chip select(CS) enable/active (low=state 0/GND).
+`cs-on` or `[` Chip select(CS) enable/active (low=state 0/GND).
 
-`cs off` or `]` Chip select(CS) disable (high=state +3.3V).
+`cs-off` or `]` Chip select(CS) disable (high=state +3.3V).
 
 `r` or `read` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads)
 
