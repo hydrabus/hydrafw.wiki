@@ -17,6 +17,7 @@
 # Firmware (hydrafw) guides
   * [CHANGELOG](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md)
   * [Console commands](https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands)
+  * [Bus interaction commands](https://github.com/hydrabus/hydrafw/wiki/Bus-interaction-commands)
   * [Trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
   * [ADC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-ADC-guide)
   * [DAC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-DAC-guide)
