@@ -106,39 +106,13 @@ Bit order: MSB first
 
 ## Protocol interaction syntax description:
 
+[Bus interaction commands](https://github.com/hydrabus/hydrafw/wiki/Bus-interaction-commands)
+
 `trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
 
 `cs-on` or `[` Chip select(CS) enable/active (low=state 0/GND).
 
 `cs-off` or `]` Chip select(CS) disable (high=state +3.3V).
-
-`r` or `read` Read one byte by sending dummy byte (0xff). (r:1…255 for bulk reads)
-
-`hd` Read one byte by sending dummy byte (0xff). (hd:1…4294967295 for bulk reads). Displays a hexdump of the result (See [Hexdump guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Hex-dump-guide))
-
-`w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
-
-`0` Write this Octal value. Format is prefixed by a 0 (values from 000 to 077)
-
-`0b` Write this Binary value. Format is 0b00000000 for a byte, but partial bytes are also fine: 0b1001
-
-`0x` Write this Hexadecimal value. Format is 0x01. Partial bytes are fine: 0xA. A-F can be lower-case or capital letters
-
-`0-255` Write this decimal value. Any number not preceded by 0x, or 0b is interpreted as a decimal value
-
-`"` Write an ASCII-encoded string
-
-Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same value 10 in this example)
-
-`space` Value delimiter.
-Use a space to separate numbers/commands.
-Any combination is fine, delimiter is required between each number/command, example: `[ 0x1 0xff 0 10 0b11 077 ]`
-
-`&` Delay 1uS. (&:1…1000000 for multiple delays)
-
-`%` Delay 1mS. (%:1…1000000 for multiple delays)
-
-`~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
 ### **Protocol interaction example usage SPI1 write/read:**
 ```
