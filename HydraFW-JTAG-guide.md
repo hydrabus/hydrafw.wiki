@@ -48,25 +48,7 @@ TMS:PB10  TCK:PB11  TDI:PB8  TDO:PB9  TRST:PB7
 
 ## Protocol interaction syntax description:
 
-`r` or `read` Read one packet. (r:1…255 for bulk reads)
-
-`w` or `write` Followed by values to write byte(s). (w:1…255 for bulk writes)
-
-`0` Write this Octal value. Format is prefixed by a 0 (values from 000 to 077)
-
-`0b` Write this binary value. Format is 0b00000000 for a byte, but partial bytes are also fine: 0b1001.
-
-`0x` Write this HEX value. Format is 0x01. Partial bytes are fine: 0xA. A-F can be lower-case or capital letters.
-
-`0-255` Write this decimal value. Any number not preceded by 0x, or 0b is interpreted as a decimal value.
-
-`"` Write an ASCII-encoded string
-
-Write support optional repeat `:` (eg.: 10:1…255 for repeated write of same value 10 in this example)
-
-`space` Value delimiter.
-Use a space to separate numbers/commands.
-Any combination is fine, delimiter is required between each number/command, Example: `0x1 0xff 0 10 0b11 077`
+[Bus interaction commands](https://github.com/hydrabus/hydrafw/wiki/Bus-interaction-commands)
 
 `^` to send one clock tick
 
@@ -85,12 +67,6 @@ Any combination is fine, delimiter is required between each number/command, Exam
 `!` to read TDO with clock tick
 
 `.` to read TDO without clock tick
-
-`&` Delay 1uS. (&:1…1000000 for multiple delays)
-
-`%` Delay 1mS. (%:1…1000000 for multiple delays)
-
-`~` Write a random byte. (~:10 repeats the same random byte 10 times) 
 
 ### **Protocol interaction example usage JTAG1 to discover JTAG pins:**
 Connect several test pins on the board to analyze on HydraBus PBx pins, and run : 
