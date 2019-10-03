@@ -144,3 +144,26 @@ Documentation updated October 22, 2016 using system:
 Laptop Asus N56VZ Intel Core i7-3630QM CPU 2.40GHz, 8GB DDR3
 Tested on Ubuntu 14.04.3 LTS and Ubuntu 16.04.1 LTS
 ```
+### ModemManager Probing
+
+If your system is using **ModemManager** you may have some conflicts because ModemManager will probe your device which commands like:
+```
+AT
+AT+CMEE=1
+```
+
+To prevent that either you have to stop ModemManager daemon with:
+```
+systemctl stop ModemManager
+```
+
+or edit /lib/systemd/system/ModemManager.service and add the line
+```
+Environment="MM_FILTER_RULE_TTY_ACM_INTERFACE=0"
+```
+
+in the [Unit] section. Then restart the daemon:
+```
+systemctl daemon-reload
+systemctl restart ModemManager
+```
