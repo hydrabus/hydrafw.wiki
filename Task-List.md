@@ -11,6 +11,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] Auxiliary pin support in binary mode
 - [X] ADC trigger mode
 - [X] SWD bruteforce
+- [X] CLI syntax improvements (Thanks to [Azox](https://github.com/0x8008135))
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
