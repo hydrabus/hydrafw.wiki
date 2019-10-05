@@ -50,7 +50,7 @@ This commands returns `0x01` if successful, `0x00` in case of error.
 ### Configure SMARTCARD port (`0b10000xyz`)
 This allows to set the following parameters : 
 - `x` sets the parity bit (`0` = even, `1` = odd)
-- `y` sets the stop bits (`0` or `1`)
+- `y` sets the stop bits (`0` (for 0.5 stop bits) or `1` (for 1.5 stop bits))
 - `z` sets the clock polarity value (`0` or `1`)
 
 This commands returns `0x01` if successful, `0x00` in case of error.
