@@ -4,6 +4,48 @@ All commands have to be delimited with spaces.
 
 > Since [19c2fbdd497cc81731aa198a025d15cf8025e3dc](https://github.com/hydrabus/hydrafw/commit/19c2fbdd497cc81731aa198a025d15cf8025e3dc) it is possible to skip the spaces between tokens
 
+#### Compressed mode (allows no space between commands) example:
+
+Example1:
+```
+spi1> [0x1 0xff 0 10 0b11 077]
+/CS ENABLED
+WRITE: 0x01 0xFF 0x00 0x0A 0x03 0x3F 
+/CS DISABLED
+```
+
+Example2:
+```
+spi1> [0x3a:2 0x0f 0b1111 0 1][2:5][0x3b r:4]["hello"]
+/CS ENABLED
+WRITE: 0x3A 0x3A 0x0F 0x0F 0x00 0x01
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x02 0x02 0x02 0x02 0x02
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x3B
+READ: 0x00 0x00 0x00 0x00
+/CS DISABLED
+/CS ENABLED
+WRITE: 0x68 0x65 0x6C 0x6C 0x6F
+/CS DISABLED
+```
+
+#### Compressed mode (allow no space between commands) constraint:
+   * Note: The "compressed" mode (multiple commands without space) is decompressed internally so it will not allow to enter more "words"
+   * Example with spi compressed commands:
+```
+spi1> "a"]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+```
+   * Output of the spi compressed command:
+```
+Invalid command.
+"a ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ]]]]]]]]]]]]]]]]]]
+-------------------------------------------------------------------------------------------------------------^
+```
+   * We see internally it decompress the commands ] and add space and so we see it exceed max line length in that case it is why it returns Invalid command and show where is the max.
+
 #### Example
 ```
 spi1> [ 0x1 0xff 0 10 0b11 077 ]
