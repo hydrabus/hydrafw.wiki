@@ -6,7 +6,7 @@ All commands have to be delimited with spaces.
 
 #### Compressed mode (allows no space between commands) example:
 
-Example1:
+Example1 Compressed mode:
 ```
 spi1> [0x1 0xff 0 10 0b11 077]
 /CS ENABLED
@@ -14,7 +14,7 @@ WRITE: 0x01 0xFF 0x00 0x0A 0x03 0x3F
 /CS DISABLED
 ```
 
-Example2:
+Example2 Compressed mode:
 ```
 spi1> [0x3a:2 0x0f 0b1111 0 1][2:5][0x3b r:4]["hello"]
 /CS ENABLED
@@ -46,7 +46,7 @@ Invalid command.
 ```
    * We see internally it decompress the commands `]` and add `space` and so we see it exceed max line length in that case it is why it returns Invalid command and show where is the max.
 
-#### Example
+#### Example non compressed mode
 ```
 spi1> [ 0x1 0xff 0 10 0b11 077 ]
 /CS ENABLED
