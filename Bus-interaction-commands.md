@@ -104,6 +104,9 @@ Followed by values to write byte(s).
 ```
 spi1> write 0xcc
 WRITE: 0xCC
+
+spi1> w 0xcc
+WRITE: 0xCC
 ```
 
 ## Multiple writes
