@@ -12,7 +12,7 @@ Once the SMARTCARD mode has been selected, the following commands are available 
 - `0b00000110` Set CLK prescaler (see below)
 - `0b00000111` Set Guard Time (see below)
 - `0b01100000` Set SMARTCARD speed
-- `0b1000wxyz` Configure SMARTCARD port
+- `0b10000xyz` Configure SMARTCARD port
 - `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
@@ -47,7 +47,7 @@ This commands reads one byte, and sets the guard time value accordingly.
 This commands returns `0x01` if successful, `0x00` in case of error.
 
 
-### Configure SMARTCARD port (`0b1000wxyz`)
+### Configure SMARTCARD port (`0b10000xyz`)
 This allows to set the following parameters : 
 - `x` sets the parity bit (`0` = even, `1` = odd)
 - `y` sets the stop bits (`0` or `1`)
