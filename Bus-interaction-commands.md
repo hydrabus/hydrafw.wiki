@@ -2,7 +2,7 @@
 
 All commands have to be delimited with spaces.
 
-> Since [19c2fbdd497cc81731aa198a025d15cf8025e3dc](https://github.com/hydrabus/hydrafw/commit/19c2fbdd497cc81731aa198a025d15cf8025e3dc) it is possible to skip the spaces between tokens
+> Since [19c2fbdd497cc81731aa198a025d15cf8025e3dc](https://github.com/hydrabus/hydrafw/commit/19c2fbdd497cc81731aa198a025d15cf8025e3dc) it is possible to skip the spaces between tokens we also call that Compressed mode
 
 #### Compressed mode (allows no space between commands) example:
 
@@ -44,7 +44,7 @@ Invalid command.
 "a ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ]]]]]]]]]]]]]]]]]]
 -------------------------------------------------------------------------------------------------------------^
 ```
-   * We see internally it decompress the commands ] and add space and so we see it exceed max line length in that case it is why it returns Invalid command and show where is the max.
+   * We see internally it decompress the commands `]` and add `space` and so we see it exceed max line length in that case it is why it returns Invalid command and show where is the max.
 
 #### Example
 ```
