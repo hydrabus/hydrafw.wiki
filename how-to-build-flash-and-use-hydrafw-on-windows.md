@@ -8,9 +8,9 @@
 
 ### Prerequisites for Windows (install git, python and clone hydrafw):
 * Install git from http://msysgit.github.io
-* Install Python 2.7.x see https://www.python.org/downloads/windows
-    *  Default Install: `C:\Python27\`
-    *  Add in environment variable `PATH` the path to Default Install: `C:\Python27\`
+* Install Python 3.x see https://www.python.org/downloads/windows
+    *  Default Install Example: `C:\Python3\`
+    *  Add in environment variable `PATH` the path to Default Install: `C:\Python3\`
 * Open a Command Prompt window (`cmd.exe`) and type following commands:
 ```
     git clone https://github.com/hydrabus/hydrafw.git hydrafw
@@ -20,7 +20,7 @@
     cd ./scripts
     python get-pip.py
     python -m pip install GitPython --upgrade
-    python -m pip install intelhex --upgrade --allow-external intelhex --allow-unverified intelhex
+    python -m pip install intelhex --upgrade
 ```
 
 
