@@ -141,8 +141,14 @@ Tests & informations from Philippe Teuwen Wiki:
 http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
 
 Recommended USB High Speed to UART interface (for realtime data input/output using High Speed UART):
-- FTDI C32HM-DDHSL-0 (3.3V Output Level, 0.5M cable)
+- FTDI C232HM-DDHSL-0 (3.3V Output Level, 0.5M cable)
 See http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
-- I recommend to use FTDI C32HM-DDHSL-0 cable with 6MegaBaud (8N1) settings on both side (tested with HydraBus uart1 bridge & FTDI C32HM-DDHSL-0)
+- I recommend to use FTDI C32HM-DDHSL-0 cable with 6MegaBaud (8N1) settings on both side (tested with HydraBus uart1 bridge & FTDI C232HM-DDHSL-0)
+- Datasheet: https://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HD_UART_CABLE.pdf
+- FTDI C232HM-DDHSL-0 => Cable Signal => Orange = Pin Number 2 = TXD <=> HydraBus PA10 RX (USART1).
+- FTDI C232HM-DDHSL-0 => Cable Signal => Yellow = Pin Number 3 = RXD <=> HydraBus PA9 TX (USART1).
+  - Note1: FTDI C232HM-DDHSL-0 Baudrate of 8.4MBaud is possible when setting the FTDI C232HM-DDHSL-0 to any value greater or equal to 6.3MBauds.
+  - Note2: FTDI C232HM-DDHSL-0 Baudrate of 8.4MBaud DutyCycle is 46.4% / 53.6% or the reverse so up to +/-3.6% error/variation but still works with HydraBus configured @8.4MBauds.
+  - Warning: FTDI C232HM-DDHSL-0 Baudrate values like 6.2MBauds, 6.6MBauds, 7.1MBauds, 7.7MBauds set the FTDI Baudrate to 115.2KBauds.
 
 - FTDI C232HM-EDHSL-0 (5V Output Level, 0.5M cable) => Not tested
