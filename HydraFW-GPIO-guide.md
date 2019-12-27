@@ -58,6 +58,25 @@ PC0     1
 PC1     1
 ```
 
+Since HydraFW v0.9 Beta commit [19c2fbd](https://github.com/hydrabus/hydrafw/commit/19c2fbdd497cc81731aa198a025d15cf8025e3dc) it is possible to skip the spaces between tokens we also call that Compressed mode but it is also mandatory to add quotes for each `<string>` so now it is mandatory to add quotes like that:
+```
+> gpio "pa3" "pb11" mode out off
+Clearing PA3 PB11
+
+> gpio "pa2" "pc0-1" mode out on
+Setting PA2 PC0 PC1
+
+> gpio "pb11" mode out on
+Setting PB11
+
+> gpio "pa2-3" "pc0-1" "pb11" r
+PA2     1
+PA3     0
+PB11    1
+PC0     1
+PC1     1
+```
+
 ### Warning with PA9 in open-drain with internal pull up on
 ```
 > gpio pa9 mode open-drain pull up on
