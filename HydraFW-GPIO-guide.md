@@ -18,9 +18,9 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 
 ## GPIO configuration syntax description:
 
-`Configuration: gpio <PA0-15, PB0-11, PC0-15, PA*> <mode (in/out/open-drain)> [pull (up/down/floating)]`
+`Configuration: gpio <"PA0-15", "PB0-11", "PC0-15", "PA*"> <mode (in/out/open-drain)> [pull (up/down/floating)]`
 
-`Interaction: gpio <PA0-15, PB0-11, PC0-15, PA*> [period (nb ms)] <read/continuous> or <on/off>`
+`Interaction: gpio <"PA0-15", "PB0-11", "PC0-15", "PA*"> [period (nb ms)] <read/continuous> or <on/off>`
 
 Syntax:
 - `<string>` One or more GPIO pins PA0-15, PB0-11, PC0-15, PA*
