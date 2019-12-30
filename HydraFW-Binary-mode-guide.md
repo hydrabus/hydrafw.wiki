@@ -40,6 +40,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 ### Utilities
 - `0b00010100` Read ADC (PA1). Returns 2 bytes with the ADC value (big-endian).
 - `0b00010101` Read ADC (PA1) continuously. Returns ADC values continuously. Stop by sending `0x00`.
+- `0b00010110` Read PWM frequency (PC6). Returns frequency in Hz (4 bytes), then duty cycle in % (4 bytes).
 
 ## Related information
 Information about the bus pirate binary mode is available here : 
