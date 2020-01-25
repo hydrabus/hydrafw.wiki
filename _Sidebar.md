@@ -48,7 +48,7 @@
     * [Binary NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide)
     * [Binary SMARTCARD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide)
     * [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
-  * [NFC/HydraNFC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide)
+  * [NFC/HydraNFC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1-guide)
     * [Read UID of an ISO/IEC_14443 Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-of-an-isoiec_14443-tag-only-type-a-limited-to-4bytes-uid)
     * [Read UID and data of a MIFARE Ultralight Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-and-data-of-a-mifare-ultralight-tag)
     * [Read UID of an ISO/IEC 15693 Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide#read-uid-of-an-isoiec-15693-tag)
