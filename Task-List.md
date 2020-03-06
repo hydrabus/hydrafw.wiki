@@ -12,6 +12,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] ADC trigger mode
 - [X] SWD bruteforce
 - [X] CLI syntax improvements (Thanks to [Azox](https://github.com/0x8008135))
+- [X] Auxiliary pin support in CLI mode
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
@@ -54,7 +55,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] Basic Scope up to 3.3V and up to 7.2MSPS/12bits
   - [-] Nand Flash x16 support (WILL NOT BE SUPPORTED, see [Nand support #12](https://github.com/hydrabus/hydrafw/issues/12)) 
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/hydrabus/hydrafw/issues/21))
-- [ ] Auxiliary pin support in CLI mode
 
 ##### HydraNFC specific:
 - [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
