@@ -41,9 +41,7 @@ spi1> "a"]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
    * Output of the spi compressed command:
 ```
 Uncompressed form too big
--------------------------------------------------------------------------------------------------------------^
 ```
-   * We see internally it decompress the commands `]` and add `space` and so we see it exceed max line length in that case it is why it returns Invalid command and show where is the max.
 
 #### Example non compressed mode
 ```
