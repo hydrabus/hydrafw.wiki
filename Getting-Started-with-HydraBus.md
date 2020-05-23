@@ -9,6 +9,7 @@ HydraBus is evolutive with the help of “Shield” hardware extensions:
 * LIN / Dual CAN Bus Shield see [HydraLINCAN](https://github.com/smillier/HydraLINCAN)
 * 8bit Nand Flash (Reader/Programmer) Shield see [HydraFlash](https://github.com/Baldanos/HydraFlash) (see also https://github.com/hydrabus/DumpFlash-Hydrabus)
 * SPI/I2C SOIC8 EEPROM (Reader/Programmer) Shield see [HydraEEPROM](https://github.com/Baldanos/HydraEEPROM)
+* HydraBus v1.0 Shield / Breakout board for ESP-WROOM-32 (ESP32) [HydraESP32](https://github.com/bvernoux/hydraESP32)
 
 HydraBus use cases:
 * Communicate with multiple protocols/hardware: 
