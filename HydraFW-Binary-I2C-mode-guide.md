@@ -55,7 +55,12 @@ The bytes to read/write are in big-endian format.
 More information can be found here : http://dangerousprototypes.com/docs/I2C_(binary)#0x08_-_Write_then_read
 
 ### Sniff all I2C traffic (`0b00001111`)
-To be done
+In this mode, all detected traffic is sent to the bus, using the following syntax:
+ - `[` : Start condition
+ - `]` : Stop condition
+ - `\` followed by a raw byte representing the byte sniffed on the bus. Followed by `+` when an ACK was read or a `-` if a NACK was read.
+
+Send a byte to stop the sniffer. Hydrabus will respond with `0x01` once sniffer is stopped.
 
 ### Bulk I2C write (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte).
