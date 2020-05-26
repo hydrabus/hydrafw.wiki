@@ -26,6 +26,8 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
   - Note: returned scan hexadecimal value corresponds to 7bits I2C address(range 0x01 to 0x77) so it shall be converted to 8bits R or W address before usage.
   - Example: `scan` returned value 0x3c shall be converted to 8bits I2C address 0x78(Write) or 0x79(Read) see https://github.com/hydrabus/hydrafw/issues/102
 
+- `sniff` sniff I2C bus data
+
 - `exit` to exit I2C mode
 
 ```
@@ -67,7 +69,7 @@ Frequency: 400khz (50khz, 100khz, 1mhz)
 
 `stop` or `]` Send I2C Stop condition.
 
-### **Protocol interaction example usage I2C1 write/read:**
+## Protocol interaction example usage I2C1 write/read:
 ```
 i2c1> [ 0x01 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4 [ 0x00 r:4 ]
 I2C START
@@ -79,6 +81,25 @@ READ: 0x00 ACK
 READ: 0x00 ACK
 READ: 0x00 NACK
 I2C STOP
+```
+
+## I2C sniffer
+I2C sniffer allows to spy an I2C bus.
+
+Syntax is the following :
+ - `[` : Start condition
+ - `]` : Stop condition
+ - `0x..` byte value send on the bus. Followed by `+` when an ACK was read or a `-` if a NACK was read.
+
+Example : 
+```
+i2c1> sniff 
+Interrupt by pressing user button.
+
+[0x80+0x00+0x00+]
+[0x80+0x0c+0xaa+]
+[0x80+0x0d+0xaa+]
+[0x80+0xe2+0xff+0x00+0x00+0x00+0x00+0x00+0x00+0x00+]
 ```
 
 ## Additional informations about I2C
