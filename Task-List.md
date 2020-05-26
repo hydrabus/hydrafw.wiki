@@ -13,6 +13,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] SWD bruteforce
 - [X] CLI syntax improvements (Thanks to [Azox](https://github.com/0x8008135))
 - [X] Auxiliary pin support in CLI mode
+- [X] I2C for non intrusive sniffer for SDA line
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
@@ -21,7 +22,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 - Add new utilities:
 
-  - [ ] I2C for non intrusive sniffer for SDA line (with support of /CS)
   - [ ] Multimeter up to 3.3V/7.2MSPS(12bits) with logging in µSD file in real-time.
 
 - Bootloader idea [using official HydraBus (bootloader) OpenMoko USB ID](https://github.com/hydrabus/hydrafw/wiki#hydrabus-usb-vidpid):
@@ -34,8 +34,6 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
   - [ ] Implement advanced stack overflow/underflow protection using M4F MPU
 
 ##### HydraBus specific:
-- I2C binary mode
-  - I2C sniffer (TODO [bbio_i2c_sniff](https://github.com/hydrabus/hydrafw/blob/master/hydrabus/hydrabus_bbio_i2c.c#L45) code)
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
 - [ ] 1-Wire:
