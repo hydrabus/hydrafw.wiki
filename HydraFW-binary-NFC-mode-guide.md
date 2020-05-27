@@ -10,8 +10,8 @@ Once the NFC mode has been selected, the following commands are available :
 - `0b00000011` Switch RF on
 - `0b00000100` Send bits (see below)
 - `0b00000101` Send bytes (see below)
-- `0b00000110` Set mode to ISO 14443A
-- `0b00000111` Set mode to ISO 15693
+- `0b00000110` Set mode to ISO 14443A Reader
+- `0b00000111` Set mode to ISO 15693 Reader
 - `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
