@@ -1,4 +1,4 @@
-# HydraFW binary NFC mode guide
+# HydraFW binary NFC Reader mode guide
 
 This guide is updated towards development firmware
 
