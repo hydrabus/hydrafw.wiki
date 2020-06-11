@@ -237,11 +237,11 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 
   - UART FTDI C232HM-DDHSL-0 to HydraBus connection:
 
-    | C32HM-DDHSL-0 Pin | HydraBus Pin    |
+    | C232HM-DDHSL-0 Pin | HydraBus Pin    |
     |-------------------|-----------------|
     | Yellow ADBUS1 RX  | PA9 / USART1_TX |
     | Black GND         | GND (near PA9)  |
-
+  <img src="http://hydrabus.com/hydratool/FTDI_C232HM-DDHSL-0_UART.png" width="716" height="352" />
   <img src="https://hydrabus.com/wp-content/uploads/2016/10/HydraBus_HydraNFC_FTDI_C232HM_DDHSL-0_lowres.jpg" width="520" height="292" />
 
 ## 2) PC software required
