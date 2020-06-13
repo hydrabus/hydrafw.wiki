@@ -35,7 +35,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00001001` [PIN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) Returns `PIN1`
 - `0b00001010` [NAND mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide) Returns `FLA1`
 - `0b00001011` [SMARTCARD mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide) Returns `CRD1`
-- `0b00001111` Returns to console mode.
+- `0b00001111` Returns to console mode. (Ctrl-O (SI) can be pressed if you need to exit Binary Mode from a Console Terminal app). Returns `Hydrabus`
 
 ### Utilities
 - `0b00010100` Read ADC (PA1). Returns 2 bytes with the ADC value (big-endian).
