@@ -24,7 +24,6 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
 
-
 - `exit` to exit 2-wire mode
 
 ```
@@ -56,6 +55,15 @@ twowire1> frequency 500k show
 Device: twowire1
 Frequency : 500000Hz
 ```
+
+## SWD interaction
+
+2-wire is also used to implement SWD protocol. From the CLI, two commands are available for SWD discovery : 
+
+ - `idcode` will send a JTAG-to-SWD reset, then query the SWD debug port IDR.
+ - `brute <integer>` is used to discover SWD interfaces on unknown devices.
+
+Once identified, the SWD interface can be used using [OpenOCD mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
 
 ## Protocol interaction syntax description:
 
