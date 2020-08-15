@@ -259,6 +259,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
   * You can also use hydratool and click on the Terminal icon(toolTip display 2nd Terminal) and select the HydraBus COM port and **Apply** then enter the command `nfc sniff bin frame-time`
   * Now the HydraBus is in HydraNFC sniffer mode and any NFC Type A activity is captured in real-time and transmitted over FTDI UART to USB @8.4Mbauds
   * Note: Using FTDI interface C232HM-DDHSL-0 @8.4Mbauds is experimental and can be unreliable/not working with some FTDI interface C232HM-DDHSL-0 because FTDI C232HM-DDHSL-0 Baudrate in theory is limited to 6MBauds and when using 8.4MBaud (Frequency variation between 7.7MHz to 8.5MHz) with DutyCycle is 46.4% / 53.6%  or the reverse so up to +/-3.6% error/variation but still works with HydraBus configured @8.4MBauds.
+  * For more details see the tests done https://github.com/hydrabus/hydrafw/issues/112#issuecomment-579937105
 
 ### 3-2) Configure the serial port in [hydratool](https://github.com/hydrabus/hydratool) 
 * In main Window called "HydraNFC real-time sniffer" press settings icon to configure the COM port linked to the FTDI interface C232HM-DDHSL-0 connected to your PC
