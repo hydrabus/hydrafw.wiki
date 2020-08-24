@@ -5,7 +5,7 @@ The MCU is one of the fastest Cortex M4F on the market and is more than 40X fast
 HydraBus can be also used as Test Bench for hardware validation/test with help of embedded python script or native C/C++ firmware and it is a perfect tool for hardware pentesting.
 
 HydraBus is evolutive with the help of “Shield” hardware extensions:
-* NFC 13.56MHz Shield (Reader/Programmer/Emulation...) see [HydraNFC](https://github.com/hydrabus/hydranfc)
+* NFC 13.56MHz Shield (Reader/Programmer/Emulation...) see [HydraNFC Shield v2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2)
 * LIN / Dual CAN Bus Shield see [HydraLINCAN](https://github.com/smillier/HydraLINCAN)
 * 8bit Nand Flash (Reader/Programmer) Shield see [HydraFlash](https://github.com/Baldanos/HydraFlash) (see also https://github.com/hydrabus/DumpFlash-Hydrabus)
 * SPI/I2C SOIC8 EEPROM (Reader/Programmer) Shield see [HydraEEPROM](https://github.com/Baldanos/HydraEEPROM)
