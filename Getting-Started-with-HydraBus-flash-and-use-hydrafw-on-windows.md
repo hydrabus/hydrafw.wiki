@@ -40,10 +40,13 @@ _Note: If you have error to update the firmware, change USB port or try with an 
 
 #### 6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
 #### 7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
- When hydrafw is running and connected on a Windows XP, Vista, 7 & 8, 
+
+## Important: **Since firmware commit [44d5d09](https://github.com/hydrabus/hydrafw/commit/44d5d0962d7e6ab6edbc50a3a93e37a1e3409576) Windows 10 and 8 automatically use the standard usbser.sys USB driver, so no any driver shall be manually installed for more details see https://github.com/hydrabus/hydrafw/commit/44d5d0962d7e6ab6edbc50a3a93e37a1e3409576**
+
+ When hydrafw is running and connected on a Windows XP, Vista, 7, 
  you need to install HydraBus Virtual COM Port Driver (only the first time) from: 
  [https://github.com/hydrabus/hydrafw/tree/master/utils/windows_usb_driver](https://github.com/hydrabus/hydrafw/tree/master/utils/windows_usb_driver)
-* Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB CDC driver is impossible.
+* Also depending on Windows system especially windows 8 it is required to disable signed driver else install of USB CDC driver is impossible.
  * Step by step tutorial to disable signed driver on Win8.x:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
  * Retry to install USB CDC driver (from https://github.com/hydrabus/hydrafw/tree/master/utils/windows_usb_driver)
