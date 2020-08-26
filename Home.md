@@ -19,6 +19,7 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 * Firmware (HydraFW):
   * [HydraFW console commands](https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands)
   * [HydraFW binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide)
+  * [Tutorial How to ReadWrite SPIFlash with FlashROM and HydraBus](https://github.com/hydrabus/hydrafw/blob/master/contrib/How%20to%20ReadWrite%20SPIFlash%20with%20FlashROM%20and%20HydraBus.pdf)
   * [Tutorial HydraNFC](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial)
 
 ## How to Help
