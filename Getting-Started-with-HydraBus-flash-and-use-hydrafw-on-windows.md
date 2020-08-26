@@ -27,8 +27,8 @@ If windows have problem to detect the device use an **External** USB1.1 or 2.0 H
 1. Download and Extract archive STSW-STM32080 from URL: [http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916](http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916)
 * When archive STSW-STM32080 is extracted follow readme.txt (in root dir) to install USB DFU driver and other tools.
 
-* Also depending on Windows system especially windows 8 or 8.1 it is required to disable signed driver else install of USB DFU Driver is impossible.
-  * Step by step tutorial to disable signed driver on Win8.x:
+* Also depending on Windows system especially Windows 8 it is required to disable signed driver else install of USB DFU Driver is impossible.
+  * Step by step tutorial to disable signed driver on Windows 8:
 [https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
   * Then repeat previous step to install USB DFU driver and other tools.
 
