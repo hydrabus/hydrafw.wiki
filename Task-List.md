@@ -15,6 +15,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] Auxiliary pin support in CLI mode
 - [X] I2C for non intrusive sniffer for SDA line
 - [X] Binary NFC mode (Thanks to [gvinet](https://github.com/gvinet/))
+- [X] Serprog mode
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
