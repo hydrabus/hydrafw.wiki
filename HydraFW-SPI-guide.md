@@ -181,6 +181,8 @@ Found Unknown flash chip "SFDP-capable chip" (4096 kB, SPI) on serprog.
 Reading flash... done.
 ```
 
+For more information about `flashrom` usage, check out its man page : `man flashrom`
+
 ## Additional informations about SPI
 
 For more details on SPI protocol see:
