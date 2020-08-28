@@ -165,28 +165,20 @@ flashrom -p serprog:dev=<serial port>
 
 ### Example output
 
+Dump the content os a SPI EEPROM : 
+
 ```
-> flashrom -VV -p serprog:dev=/dev/hydrabus
+$ flashrom -p serprog:dev=/dev/hydrabus -r /tmp/dump.bin
 flashrom v1.2 on Linux 5.8.3-arch1-1 (x86_64)
 flashrom is free software, get the source code at https://flashrom.org
 
-flashrom was built with libpci 3.6.4, GCC 9.3.0, little endian
-Command line (3 args): flashrom -VV -p serprog:dev=/dev/hydrabus
 Using clock_gettime for delay loops (clk_id: 1, resolution: 1ns).
-Initializing serprog programmer
-No baudrate specified, using the hardware's defaults.
-serprog: connected - attempting to synchronize
-..
-serprog: Synchronized
-serprog: Interface version ok.
-serprog: Bus support: parallel=off, LPC=off, FWH=off, SPI=on
-serprog: Maximum write-n length is 4096
-serprog: Maximum read-n length is 4096
 serprog: Programmer name is "Hydrabus"
-serprog: Serial buffer size is 16
-serprog: Output drivers enabled
-The following protocols are supported: SPI.
+serprog: requested mapping AT45CS1282 is incompatible: 0x1080000 bytes at 0x00000000fef80000.
 [...]
+===
+Found Unknown flash chip "SFDP-capable chip" (4096 kB, SPI) on serprog.
+Reading flash... done.
 ```
 
 ## Additional informations about SPI
