@@ -145,6 +145,50 @@ READ: 0x00 0x00 0x00 0x00
 /CS DISABLED
 ```
 
+## Flashrom usage
+
+Since [c10868f345027142b0bcea3c76b8ebd8c27d45c0](https://github.com/hydrabus/hydrafw/commit/c10868f345027142b0bcea3c76b8ebd8c27d45c0), it is possible to use Hydrabus with [Flashrom](https://www.flashrom.org/Flashrom) using the  [Serprog protocol](https://github.com/flashrom/flashrom/blob/master/Documentation/serprog-protocol.txt).
+
+### Notes
+
+ * Hydrabus will automatically switch to Serprog mode when running `flashrom`
+ * Only SPI mode is available
+ * Serprog mode uses [SPI2](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#configuration-options)
+ * Hydrabus will stay in Serprog mode after `flashrom` exits. Either reset Hydrabus or press UBTN  to return to console mode.
+ * Changing SPI clock speed is not supported at the moment. Default speed is 21MHz
+
+### Basic usage
+
+```
+flashrom -p serprog:dev=<serial port>
+```
+
+### Example output
+
+```
+> flashrom -VV -p serprog:dev=/dev/hydrabus
+flashrom v1.2 on Linux 5.8.3-arch1-1 (x86_64)
+flashrom is free software, get the source code at https://flashrom.org
+
+flashrom was built with libpci 3.6.4, GCC 9.3.0, little endian
+Command line (3 args): flashrom -VV -p serprog:dev=/dev/hydrabus
+Using clock_gettime for delay loops (clk_id: 1, resolution: 1ns).
+Initializing serprog programmer
+No baudrate specified, using the hardware's defaults.
+serprog: connected - attempting to synchronize
+..
+serprog: Synchronized
+serprog: Interface version ok.
+serprog: Bus support: parallel=off, LPC=off, FWH=off, SPI=on
+serprog: Maximum write-n length is 4096
+serprog: Maximum read-n length is 4096
+serprog: Programmer name is "Hydrabus"
+serprog: Serial buffer size is 16
+serprog: Output drivers enabled
+The following protocols are supported: SPI.
+[...]
+```
+
 ## Additional informations about SPI
 
 For more details on SPI protocol see:
