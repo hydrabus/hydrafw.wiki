@@ -165,7 +165,7 @@ flashrom -p serprog:dev=<serial port>
 
 ### Example output
 
-Dump the content os a SPI EEPROM : 
+Dump the content of a SPI EEPROM : 
 
 ```
 $ flashrom -p serprog:dev=/dev/hydrabus -r /tmp/dump.bin
