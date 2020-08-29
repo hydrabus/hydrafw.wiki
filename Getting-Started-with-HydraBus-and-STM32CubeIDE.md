@@ -106,12 +106,12 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
 
 ### 4-3) Enable HYDRAFW_DEBUG option on the project Debug configuration 
   * Select `hydrafw` project (click on project with right mouse button)
-    * A contextual menu appears, select `properties`
+    * A contextual menu appears, select `Properties`
     ![Project Properties Contextual Menu](STM32CubeIDE_hydrafw_properties.png)
 
+    ![Enable HYDRAFW_DEBUG option](STM32CubeIDE_hydrafw_properties_env_HYDRAFW_DEBUG.png)
     * Click on `C/C++ Build` => `Environment` and select configuration `Debug`
     * Add Variable `HYDRAFW_DEBUG` with value `1`
-    ![Enable HYDRAFW_DEBUG option](STM32CubeIDE_hydrafw_properties_env_HYDRAFW_DEBUG.png)
 
 ## 5) Clean the project
   * Select `hydrafw` project (click on project with right mouse button)
