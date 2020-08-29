@@ -16,7 +16,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] I2C for non intrusive sniffer for SDA line
 - [X] Binary NFC mode (Thanks to [gvinet](https://github.com/gvinet/))
 - [X] Serprog mode (see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#flashrom-usage for more details)
-- [X] Build/Debug with STM32CubeIDE using SWD and SWO traces (see [Getting-Started-with-HydraBus-and-STM32CubeIDE](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE)
+- [X] Build/Debug with STM32CubeIDE using SWD and SWO traces (see [Getting-Started-with-HydraBus-and-STM32CubeIDE](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE))
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
