@@ -14,6 +14,9 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
 * How to Build/Flash/Use HydraFW:
   * [Windows](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
+* Developer Getting-Started with HydraBus and STM32CubeIDE
+  * [Windows & Linux](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE)
+  * [Coding style](https://github.com/hydrabus/hydrafw/blob/master/CODING_STYLE.md)
 * Hardware:
   * [Documentations, schematics...](https://github.com/hydrabus/hydrabus/tree/master/hardware)
 * Firmware (HydraFW):
