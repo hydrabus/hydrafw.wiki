@@ -39,10 +39,8 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
     *  Add in environment variable `PATH` the path to Default Install: `C:\Python3\`
     * Open a Command Prompt window (`cmd.exe`) and type following commands:
     ```
-    git clone https://github.com/hydrabus/hydrafw.git hydrafw
+    git clone https://github.com/hydrabus/hydrafw.git hydrafw --recursive
     cd hydrafw/
-    git submodule init
-    git submodule update
     cd ./scripts
     python get-pip.py
     python -m pip install GitPython --upgrade
@@ -65,10 +63,8 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
     tar xjf gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
     echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_9-2015q3/bin' >> ~/.bashrc
     source ~/.bashrc
-    git clone https://github.com/hydrabus/hydrafw.git hydrafw
+    git clone https://github.com/hydrabus/hydrafw.git hydrafw --recursive
     cd ~/hydrafw
-    git submodule init
-    git submodule update
     cd ./scripts
     sudo python get-pip.py
     sudo python -m pip install GitPython --upgrade
