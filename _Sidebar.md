@@ -8,6 +8,10 @@
   * [Windows](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/hydrabus/hydrafw/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 
+## Developer Getting-Started with HydraBus and STM32CubeIDE
+  * [Windows & Linux](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE)
+  * [Coding style](https://github.com/hydrabus/hydrafw/blob/master/CODING_STYLE.md)
+
 # Hardware
   * [HydraBus Basic Pin Assignment](https://github.com/hydrabus/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Basic_PinAssignment.pdf)
   * [HydraBus Default Pin Assignment](https://github.com/hydrabus/hydrabus/blob/master/hardware/HydraBus_1_0_HydraFW_Default_PinAssignment_A4.pdf)
