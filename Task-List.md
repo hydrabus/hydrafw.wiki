@@ -57,40 +57,14 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/hydrabus/hydrafw/issues/21))
 
 ##### HydraNFC specific:
-- [ ] Clone Mifare Ultra Light tag (Work In Progress bvernoux)
-  - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
-    - [ ] Read Mifare Ultra Light card then Emulate it 
-    - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
-- [ ] Cleanup files trf7970a/src/trf797x.c & trf7970a/src/trf_spi.c and change license to Apache 2.0
-- [ ] Refactor/Port code from TI [NFCLink 1_0_0_3 RFID Files (.cpp/.h) BSD-3 License](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/NFCLink/latest/index_FDS.html) for TRF7970A driver (see [trf7970a\src](https://github.com/hydrabus/hydrafw/tree/master/trf7970a/src)) [(bvernoux)](https://github.com/bvernoux)
-  - [ ] Add also clean TRF7970A direct mode support (SDM/DM1 with Parity & CRC-A calculation)
-    - See Issue [HydraNFC add SDM TX/DM1 RX mode to implement custom Reader/Writer [Work In Progress] #43](https://github.com/hydrabus/hydrafw/issues/43) 
-- [ ] NFC Sniffer (ISO14443A/MIFARE) command for Wireshark with specific dissector (thanks to [NicoHub](https://github.com/NicoHub))
- - ISO14443A Emulation (TRF7970A hardware Anticol/UID) see new command **emul-3a**
-   - More accurate emulation (it is too fast today and not compliant with ISO14443A ...)
- - To be released see https://github.com/NicoHub/Wireshark-RFID-dissector for more details
-- [ ] NFC:
-  - [ ] Scan:
-    - [ ] support 10-byte UIDs (If someone find Tags with 10 bytes UID)
-    - [ ] implement real anti-collision (be able to detect 2 tags)
-  - [ ] Sniffer:
-    - [ ] real-time write in SD card to sniff during ultra long session (limited by SD card file size and not by the internal 64KB buffer)
-    - [ ] add optional timestamp global and relative(between data) with at least 73.75ns resolution(for 13.56MHz)
-    - [ ] Mode for ISO14443B and ISO15693 or lot of other mode TBD (raw specific mode)
-  - [ ] Emulator mode (Card Emulation) is planned and lot of other modes TBD (like raw mode to modulate even proprietary protocol on 13.56MHz)
-    - [ ] Emulation Tag Mifare One UID in Alpha (timings are not compliant, need more test...) is available https://github.com/hydrabus/hydrafw/blob/master/hydranfc/hydranfc_emul_mifare.c
-    - [ ] Emulation Tag ISO14443A Tag UID in Alpha (need more test...) is available https://github.com/hydrabus/hydrafw/blob/master/hydranfc/hydranfc_emul_14443a_sdd.c
-  - [ ] Read MIFARE tag:
-    - [ ] Read MIFARE Classic 1K tag data ...
+HydraNFC Shield v1 is not supported anymore, see HydraNFC Shield v2 https://github.com/hydrabus/hydrafw_hydranfc_shield_v2
 
 ### Hardware Extension/Shield
 - [ ] Extension using EEPROM:
   - [ ] Implement support of EEPROM extension detection with same hw & content as Beagle bone defined [here](https://github.com/jbdatko/eeprom_tutorial/blob/master/eeprom.md)
 
 ### Development Environment:
-- [ ] Tutorial for [EmBitz](http://www.emblocks.org/web/downloads-main) to load project and debug it (Windows only)
-- [ ] Tutorial for Eclipse/ChibiStudio to load project and debug it (Windows only)
-- [ ] Tutorial for Eclipse to load project and debug it (Linux)
+- [x] [Getting-Started-with-HydraBus-and-STM32CubeIDE](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE)
 
 ### DONE (please test with [HydraFW v0.9](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)):
 - [ ] NAND flash mode. To test with more flash memories
