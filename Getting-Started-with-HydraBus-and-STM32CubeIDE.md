@@ -23,16 +23,8 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
   * Note2: All steps in this page have been validated with STM32CubeIDE v1.4.2 and using firmware https://github.com/hydrabus/hydrafw/commit/0099a031d02c396ab06968420faf9eb08ecd2348
 
 ### 3-2) Install developer tools and clone project repository
-
-* Official compiler for hydrafw [v0.8beta release](https://github.com/hydrabus/hydrafw/tree/v0.8-beta) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
-* WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
-  * This issue shall be fixed with https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major or more to be confirmed
-* Since [8600bd92a5ed083174e0867355f65a743dcfb9df](https://github.com/hydrabus/hydrafw/commit/8600bd92a5ed083174e0867355f65a743dcfb9df), it is possible to use GCC 8.1 and newer to compile hydrafw
-
-	#### 3-2-1) For Windows
-    ##### 3-2-1-1) Prerequisites for Windows
-    * Install GCC toolchain GNU_ARM_4_9_2015q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update
-      * At end of Installation Install wizard Complete choose only Add path to environment variable
+ #### 3-2-1) For Windows
+  ##### 3-2-1-1) Prerequisites for Windows
     * Install git from http://msysgit.github.io
     * Install Python 3.x see https://www.python.org/downloads/windows
     *  Default Install Example: `C:\Python3\`
@@ -53,9 +45,8 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
     set http_proxy=http://proxy.myproxy.com
     set https_proxy=https://proxy.myproxy.com
     ```
-
-	#### 3-2-1) For Linux
-    ##### 3-2-1-1) Prerequisites for Linux
+ #### 3-2-1) For Linux
+  ##### 3-2-1-1) Prerequisites for Linux
     ```
     cd ~
     sudo apt-get install git dfu-util python putty
