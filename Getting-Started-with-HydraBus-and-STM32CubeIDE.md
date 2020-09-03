@@ -23,57 +23,67 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
   * Note2: All steps in this page have been validated with STM32CubeIDE v1.4.2 and using firmware https://github.com/hydrabus/hydrafw/commit/0099a031d02c396ab06968420faf9eb08ecd2348
 
 ### 3-2) Install developer tools and clone project repository
- #### 3-2-1) For Windows
-  ##### 3-2-1-1) Prerequisites for Windows
-    * Install git from http://msysgit.github.io
-    * Install Python 3.x see https://www.python.org/downloads/windows
-    *  Default Install Example: `C:\Python3\`
-    *  Add in environment variable `PATH` the path to Default Install: `C:\Python3\`
-    * Open a Command Prompt window (`cmd.exe`) and type following commands:
-    ```
-    git clone https://github.com/hydrabus/hydrafw.git hydrafw --recursive
-    cd hydrafw/
-    cd ./scripts
-    python get-pip.py
-    python -m pip install GitPython --upgrade
-    python -m pip install intelhex --upgrade
-    ```
-    ```
-    Note: 
-    For get-pip.py if you need a proxy for internet access set following variables before to launch
-    python get-pip.py:
-    set http_proxy=http://proxy.myproxy.com
-    set https_proxy=https://proxy.myproxy.com
-    ```
- #### 3-2-1) For Linux
-  ##### 3-2-1-1) Prerequisites for Linux
-    ```
-    cd ~
-    sudo apt-get install git dfu-util python putty
-    wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
-    tar xjf gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
-    echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_9-2015q3/bin' >> ~/.bashrc
-    source ~/.bashrc
-    git clone https://github.com/hydrabus/hydrafw.git hydrafw --recursive
-    cd ~/hydrafw
-    cd ./scripts
-    sudo python get-pip.py
-    sudo python -m pip install GitPython --upgrade
-    sudo python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
-    cd ..
-    ```
 
-    * For Debian / Ubuntu on 64bits/amd64 system see https://wiki.debian.org/Multiarch/HOWTO in order to enable multi architecture for i386 support.
-    * When multiarch is enabled you shall also install libc6-i686:i386 (Debian) or libc6:i386 (Ubuntu)
+#### 3-2-1) For Windows
 
-    ```
-    Note: 
-    For get-pip.py if you need a proxy for internet access set following variables before to launch
-    python get-pip.py:
-    export http_proxy=http://proxy.myproxy.com
-    export https_proxy=https://proxy.myproxy.com
-    sudo -E python get-pip.py
-    ```
+##### 3-2-1-1) Prerequisites for Windows
+
+ * Install git from http://msysgit.github.io
+ * Install Python 3.x see https://www.python.org/downloads/windows
+ *  Default Install Example: `C:\Python3\`
+ *  Add in environment variable `PATH` the path to Default Install: `C:\Python3\`
+ * Open a Command Prompt window (`cmd.exe`) and type following commands:
+
+```
+git clone https://github.com/hydrabus/hydrafw.git hydrafw --recursive
+cd hydrafw/
+cd ./scripts
+python get-pip.py
+python -m pip install GitPython --upgrade
+python -m pip install intelhex --upgrade
+```
+
+Note: 
+For get-pip.py if you need a proxy for internet access set following variables before to launch
+python get-pip.py:
+
+```
+set http_proxy=http://proxy.myproxy.com
+set https_proxy=https://proxy.myproxy.com
+```
+
+#### 3-2-1) For Linux
+
+##### 3-2-1-1) Prerequisites for Linux
+
+```
+cd ~
+sudo apt-get install git dfu-util python putty
+wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
+tar xjf gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
+echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_9-2015q3/bin' >> ~/.bashrc
+source ~/.bashrc
+git clone https://github.com/hydrabus/hydrafw.git hydrafw --recursive
+cd ~/hydrafw
+cd ./scripts
+sudo python get-pip.py
+sudo python -m pip install GitPython --upgrade
+sudo python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
+cd ..
+```
+
+ * For Debian / Ubuntu on 64bits/amd64 system see https://wiki.debian.org/Multiarch/HOWTO in order to enable multi architecture for i386 support.
+ * When multiarch is enabled you shall also install libc6-i686:i386 (Debian) or libc6:i386 (Ubuntu)
+
+Note: 
+For get-pip.py if you need a proxy for internet access set following variables before to launch
+python get-pip.py:
+
+```
+export http_proxy=http://proxy.myproxy.com
+export https_proxy=https://proxy.myproxy.com
+sudo -E python get-pip.py
+```
 
 ## 4) Start STM32CubeIDE v1.4 and Import project
 
