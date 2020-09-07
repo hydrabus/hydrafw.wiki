@@ -5,7 +5,7 @@ Input: 0 to 3.3V
 Resolution: 12bits
 ```
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
 
 ## ADC configuration syntax description:
 
@@ -22,6 +22,12 @@ Syntax:
 - `period` Delay between samples (msec) (support `k`, `m` suffix or no suffix)
 
 - `sample` Number of samples (support `k`, `m` suffix or no suffix)
+
+- `trigger` Set trigger bounds
+  - `low` ADC trigger lower bound
+  - `high` ADC trigger higher bound
+  - `delay` ADC trigger delay (uS)
+  - `start` Start trigger
 
 - `continuous` Read continuously
 
