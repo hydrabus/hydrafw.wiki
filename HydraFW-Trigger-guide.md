@@ -1,10 +1,10 @@
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
+
 # HydraFW Trigger
 
 The `trigger` command allows the Hydrabus to be used as an external trigger (For an oscilloscope for instance).
 
 When started, the trigger will continuously read data on the current protocol. If the data set by the filter is matched, it will output a high state on the `PB3` pin.
-
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
 
 ## Configuration syntax
 
