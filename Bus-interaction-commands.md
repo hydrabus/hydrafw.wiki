@@ -242,3 +242,10 @@ WRITE: 0x55
 DELAY: 10 ms
 WRITE: 0xCC
 ```
+## Toggle / Read AUX pin
+
+### `A` Toggle AUX\[0\](PC4) high
+
+### `a` Toggle AUX\[0\](PC4) low
+
+### `@` Read AUX\[0\](PC4)
