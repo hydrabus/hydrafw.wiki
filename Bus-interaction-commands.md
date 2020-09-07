@@ -245,7 +245,10 @@ WRITE: 0xCC
 ## Toggle / Read AUX pin
 
 ### `A` Toggle AUX\[0\](PC4) high
+Set AUX[0] to +3.3V (State '1' high) corresponding to GPIO PC4
 
 ### `a` Toggle AUX\[0\](PC4) low
+Set AUX[0] to GND (State '0' low) corresponding to GPIO PC4
 
 ### `@` Read AUX\[0\](PC4)
+Read AUX[0] state corresponding to GPIO PC4 (0=GND or 1=+3.3V)
