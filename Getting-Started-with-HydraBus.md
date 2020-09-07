@@ -55,7 +55,7 @@ Hack/Challenge using HydraBus:
 
 ***
 
-If you have just received your [HydraBus (v1.0 Rev1_2+)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_2plus), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
+If you have just received your [HydraBus (v1.0 Rev1_4)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_4_Kicad), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
 
 **Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus (you shall push it strongly to be fully connected).**
 
@@ -70,6 +70,7 @@ Official web pages HydraBus
 * http://hydrabus.com
 * http://hydrabus.com/hydrabus-1-0-specifications
 * http://hydrabus.com/hydranfc-1-0-specifications
+* https://hydrabus.com/hydranfc-shield-v2-specifications
 
 HydraBus/HydraNFC official firmware HydraFW
 * https://github.com/hydrabus/hydrafw
