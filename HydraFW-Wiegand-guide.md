@@ -15,8 +15,6 @@ This guide is updated towards firmware [release HydraFW v0.10](https://github.co
 
 - `show` Show wiegand parameters or `show pins` Show pins used in this mode
 
-- `device` with parameter `1`
-
 - `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
 - `exit` to exit wiegand mode
