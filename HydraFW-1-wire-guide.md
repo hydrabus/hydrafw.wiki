@@ -9,7 +9,7 @@ Pull-up/down resistors Integrated in MCU: Between 30 to 50K (Typical 40K).
 Maximum voltage: 5.5volts (5volt safe)
 ```
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
 
 ## Protocol configuration syntax description:
 
