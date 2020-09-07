@@ -70,12 +70,6 @@ TMS:PB10  TCK:PB11  TDI:PB8  TDO:PB9  TRST:PB7
 
 `.` to read TDO without clock tick
 
-`A` Toggle AUX\[0\](PC4) high
-
-`a` Toggle AUX\[0\](PC4) low
-
-`@` Read AUX\[0\](PC4)
-
 ### **Protocol interaction example usage JTAG1 to discover JTAG pins:**
 Connect several test pins on the board to analyze on HydraBus PBx pins, and run : 
 ```
