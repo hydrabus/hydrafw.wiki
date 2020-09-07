@@ -10,7 +10,7 @@ Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 ```
 
-This guide is updated towards firmware [release HydraFW master commit [e93be6c](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e) or more]
+This guide is updated towards firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
 
 ## Protocol configuration syntax description:
 
@@ -30,6 +30,8 @@ This guide is updated towards firmware [release HydraFW master commit [e93be6c](
 - `guardtime` Guardtime value
 
 - `prescaler` Prescaler value
+
+- `convention` Convention value (0=Normal default, 1=Inverse)
 
 - `exit` to exit SMARTCARD mode
 
