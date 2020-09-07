@@ -1,6 +1,6 @@
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
-
 # HydraFW Trigger
+
+This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.9-beta)
 
 The `trigger` command allows the Hydrabus to be used as an external trigger (For an oscilloscope for instance).
 
