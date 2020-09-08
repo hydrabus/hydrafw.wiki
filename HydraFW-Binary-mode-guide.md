@@ -46,4 +46,4 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 Information about the bus pirate binary mode is available here : 
 http://dangerousprototypes.com/2009/10/09/bus-pirate-raw-bitbang-mode/
 
-In order to use Binary mode on any computer see Python 3.6+ library https://github.com/hydrabus/hydrafw/tree/master/contrib/pyHydrabus
+In order to use Binary mode on any computer see Python 3.6+ library https://github.com/hydrabus/pyHydrabus
