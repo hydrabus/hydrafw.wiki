@@ -16,6 +16,8 @@ buspirate_mode open-drain
 buspirate_pullup 1
 
 buspirate_port /dev/ttyACM0
+
+transport select jtag
 ```
 
 If you know the target JTAG pins, connect them on the [default pins](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide#configuration-options) and run OpenOCD with your configuration file.
