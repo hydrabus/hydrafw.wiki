@@ -45,7 +45,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] USB 1.x/2.0 LS/FS sniffer mode (using special passthrough mode with logging directly to MicroSD) (see [USB sniffer capability #21](https://github.com/hydrabus/hydrafw/issues/21))
 
 ##### HydraNFC specific:
-HydraNFC Shield v1 is not supported anymore, see HydraNFC Shield v2 https://github.com/hydrabus/hydrafw_hydranfc_shield_v2
+HydraNFC Shield v1.0 is now superseded by HydraNFC Shield v2 in an other fork see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2 for more details
 
 ### Hardware Extension/Shield
 - [ ] Extension using EEPROM:
