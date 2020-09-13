@@ -35,8 +35,9 @@ Since this is a binary-only mode, no configuration can be made in the console.
 To return to the command line (exit SUMP), just press UBTN
 
 ## Usage example sigrok / Pulseview
-- Download [sigrok-cli or PulseView](http://sigrok.org/wiki/Downloads)
-- Choose Driver `Openbench Logic Sniffer (ols)` and select the `Serial Port` COM of HydraBus
+- Download [sigrok-cli or PulseView](http://sigrok.org/wiki/Downloads) (Tested with success with PulseView 0.4.2 or nightly build)
+- Choose `Connect to Device...`
+- Choose Driver `Openbench Logic Sniffer & SUMP compatible (ols)` and select the `Serial Port` COM of HydraBus
 - Click on `Scan for Device`
   - `HydraBus with 16 channels` shall appear click on OK
 - Click `Run`
