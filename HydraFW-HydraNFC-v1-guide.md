@@ -243,7 +243,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
     |-------------------|-----------------|
     | Yellow ADBUS1 RX  | PA9 / USART1_TX |
     | Black GND         | GND (near PA9)  |
-  <img src="http://hydrabus.com/hydratool/FTDI_C232HM-DDHSL-0_UART.png" width="716" height="352" />
+  <img src="FTDI_C232HM-DDHSL-0_UART.png" width="716" height="352" />
   <img src="https://hydrabus.com/wp-content/uploads/2016/10/HydraBus_HydraNFC_FTDI_C232HM_DDHSL-0_lowres.jpg" width="520" height="292" />
 
 ## 2) PC software required
@@ -252,7 +252,7 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 - [Putty](http://www.putty.org) or other VT100 serial(USB CDC) terminal to configure the sniffer
 - [hydratool](https://github.com/hydrabus/hydratool) to retrieve and decode the sniffed data from HydraBus/HydraNFC(@8.4Megabauds 8N1) in real-time.
 
-  <img src="http://hydrabus.com/hydratool/hydratool_v0_2_sniff_mifare_classic.png" width="467" height="370" />
+  <img src="HydraTool_v0_3_1_0.png" width="716" height="745" />
 
 ## 3) Setup Hardware & PC Software
 ### 3-1) Check you have [latest HydraBus firmware flashed](https://github.com/hydrabus/hydrafw/releases) (or at least HydraFW v0.8 Beta)
