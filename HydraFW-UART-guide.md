@@ -13,7 +13,7 @@ The PC serial port operates at full RS232 voltage levels
 (-13volts to +13volts) though, which are not compatible with the HydraBus.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards development firmware
 
 ## Protocol configuration syntax description:
 
@@ -31,6 +31,10 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 - `stop-bits` with parameter `1` or `2` for number of stop bits
 
 - `bridge` to enter USB <-> UART mode
+
+- `trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
+
+- `scan` tries to calculate the baudrate (See [baudrate detection](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide/_edit#baud-rate-detection))
 
 - `exit` to exit UART mode
 
@@ -82,9 +86,6 @@ Stop bits: 1
 
 [Bus interaction commands](https://github.com/hydrabus/hydrafw/wiki/Bus-interaction-commands)
 
-`trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
-
-
 ### **Protocol interaction example usage UART1 write:**
 ```
 uart1> 0xFF 0 1 0x80 0x55 0xAA 0xFF 0x11:4
@@ -101,6 +102,18 @@ Hydrabus can be used as a USB to UART bridge with the `bridge` command :
     Stop bits: 1
     uart1> bridge 
     Interrupt by pressing user button.
+
+## Baud rate detection
+
+Since [cb2ebea9f694a344fee28b2baf4e160f7066dcf2](https://github.com/hydrabus/hydrafw/commit/cb2ebea9f694a344fee28b2baf4e160f7066dcf2), Hydrabus can automatically detect the baudrate on a UART line.
+
+In order to do that, connect the device TX line to PC6, and run the `scan command` : 
+
+```
+uart1> scan
+Estimated baudrate : 57712
+```
+The baudrate detection waits for at least 10 bytes sent to the UART, then measures the shortest transition to calculate the baudrate. This means that you need to make sure that bytes are sent on the target UART in order to measure the signal.
 
 ## UART baudrate and error
 
