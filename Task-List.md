@@ -4,6 +4,7 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus)), then email.
 
 ### HydraFW v0.11 Work In Progress:
+- [X] UART Baud rate detector
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
