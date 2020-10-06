@@ -34,7 +34,7 @@ This guide is updated towards development firmware
 
 - `trigger` configures the [trigger mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Trigger-guide)
 
-- `scan` tries to calculate the baudrate (See [baudrate detection](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide/_edit#baud-rate-detection))
+- `scan` tries to calculate the baudrate (See [baudrate detection](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide#baud-rate-detection))
 
 - `exit` to exit UART mode
 
