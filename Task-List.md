@@ -56,10 +56,10 @@ HydraNFC Shield v1.0 is now superseded by HydraNFC Shield v2 in an other fork se
 ### Development Environment:
 - [x] [Getting-Started-with-HydraBus-and-STM32CubeIDE](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE)
 
-### DONE (please test with [HydraFW v0.9](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)):
-- [ ] NAND flash mode. To test with more flash memories
-- [ ] Wiegand mode
-- [ ] LIN mode with [HydraLINCAN shield](https://github.com/smillier/HydraLINCAN)
+### DONE (please test with [HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10-beta)):
+- [x] NAND flash mode. To test with more flash memories
+- [x] Wiegand mode
+- [x] LIN mode with [HydraLINCAN shield](https://github.com/smillier/HydraLINCAN)
 - [X] CAN1 and CAN2 with [HydraLINCAN Shield](https://github.com/smillier/HydraLINCAN)
 - [X] 1-Wire scan command with multiple devices
 - [X] AVR flash / dump (do more tests)
