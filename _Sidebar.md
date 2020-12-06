@@ -52,6 +52,7 @@
     * [Binary UART guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-UART-mode-guide)
     * [Binary CAN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide)
     * [Binary NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide)
+    * [Binary MMC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-MMC-mode-guide)
     * [Binary SMARTCARD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide)
     * [Binary NFC Reader guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NFC-Reader-mode-guide)
     * [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
