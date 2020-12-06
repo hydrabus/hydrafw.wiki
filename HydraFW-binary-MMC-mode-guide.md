@@ -1,0 +1,32 @@
+# HydraFW binary MMC mode guide
+
+This guide is updated towards development firmware
+
+## Commands
+
+Once the MMC mode has been selected, the following commands are available :
+
+ * `0b00000000` Return to main mode. Returns BBIO1
+ * `0b00000001` Mode identification. Returns `MMC1`
+ * `0b00000010` Read CID
+ * `0b00000011` Read CSD
+ * `0b00000100` Read block
+ * `0b00000110` Write block
+
+## Command details
+
+### Read CID (`0b00000010`)
+
+This command will reply with 16 bytes containing the card CID.
+
+### Read CSD (`0b00000011`)
+
+This command will reply with 16 bytes containing the card CSD.
+
+### Read block (`0b00000100`)
+
+This command will read the next 4 bytes as the block number (little-endian). The command will reply `0x01` followed by the resulting block data (512 bytes). It will reply `0x00` in case of error.
+
+### Write block (`0b00000101`)
+
+This command will read the next 4 bytes as the block number (little-endian), then 512 bytes of data. The command will reply `0x01` if successful, `0x00` otherwise.
