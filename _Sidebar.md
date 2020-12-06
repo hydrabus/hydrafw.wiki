@@ -39,6 +39,7 @@
     * [JTAG guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide)
     * [OpenOCD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
     * [NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash-guide)
+    * [MMC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-MMC-guide)
     * [Wiegand guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-guide)
     * [LIN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-LIN-guide)
     * [SMARTCARD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide)
