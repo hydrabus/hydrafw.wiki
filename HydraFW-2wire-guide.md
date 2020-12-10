@@ -22,6 +22,8 @@ This guide is updated towards firmware [release HydraFW v0.10](https://github.co
 - `frequency` with floating frequency value (support `k` (for khz), `m` (for mhz) suffix or no suffix)
     - Frequencies available: up to 1MHz
 
+- `polarity` to select the clock idle level (`0` or `1`)
+
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
 
 - `exit` to exit 2-wire mode
