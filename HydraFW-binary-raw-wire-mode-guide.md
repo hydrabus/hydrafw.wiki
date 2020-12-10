@@ -62,9 +62,11 @@ The two last bits will select the speed (int bits/sec) within the following list
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
-### Configure raw-wire port (`0b10000xy0`)
+### Configure raw-wire port (`0b1000wxyz`)
 This allows to set the following parameters : 
+- `w` sets the pin output (0=open drain, 1=push-pull)
 - `x` sets the mode (0=2-wire, 1=3-wire)
 - `y` sets the endianness (0=MSB, 1=LSB)
+- `z` sets the clock polarity (0=idle low, 1=idle high)
 
 This commands returns `0x01` if successful, `0x00` in case of error.
