@@ -1,6 +1,6 @@
 # HydraFW binary raw-wire mode guide
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards development firmware
 
 ## Commands
 Once the raw-wire mode has been selected, the following commands are available : 
