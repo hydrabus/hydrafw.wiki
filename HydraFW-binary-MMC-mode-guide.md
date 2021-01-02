@@ -11,7 +11,8 @@ Once the MMC mode has been selected, the following commands are available :
  * `0b00000010` Read CID
  * `0b00000011` Read CSD
  * `0b00000100` Read block
- * `0b00000110` Write block
+ * `0b00000101` Write block
+ * `0b00000110` Read EXT_CSD
 
 ## Command details
 
@@ -30,3 +31,7 @@ This command will read the next 4 bytes as the block number (little-endian). The
 ### Write block (`0b00000101`)
 
 This command will read the next 4 bytes as the block number (little-endian), then 512 bytes of data. The command will reply `0x01` if successful, `0x00` otherwise.
+
+
+### Read EXT_CSD (`0b00000110`)
+The command will reply `0x01` followed by 512 bytes of EXT_CSD register value if successful, `0x00` otherwise.
