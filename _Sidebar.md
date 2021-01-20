@@ -19,6 +19,12 @@
 # Firmware (hydrafw) performances
   * [HydraBus-microSD-read-performance](https://github.com/hydrabus/hydrafw/wiki/HydraBus-microSD-read-performance)
 
+# Firmware (hydrafw) Application guides 
+  * [JTAG/SWD OpenOCD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
+  * [flashrom guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#flashrom-usage)
+  * [AVR programming guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide#example-scripts)
+  * [Logic Analyzer(SUMP) guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)
+
 # Firmware (hydrafw) guides
   * [CHANGELOG](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md)
   * [Console commands](https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands)
@@ -35,9 +41,7 @@
     * [3-wire guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-3wire-guide)
     * [UART guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide)
     * [CAN guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide)
-    * [SUMP guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)
     * [JTAG guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide)
-    * [OpenOCD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
     * [NAND Flash guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash-guide)
     * [MMC guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-MMC-guide)
     * [Wiegand guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-guide)
