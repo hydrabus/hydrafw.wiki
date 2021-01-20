@@ -3,7 +3,9 @@
 This guide is updated towards development firmware 
 
 OpenOCD can be used with the same protocol as the bus pirate. 
-
+* It is recommended to use OpenOCD v0.10 or more (see http://openocd.org)
+* HydraBus HydraFW natively support OpenOCD BusPirate JTAG or SWD mode using BBIO_JTAG for JTAG and BBIO_RAWWIRE for SWD
+  * For more details on how it is supported in OpenOCD see https://repo.or.cz/openocd.git/blob/HEAD:/src/jtag/drivers/buspirate.c
 
 ## JTAG
 
@@ -34,6 +36,11 @@ It is possible to discover the JTAG pins and use them without changing the wirin
 ## SWD
 
 Hydrabus can also be used as an SWD interface to connect to various devices.
+| Hydrabus PIN | SWD Signal |
+|--------------|------------|
+| PB3          | SWDCLK     |
+| PB4          | SWDIO      |
+| PC4          | nRST       |
 
 An example configuration can be found in [utils/openocd/hydrabus_swd_host.cfg](https://github.com/hydrabus/hydrafw/blob/master/utils/openocd/hydrabus_swd_host.cfg)
 
@@ -44,4 +51,5 @@ Hydrabus can be debugged using an external SWD interface on the debug pins using
 ## Additional informations about OpenOCD mode
 
 See tutorial here :
-https://cybermashup.com/2014/05/01/jtag-debugging-made-easy-with-bus-pirate-and-openocd/
+* https://cybermashup.com/2014/05/01/jtag-debugging-made-easy-with-bus-pirate-and-openocd/
+* "JTAG mode using openOCD" https://ark444.github.io/posts/HydraBus_presentation 
