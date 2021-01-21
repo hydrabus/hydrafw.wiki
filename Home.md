@@ -19,6 +19,11 @@ The [HydraBus (hardware)](http://hydrabus.com) with [HydraFW (firmware)](https:/
   * [Coding style](https://github.com/hydrabus/hydrafw/blob/master/CODING_STYLE.md)
 * Hardware:
   * [Documentations, schematics...](https://github.com/hydrabus/hydrabus/tree/master/hardware)
+* Firmware (hydrafw) Application guides:
+  * [JTAG/SWD OpenOCD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
+  * [flashrom guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#flashrom-usage)
+  * [AVR programming guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-SPI-mode-guide#example-scripts)
+  * [Logic Analyzer(SUMP) guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)
 * Firmware (HydraFW):
   * [HydraFW console commands](https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands)
   * [HydraFW binary mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide)
