@@ -69,6 +69,7 @@
     * [Emul Mifare Classic Tag](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1-guide#emul-mifare-tag-uid)
     * [Unique NFC sniffer design](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1-guide#unique-nfc-sniffer-design)
     * [Launch NFC sniffer from console](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1-guide#launch-nfc-sniffer-from-console)
+    * [Sniffer ISO14443A wireshark pcap](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1-guide#sniffer-iso14443a-wireshark-pcap)
     * [Autonomous/stand-alone sniffer mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1-guide#autonomousstand-alone-sniffer-mode)
     * [Sniffer ISO14443A real-time infinite trace mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1-guide#sniffer-iso14443a-with-unique-hard-real-time-infinite-trace-mode)
   * [HydraFW-HydraNFC-v1.x-TRF7970A-Tutorial](https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-v1.x-TRF7970A-Tutorial)
