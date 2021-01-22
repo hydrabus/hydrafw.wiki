@@ -201,30 +201,6 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
   * All sniffed data are displayed in console
   * If a MicroSD is present, it will automatically save the trace in a txt file when sniffer is stopped (K4 is pressed & released).
 
-# Autonomous/stand-alone sniffer mode
-1) The hardware:
-- 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
-- 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
-- 1 MicroSD card (formatted FAT16 or FAT32 up to 32GB)
-  - Can be formatted using HydraBus and command `sd erase` or using Linux/Windows..
-- 1 Power Bank connected on HydraBus Micro USB1 or 2 to power hydrabus+hydranfc boards.
-
-2) Flash official hydrafw firmware 0.4 Beta 55 or more (see https://github.com/bvernoux/hydrafw/releases)
-
-3) Start/Stop the Sniffer:
-   * Power the board
-   * Start NFC sniffer by pressing & releasing HydraNFC `K3 button` or HydraBus `UBTN button`
-   * Place the HydraNFC Antenna between the TAG & the Reader.
-     * Depending on Tag/Reader, the HydraNFC Antenna shall be not to close to the Tag/Reader and you can add a [Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) between Tag/Reader & HydraNFC Antenna.
-   * When you have sniffed enough data stop it by pressing & releasing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
-
-4) Read/Analyze sniffed data:
-   * With PC microSD reader:
-     * Power Off the board extract the microSD and read it with your computer/tablet...
-   * With HydraBus:
-     * Connect HydraBus to PC and start VT100 Terminal(like putty) using USB Serial COM and use [sd commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands#sd-card-commands) (sd ls, sd cat myfile.txt ...)
-
-   * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
 
 # Sniffer ISO14443A wireshark pcap
 HydraFW support officially sniffer with pcap output since https://github.com/hydrabus/hydrafw/pull/109 commit https://github.com/Baldanos/hydrafw/commit/51ca6636dfc04580519e421dbfbfae975956bdda and so it is integrated in HydraFW v0.10 or more
@@ -253,6 +229,31 @@ HydraFW support officially sniffer with pcap output since https://github.com/hyd
 
 5) Configure Wireshark with lua dissector and open the pcap
    * The wireshark lua dissector with documentation is available here https://github.com/NicoHub/Wireshark-RFID-dissector
+
+# Autonomous/stand-alone sniffer mode
+1) The hardware:
+- 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
+- 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
+- 1 MicroSD card (formatted FAT16 or FAT32 up to 32GB)
+  - Can be formatted using HydraBus and command `sd erase` or using Linux/Windows..
+- 1 Power Bank connected on HydraBus Micro USB1 or 2 to power hydrabus+hydranfc boards.
+
+2) Flash official hydrafw firmware 0.4 Beta 55 or more (see https://github.com/bvernoux/hydrafw/releases)
+
+3) Start/Stop the Sniffer:
+   * Power the board
+   * Start NFC sniffer by pressing & releasing HydraNFC `K3 button` or HydraBus `UBTN button`
+   * Place the HydraNFC Antenna between the TAG & the Reader.
+     * Depending on Tag/Reader, the HydraNFC Antenna shall be not to close to the Tag/Reader and you can add a [Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) between Tag/Reader & HydraNFC Antenna.
+   * When you have sniffed enough data stop it by pressing & releasing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
+
+4) Read/Analyze sniffed data:
+   * With PC microSD reader:
+     * Power Off the board extract the microSD and read it with your computer/tablet...
+   * With HydraBus:
+     * Connect HydraBus to PC and start VT100 Terminal(like putty) using USB Serial COM and use [sd commands](https://github.com/bvernoux/hydrafw/wiki/HydraFW-commands#sd-card-commands) (sd ls, sd cat myfile.txt ...)
+
+   * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
 
 # Sniffer ISO14443A with unique hard real-time infinite trace mode
 ## 1) Hardware required
