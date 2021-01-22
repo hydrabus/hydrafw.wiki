@@ -226,6 +226,34 @@ Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to en
 
    * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
 
+# Sniffer ISO14443A wireshark pcap
+HydraFW support officially sniffer with pcap output since https://github.com/hydrabus/hydrafw/pull/109 commit https://github.com/Baldanos/hydrafw/commit/51ca6636dfc04580519e421dbfbfae975956bdda and so it is integrated in HydraFW v0.10 or more
+
+1) The hardware:
+- 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
+- 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
+- 1 MicroSD card (formatted FAT16 or FAT32 up to 32GB)
+  - Can be formatted using HydraBus and command `sd erase` or using Linux/Windows..
+
+2) Flash official hydrafw firmware 0.10 or more (see https://github.com/bvernoux/hydrafw/releases)
+
+3) Start/Stop the Sniffer:
+   * Power the board
+   * Start NFC sniffer with pcap option with console
+     * `nfc`
+     * `sniff pcap`
+   * Place the HydraNFC Antenna between the TAG & the Reader.
+     * Depending on Tag/Reader, the HydraNFC Antenna shall be not to close to the Tag/Reader and you can add a [Corrugated fiberboard](https://en.wikipedia.org/wiki/Corrugated_fiberboard) between Tag/Reader & HydraNFC Antenna.
+   * When you have sniffed enough data stop it by pressing & releasing HydraNFC `K4 button` (it save data in microSD and green LED blink quickly if all is ok).
+
+4) Read/Analyze sniffed data:
+   * With PC microSD reader:
+     * Power Off the board extract the microSD and read it with your computer/tablet...
+     * Copy the file `nfc_sniff_x.pcap` (x is a number from 0 to n which is incremented each time a new pcap file is created) to your PC
+
+5) Configure Wireshark with lua dissector and open the pcap
+   * The wireshark lua dissector with documentation is available here https://github.com/NicoHub/Wireshark-RFID-dissector
+
 # Sniffer ISO14443A with unique hard real-time infinite trace mode
 ## 1) Hardware required
 - 1 PC (Windows or Linux) with up to 3 USB port available (or a USB 2.0 HS Hub).
