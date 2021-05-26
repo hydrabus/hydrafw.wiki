@@ -30,6 +30,8 @@ For hardware shield supported see https://github.com/smillier/HydraLINCAN
 
 - `sjw` with value specifies the resynchronization jump width value
 
+- `filter` Add a filter (see below)
+
 - `slcan` switch to LAWICEL/SLCAN mode
 
 - `exit` to exit CAN mode
@@ -49,6 +51,21 @@ Speed: 500000 bps
 ```
 
 ## Configuration options:
+
+### Filters
+
+Since [32d53fccb5352b246aea4d71cf46990a83b7bc16](https://github.com/hydrabus/hydrafw/commit/32d53fccb5352b246aea4d71cf46990a83b7bc16), it is possible to use a mask filter.
+
+The mask filter is a bitwise AND applied to a reference value. Every frame matching the mask will be captured by the CAN interface. All others will be dropped.
+
+A filter can be set using the `filter` submenu.
+
+- `on` enables the current filter
+- `off` disables the current filter
+- `id` sets the value to be tested
+- `mask` sets the bitmask to be applied
+
+The current filter values can be displayed using the `show filter` command.
 
 ### Timing requirements
 
