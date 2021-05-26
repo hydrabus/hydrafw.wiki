@@ -1,6 +1,6 @@
 # HydraFW binary CAN mode guide
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards development firmware
 
 For hardware shield supported see https://github.com/smillier/HydraLINCAN
 
