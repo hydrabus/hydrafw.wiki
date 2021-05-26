@@ -48,8 +48,15 @@ Enables the filter. All packets matching the filter will be captured. All other 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
 #### Set filter value (`0b0000011x`)
-Two slots are available (with `x` either `0` or `1`).
-This command takes 4 bytes representing the identifier to accept.
+
+~~Two slots are available (with `x` either `0` or `1`).
+This command takes 4 bytes representing the identifier to accept.~~
+
+Since [32d53fccb5352b246aea4d71cf46990a83b7bc16](https://github.com/hydrabus/hydrafw/commit/32d53fccb5352b246aea4d71cf46990a83b7bc16), the filter commands use a mask instead of two ID slots.
+
+This command takes 4 bytes representing the identifier or mask to accept.
+
+Using `x = 0` sets the mask (4 bytes, MSB first). Using `x = 1` sets the ID (4 bytes, MSB first).
 
 This commands returns `0x01` if successful, `0x00` in case of error.
 
