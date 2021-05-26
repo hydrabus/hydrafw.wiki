@@ -7,7 +7,7 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [X] [nlfx](https://github.com/nlfx) has Implemented serprog protocol SPI speed for flashrom ([PR#124](https://github.com/hydrabus/hydrafw/pull/124)) (before it was hard coded to max speed)
 - [X] UART Baud rate detector
 - [X] Memory pool allocator for temporary buffers
-- [ ] Replace the CAN ID filter to a mask filter
+- [X] Replace the CAN ID filter to a mask filter
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
