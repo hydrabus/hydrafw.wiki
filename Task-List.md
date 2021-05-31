@@ -1,6 +1,7 @@
 The first place to look for open tasks that you can help with is the [Issues List](https://github.com/hydrabus/hydrafw/issues).
 
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
+
 Try IRC first (libera.chat channel [#hydrabus at libera.chat](irc://irc.libera.chat/hydrabus)), then email.
 
 ### HydraFW v0.11 Work In Progress:
