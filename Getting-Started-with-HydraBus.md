@@ -35,14 +35,14 @@ Press/Blogs related to HydraBus/HydraNFC:
 * [13 Oct 2019 PC to GBA interface -- Part 1 (Ark444)](https://ark444.github.io/posts/PC_to_GBA_interface_-_Part_1)
 * [31 Jul 2019 SWD part 2 : the MEM-AP (Nicolas Oberli)](https://research.kudelskisecurity.com/2019/07/31/swd-part-2-the-mem-ap)
 * [16 May 2019 SWD – ARM’s alternative to JTAG (Nicolas Oberli)](https://research.kudelskisecurity.com/2019/05/16/swd-arms-alternative-to-jtag)
-* [19 Dec 2018 Ph0wn, my first IoT CTF - Part 3 using HydraBus](http://sebastien.andrivet.com/en/posts/ph0wn-my-first-iot-ctf-part-3/)
+* [19 Dec 2018 Ph0wn, my first IoT CTF - Part 3 using HydraBus (Sebastien Andrivet)](http://sebastien.andrivet.com/en/posts/ph0wn-my-first-iot-ctf-part-3/)
 * [24 Oct 2018 - Hackaday building-a-proof-of-concept-hardware-implant](https://hackaday.com/2018/10/24/building-a-proof-of-concept-hardware-implant)
-  * [14 Nov 2018 Video BlackAlps 2018: Build Your Own Hardware Implant - Nicolas Oberli](https://www.youtube.com/watch?v=28iSZRN30rw)
+  * [14 Nov 2018 Video BlackAlps 2018: Build Your Own Hardware Implant (Nicolas Oberli)](https://www.youtube.com/watch?v=28iSZRN30rw)
 * [23 Oct 2018 - kudelskisecurity build-your-own-hardware-implant](https://research.kudelskisecurity.com/2018/10/23/build-your-own-hardware-implant)
 * [8 Oct 2018 - HydraBus RTL-SDR tuner R820T2 (Russian)](https://eax.me/r820t2-module/)
 * [3 Oct 2018 - HydraBus/HydraNFC "How to steal money from a contactless card and Apple Pay" zhovner/HABR (Russian)](https://habr.com/post/422551/)
 * [16 Jul 2018 - HydraBus Presentation (Russian)](https://eax.me/hydrabus/)
-* [2 Oct 2017 - HydraBus Presentation](https://ark444.github.io/posts/HydraBus_presentation)
+* [2 Oct 2017 - HydraBus Presentation (Ark444)](https://ark444.github.io/posts/HydraBus_presentation)
 * [1 Oct 2014 - cnx-software HydraBus/HydraNFC](https://www.cnx-software.com/2014/10/01/hydrabus-is-an-open-source-hardware-stm32-devkit-with-support-for-nfc-via-hydranfc-shield/)
 
 Tutorial/Workshop/Training related to HydraBus:
