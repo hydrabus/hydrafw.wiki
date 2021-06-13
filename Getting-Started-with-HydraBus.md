@@ -29,6 +29,9 @@ Video related to HydraBus / HydraNFC:
   * See also https://lab401.com/development/16-hydrabus.html
 
 Press/Blogs related to HydraBus/HydraNFC:
+* [31 Mar 2021 TrendMicro articles about LoRaWAN security in 3 parts(TrendMicro/Sébastien Dudek)](https://hydrabus.com/2021/03/31/trendmicro-articles-about-lorawan-security-in-3-parts-spoiler-use-of-hydrabus-is-in-part3)
+* [29 Aug 2020 Read & Fuzz contactless smart cards with HydraNFC v2 (Part 2)(Guillaume Vinet)](https://hydrabus.com/2020/08/30/read-fuzz-contactless-smart-cards-with-hydranfc-v2-part-2)
+* [29 Aug 2020 Read & Fuzz contactless smart cards with HydraNFC v2 (Part 1)(Guillaume Vinet)](https://hydrabus.com/2020/08/29/read-fuzz-contactless-smart-cards-with-hydranfc-v2)
 * [31 Jul 2019 SWD part 2 : the MEM-AP (Nicolas Oberli)](https://research.kudelskisecurity.com/2019/07/31/swd-part-2-the-mem-ap)
 * [16 May 2019 SWD – ARM’s alternative to JTAG (Nicolas Oberli)](https://research.kudelskisecurity.com/2019/05/16/swd-arms-alternative-to-jtag)
 * [19 Dec 2018 Ph0wn, my first IoT CTF - Part 3 using HydraBus](http://sebastien.andrivet.com/en/posts/ph0wn-my-first-iot-ctf-part-3/)
