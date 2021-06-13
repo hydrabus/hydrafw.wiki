@@ -41,10 +41,11 @@ Press/Blogs related to HydraBus/HydraNFC:
 * [2 Oct 2017 - HydraBus Presentation](https://ark444.github.io/posts/HydraBus_presentation)
 * [1 Oct 2014 - cnx-software HydraBus/HydraNFC](https://www.cnx-software.com/2014/10/01/hydrabus-is-an-open-source-hardware-stm32-devkit-with-support-for-nfc-via-hydranfc-shield/)
 
-Tutorial related to HydraBus:
+Tutorial/Workshop/Training related to HydraBus:
 * https://ark444.github.io/posts/HydraBus_presentation
+* https://github.com/rdomanski/hardware_hacking/tree/master/my_talks/Hardware_Hacking_101
 
-Tutorial related to HydraBus & HydraNFC:
+Tutorialrelated to HydraBus & HydraNFC:
 * https://github.com/hydrabus/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial
 
 Hack/Challenge using HydraBus:
