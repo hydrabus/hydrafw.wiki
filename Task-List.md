@@ -2,7 +2,7 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks, coordinate with the person in parentheses.
 
-Try IRC first (libera.chat channel [#hydrabus at libera.chat](irc://irc.libera.chat/hydrabus)), then email.
+Try IRC first (libera.chat channel [#hydrabus at libera.chat](https://web.libera.chat/#hydrabus)), then email.
 
 ### HydraFW v0.11 Work In Progress:
 - [X] [nlfx](https://github.com/nlfx) has Implemented serprog protocol SPI speed for flashrom ([PR#124](https://github.com/hydrabus/hydrafw/pull/124)) (before it was hard coded to max speed)
