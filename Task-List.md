@@ -24,10 +24,6 @@ Try IRC first (libera.chat channel [#hydrabus at libera.chat](https://web.libera
   - [ ] Read a configuration file from SDcard(if present) and boot a custom firmware from SDcard(execution in SRAM).
   - [ ] other idea TBD.
 
-- Protection/Debug features(for developer):
-  - [ ] Implement basic stack overflow/underflow check with canaries between each stack (probably need chibios patch)
-  - [ ] Implement advanced stack overflow/underflow protection using M4F MPU
-
 ##### HydraBus specific:
 - [ ] Generate DAC output advanced mode using waveform and DMA to generate Sin, Square ...
   - [ ] Add Offset and Frequency parameter for waveforms.
