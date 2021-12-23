@@ -69,7 +69,7 @@ You can also define options for `scan` like `continuous` mode and its `period` (
 
 To stop a `scan continuous` just press `UBTN`.
 
-# Emul ISO 14443A Tag UID (Alpha version WIP)
+# Emul ISO 14443A Tag UID (Alpha version)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate ISO 14443A tag UID type following commands:
 ```
@@ -105,7 +105,7 @@ ATQA: 0004
  SAK: 20
 ```
 
-# Emul [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag (Alpha version WIP)
+# Emul [MIFARE Ultralight](http://www.nxp.com/products/identification-and-security/mifare-ics/mifare-ultralight/mifare-ultralight-contactless-single-ticket-ic:MF0ICU1) Tag (Alpha version)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate MIFARE Ultralight tag (previously read using **read-mf-ul mf-ul-64bytes-data.mfd**) type following commands:
 ```
@@ -139,7 +139,7 @@ Done, 0 of 16 pages readed.
 As this feature is alpha and need a rewrite see https://github.com/bvernoux/hydrafw/issues/43, data cannot be read accurately/correctly today(because of timing problem in emulation...) with reader like SCM Micro / SCL3711-NFC&RW.
 It is mainly for POC.
 
-# Emul Mifare Classic Tag UID (Alpha version WIP)
+# Emul Mifare Classic Tag UID (Alpha version/Does not support Crypto)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC.
 * Example to emulate Mifare One tag UID type following commands:
 ```
@@ -174,7 +174,7 @@ ATQA: 0004
 ```
 Note: Timing can be adjusted to be compliant as expected **Response after** shall be 1172 cycles.
 
-# Unique NFC sniffer design
+# Unique NFC sniffer design (support only ISO14443A @106kbit/s)
 
 HydraNFC firmware called HydraFW (requires HydraBus) can sniff ISO14443A PICC and PCD both sides in real-time without any loss (with an ultra optimized synchronization, LUT and asm optimization and of course with the help of TI TRF7970A special raw mode with data sampled @3.39MHz using SPI slave with DMA circular buffer).
 
@@ -195,14 +195,14 @@ So there is room to decode/encode any protocol at up to 1MHz (when NFC is limite
 
 Advantage is also GPIO of STM32F4 can exceed 80MHz, so it is also possible to encode anything at 13.56MHz (limited by NFC) and define/create custom NFC encoder/decoder.
 
-# Launch NFC sniffer from console
+# Launch NFC sniffer from console (support only ISO14443A @106kbit/s)
 * Using console type `nfc sniff` + **Enter** (or pressing & releasing HydraNFC `K3 button` to start the sniffer, sniff ISO14443A)
 * Stop the sniffer by pressing & releasing HydraNFC `K4 button` 
   * All sniffed data are displayed in console
   * If a MicroSD is present, it will automatically save the trace in a txt file when sniffer is stopped (K4 is pressed & released).
 
 
-# Sniffer ISO14443A wireshark pcap
+# Sniffer ISO14443A wireshark pcap (support only ISO14443A @106kbit/s)
 HydraFW support officially sniffer with pcap output since https://github.com/hydrabus/hydrafw/pull/109 commit https://github.com/Baldanos/hydrafw/commit/51ca6636dfc04580519e421dbfbfae975956bdda and so it is integrated in HydraFW v0.10 or more
 
 1) The hardware:
@@ -230,7 +230,7 @@ HydraFW support officially sniffer with pcap output since https://github.com/hyd
 5) Configure Wireshark with lua dissector and open the pcap
    * The wireshark lua dissector with documentation is available here https://github.com/NicoHub/Wireshark-RFID-dissector
 
-# Autonomous/stand-alone sniffer mode
+# Autonomous/stand-alone sniffer mode (support only ISO14443A @106kbit/s)
 1) The hardware:
 - 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications)
 - 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
@@ -255,7 +255,7 @@ HydraFW support officially sniffer with pcap output since https://github.com/hyd
 
    * Files are created in root of the microsd and are text files with similar format as proxmark (except there's no ! for parity) (saved in a txt file with an incremented number each time)
 
-# Sniffer ISO14443A with unique hard real-time infinite trace mode
+# Sniffer ISO14443A with unique hard real-time infinite trace mode (support only ISO14443A @106kbit/s)
 ## 1) Hardware required
 - 1 PC (Windows or Linux) with up to 3 USB port available (or a USB 2.0 HS Hub).
   - 1 USB port for HydraBus/hydrafw console to configure the sniffer
