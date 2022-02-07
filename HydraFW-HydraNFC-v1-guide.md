@@ -264,7 +264,7 @@ HydraFW support officially sniffer with pcap output since https://github.com/hyd
 - 1 NFC reader like [SCL3711](http://www.identiveusa.com/contactless-mobile-reader-scl3711.htm), android phone(which can read NFC tags)...
 - 1 [HydraBus](http://hydrabus.com/hydrabus-1-0-specifications) with at least [HydraFW v0.8 Beta](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta)
 - 1 [HydraNFC (with NFC Antenna included)](http://hydrabus.com/hydranfc-1-0-specifications)
-- 1 [FTDI interface C232HM-DDHSL-0](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HM_MPSSE_CABLE.PDF)
+- 1 [FTDI interface C232HM-DDHSL-0](https://ftdichip.com/products/c232hm-ddhsl-0-2)
 
   - UART FTDI C232HM-DDHSL-0 to HydraBus connection:
 
