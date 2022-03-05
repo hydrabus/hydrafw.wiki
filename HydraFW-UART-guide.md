@@ -151,11 +151,11 @@ For more details on UARTprotocol see:
 http://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter
 
 Tests & informations from Philippe Teuwen Wiki:
-http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
+https://wiki.yobi.be/index.php/HydraNFC#HydraBus_UART
 
 Recommended USB High Speed to UART interface (for realtime data input/output using High Speed UART):
 - [FTDI interface C232HM-DDHSL-0](https://ftdichip.com/products/c232hm-ddhsl-0-2) (3.3V Output Level, 0.5M cable)
-See http://wiki.yobi.be/wiki/HydraNFC#HydraBus_UART
+See https://wiki.yobi.be/index.php/HydraNFC#HydraBus_UART
 - I recommend to use FTDI C32HM-DDHSL-0 cable with 6MegaBaud (8N1) settings on both side (tested with HydraBus uart1 bridge & FTDI C232HM-DDHSL-0)
 - Datasheet: https://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HD_UART_CABLE.pdf
   - UART FTDI C232HM-DDHSL-0 to HydraBus connection:
