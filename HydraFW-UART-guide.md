@@ -155,6 +155,8 @@ https://wiki.yobi.be/index.php/HydraNFC#HydraBus_UART
 
 ## Recommended USB High Speed to UART interface (for real-time data input/output using High Speed UART)
 ### STLINK-V3SET USB2.0 HS interface (USB CDC up to 10.5MBaud)
+Support HydraBus v1 UART1(PA10/USART1_RX & PA9/USART1_TX) up to 10.5Mbaud
+
 - See https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE#2-2-connect-stlink-v3set-swd--swo--usart1txrx-to-hydrabus-v1-for-advanced-debuggingtraces
 ![STM32CubeIDE_HydraBus_v1_Debug_SWD_SWO_VCD_USART1_STLINK-V3SET](https://github.com/hydrabus/hydrafw/wiki/STM32CubeIDE_HydraBus_v1_Debug_SWD_SWO_VCD_USART1_STLINK-V3SET.jpg)
 
