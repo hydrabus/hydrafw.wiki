@@ -10,10 +10,12 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
 
 ## 2) Connect STLINK-V3SET (Programmer/Debugger) to HydraBus v1
 
-### 2-1) Connect STLINK-V3SET SWD to HydraBus v1 SWD (for basic debugging):
+### 2-1) Connect STLINK-V3SET SWD to HydraBus v1 SWD (for basic debugging)
   ![Connect STLINK-V3SET SWD to HydraBus v1 SWD](STM32CubeIDE_HydraBus_v1_Debug_SWD_STLINK-V3SET.jpg)
 
 ### 2-2) Connect STLINK-V3SET SWD / SWO & USART1(TX/RX) to HydraBus v1 (for advanced debugging/traces):
+Support HydraBus v1 UART1(PA10/USART1_RX & PA9/USART1_TX) up to 10.5Mbaud
+
   ![Connect STLINK-V3SET SWD/SWO/USART to HydraBus v1](STM32CubeIDE_HydraBus_v1_Debug_SWD_SWO_VCD_USART1_STLINK-V3SET.jpg)
 
 ## 3) Software requirements
