@@ -153,7 +153,12 @@ http://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter
 Tests & informations from Philippe Teuwen Wiki:
 https://wiki.yobi.be/index.php/HydraNFC#HydraBus_UART
 
-Recommended USB High Speed to UART interface (for realtime data input/output using High Speed UART):
+## Recommended USB High Speed to UART interface (for real-time data input/output using High Speed UART)
+### STLINK-V3SET USB2.0 HS interface (USB CDC up to 10.5MBaud)
+- See https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE#2-2-connect-stlink-v3set-swd--swo--usart1txrx-to-hydrabus-v1-for-advanced-debuggingtraces
+![STM32CubeIDE_HydraBus_v1_Debug_SWD_SWO_VCD_USART1_STLINK-V3SET](https://github.com/hydrabus/hydrafw/wiki/STM32CubeIDE_HydraBus_v1_Debug_SWD_SWO_VCD_USART1_STLINK-V3SET.jpg)
+
+### FTDI USB2.0HS interface (USB CDC support up to 8.4MBaud)
 - [FTDI interface C232HM-DDHSL-0](https://ftdichip.com/products/c232hm-ddhsl-0-2) (3.3V Output Level, 0.5M cable)
 See https://wiki.yobi.be/index.php/HydraNFC#HydraBus_UART
 - I recommend to use FTDI C32HM-DDHSL-0 cable with 6MegaBaud (8N1) settings on both side (tested with HydraBus uart1 bridge & FTDI C232HM-DDHSL-0)
