@@ -26,6 +26,9 @@ If windows have problem to detect the device use an **External** USB1.1 or 2.0 H
 #### 4) Install the USB DFU driver
 1. Download and Extract archive STSW-STM32080 from URL: [http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916](http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1533/PF257916)
 * When archive STSW-STM32080 is extracted follow readme.txt (in root dir) to install USB DFU driver and other tools.
+  * By default Windows DFU USB Driver are available in `C:\Program Files (x86)\STMicroelectronics\Software\DfuSe v3.0.6\Bin\Driver`
+    * Install the version for your computer
+    * Example for `Windows 10 64bits` execute `C:\Program Files (x86)\STMicroelectronics\Software\DfuSe v3.0.6\Bin\Driver\Win10\dpinst_amd64.exe`
 
 * Also depending on Windows system especially Windows 8 it is required to disable signed driver else install of USB DFU Driver is impossible.
   * Step by step tutorial to disable signed driver on Windows 8:
