@@ -30,11 +30,6 @@ If windows have problem to detect the device use an **External** USB1.1 or 2.0 H
     * Install the version for your computer
     * Example for `Windows 10 64bits` execute `C:\Program Files (x86)\STMicroelectronics\Software\DfuSe v3.0.6\Bin\Driver\Win10\dpinst_amd64.exe`
 
-* Also depending on Windows system especially Windows 8 it is required to disable signed driver else install of USB DFU Driver is impossible.
-  * Step by step tutorial to disable signed driver on Windows 8:
-[https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8)
-  * Then repeat previous step to install USB DFU driver and other tools.
-
 #### 5) go into the utils\windows_dfu_util folder and run update_fw_usb_dfu_hydrafw.bat (will flash latest firmware during about 10s)
 Before this step you shall build the firmware or extract a prebuilt firmware from https://github.com/hydrabus/hydrafw/releases example `build_HydraFW.xxx.zip` and extract it in root of `hydrafw` in order to have `build` directory with all prebuilt files in it.
 Steps to build the firmware are available in https://github.com/hydrabus/hydrafw
