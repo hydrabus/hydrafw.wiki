@@ -22,6 +22,7 @@ HydraBus use cases:
 ...
 
 Video related to HydraBus / HydraNFC:
+* [9 Sept 2022 Flashback Team Extracting Firmware from Embedded Devices (SPI NOR Flash)](https://www.youtube.com/watch?v=nruUuDalNR0)
 * [HydraBus Assembly Video](https://www.youtube.com/watch?v=9lFEPG8EG6w)
   * See also https://lab401.com/development/15-hydrabus.html
 * [HydraNFC Getting Started Video](https://www.youtube.com/watch?v=-bYXXqPaB4s)
@@ -29,6 +30,7 @@ Video related to HydraBus / HydraNFC:
   * See also https://lab401.com/development/16-hydrabus.html
 
 Press/Blogs related to HydraBus/HydraNFC:
+
 * [31 Mar 2021 TrendMicro articles about LoRaWAN security in 3 parts (TrendMicro/Sebastien Dudek)](https://hydrabus.com/2021/03/31/trendmicro-articles-about-lorawan-security-in-3-parts-spoiler-use-of-hydrabus-is-in-part3)
 * [29 Aug 2020 Read & Fuzz contactless smart cards with HydraNFC v2 (Part 2) (Guillaume Vinet)](https://hydrabus.com/2020/08/30/read-fuzz-contactless-smart-cards-with-hydranfc-v2-part-2)
 * [29 Aug 2020 Read & Fuzz contactless smart cards with HydraNFC v2 (Part 1) (Guillaume Vinet)](https://hydrabus.com/2020/08/29/read-fuzz-contactless-smart-cards-with-hydranfc-v2)
