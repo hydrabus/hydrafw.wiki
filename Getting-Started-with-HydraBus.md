@@ -47,7 +47,7 @@ Press/Blogs related to HydraBus/HydraNFC:
 * [2 Oct 2017 - HydraBus Presentation (Ark444)](https://ark444.github.io/posts/HydraBus_presentation)
 * [1 Oct 2014 - cnx-software HydraBus/HydraNFC](https://www.cnx-software.com/2014/10/01/hydrabus-is-an-open-source-hardware-stm32-devkit-with-support-for-nfc-via-hydranfc-shield/)
 
-Conference related to HydraBus:
+Conference Talk related to HydraBus:
 * https://www.blackalps.ch/ba-17/files/talks/BlackAlps17-Vernoux.pdf
 
 Tutorial/Workshop/Training related to HydraBus:
