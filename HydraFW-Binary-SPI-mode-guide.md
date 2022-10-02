@@ -100,6 +100,17 @@ Once these additional bytes were sent, Hydrabus will respond with the read bytes
 
 `avrdude -c buspirate -P <hydrabus comm port> -p <chipname>  ...`
 
+### Example connection AVR MCU / HydraBus SPI2
+ISP programming AVR MCU with AVR 6 pin ISP Header (Arduino, etc.)
+| AVR 6 pin ISP Header       | HydraBus SPI2  | Details            |
+|----------------------------|----------------|--------------------|
+| MISO Pin1                  | SPI2 MISO: PC2 | AVR MISO           |
+| Vcc Pin2                   | 3V3 or 5V      | Check AVR voltage  |
+| SCLK Pin3                  | SPI2 SCK: PB10 | AVR SCLK           |
+| MOSI Pin4                  | SPI2 MOSI: PC3 | SPI MOSI           |
+| /RST Reset Pin5            | SPI2 CS: PC1   | AVR Reset          |
+| GND Pin6                   | GND            |                    |
+
 See http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming for more details as this mode if fully compatible with Bus Pirate AVR Programming and tested with success with ATMEGA328P/Nano board
 
 2) Example [bbio_hydranfc_init.py](https://github.com/hydrabus/hydrafw/blob/master/contrib/bbio_hydranfc/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
