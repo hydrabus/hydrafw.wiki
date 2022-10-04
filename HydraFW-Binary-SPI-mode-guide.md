@@ -102,6 +102,8 @@ Once these additional bytes were sent, Hydrabus will respond with the read bytes
 
 ### Example connection AVR MCU / HydraBus SPI2
 ISP programming AVR MCU with AVR 6 pin ISP Header (Arduino, etc.)
+* https://www.arduino.cc/en/uploads/Main/ArduinoNanoManual23.pdf
+
 | AVR 6 pin ISP Header       | HydraBus SPI2  | Details            |
 |----------------------------|----------------|--------------------|
 | MISO Pin1                  | SPI2 MISO: PC2 | AVR MISO           |
