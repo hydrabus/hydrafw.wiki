@@ -13,7 +13,7 @@ I2C is a common 2-wire bus for low speed interfaces.
 
 This guide is updated towards development firmware
 
-Actual firmware does not support following I2C special features (usually not used in a big majority of I2C devices)
+Actual firmware does not support following I2C special features (usually not used in majority of I2C devices)
 * [I2C clock stretching](https://en.wikipedia.org/wiki/I%C2%B2C#Clock_stretching_using_SCL)
   - See Issue https://github.com/hydrabus/hydrafw/issues/141
 * [I2C multi-controllers/multi-master Arbitration using SDA](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration%20using%20SDA)
