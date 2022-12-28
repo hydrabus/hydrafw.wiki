@@ -114,15 +114,15 @@ Interrupt by pressing user button.
 ACK/NACK management is same as BusPirate I2C see chapter ACK/NACK management:
 http://dangerousprototypes.com/docs/I2C
 
-For more details on I2Cprotocol see:
-http://en.wikipedia.org/wiki/I%C2%B2C
-
 I2C Pull-up Resistors:
-It is recommended to use external Pull-Up resistors (for I2C > 100KHz, like 10K for 100Khz and 2.2K for 400KHz/1MHz).
+It is recommended to use external Pull-Up resistors (for I2C > 100KHz, like 10K for 100KHz and <1.77K for 400KHz/1MHz).
+* Recommended resistor for Fast-mode I2C is 1.6K (min 967 Ohms and max 1.77K with Cb=200 pF, VCC=3.3 V).
+  * See https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/I2C-Bus-Pullup-Resistor-Calculation.pdf
 
-So recommended resistor for I2C is 2.2K.
-
-http://dsscircuits.com/articles/effects-of-varying-i2c-pull-up-resistors
-
-http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications
-
+For more details see:
+* Wikipedia 
+  * https://en.wikipedia.org/wiki/I%C2%B2C
+* Electronics Design Network
+  * https://www.edn.com/design-calculations-for-robust-i2c-communications/
+* Texas Instruments
+  * Application Note: A Basic Guide to I2C https://www.ti.com/lit/pdf/sbaa565
