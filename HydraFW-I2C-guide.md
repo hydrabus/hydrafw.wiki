@@ -27,7 +27,7 @@ Actual firmware does not support following I2C special features (usually not use
 
 - `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
-- `frequency` with floating frequency value (support `k` (for khz), `m` (for mhz) suffix or no suffix)
+- `frequency` with floating frequency value (support `k` (for KHz), `m` (for MHz) suffix or no suffix)
     - Frequencies available: `50khz`, `100khz`, `400khz`, `1mhz`
 
 - `scan` search I2C device(s) from address 0x01 to address 0x77 
