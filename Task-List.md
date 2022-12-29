@@ -9,6 +9,7 @@ Try IRC first (libera.chat channel [#hydrabus at libera.chat](https://web.libera
 - [X] UART Baud rate detector
 - [X] Memory pool allocator for temporary buffers
 - [X] Replace the CAN ID filter to a mask filter
+- [ ] Add I2C clock stretching see https://github.com/hydrabus/hydrafw/issues/141
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
