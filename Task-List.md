@@ -10,7 +10,7 @@ Try IRC first (libera.chat channel [#hydrabus at libera.chat](https://web.libera
 - [X] Memory pool allocator for temporary buffers
 - [X] Replace the CAN ID filter to a mask filter
 - [ ] Add I2C clock stretching (Console & BBIO mode) 
-  - [ ] Console https://github.com/hydrabus/hydrafw/issues/141
+  - [X] Console https://github.com/hydrabus/hydrafw/issues/141
   - [ ] BBIO mode https://github.com/hydrabus/hydrafw/issues/143
 - [ ] TBD
 
