@@ -16,7 +16,7 @@ This guide is updated towards development firmware
   - See https://training.ti.com/i2c-clock-stretching
   - See solved issue https://github.com/hydrabus/hydrafw/issues/141
 
-Actual firmware does not support following I2C special features (usually not used in majority of I2C devices)
+Actual firmware does not support following I2C/SMBus/PMBus special features
 * [I2C multi-controllers/multi-master Arbitration using SDA](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration%20using%20SDA)
 * [Arbitration in SMBus](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration_in_SMBus)
 * [Arbitration in PMBus](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration_in_PMBus)
@@ -29,6 +29,10 @@ Actual firmware does not support following I2C special features (usually not use
 
 - `frequency` with floating frequency value (support `k` (for KHz), `m` (for MHz) suffix or no suffix)
     - Frequencies available: `50khz`, `100khz`, `400khz`, `1mhz`
+
+- `clock-stretch` with maximum clock stretch tick count. (0 = Disabled, n = Ticks)
+    - The tick count duration depends of the frequency used
+      - It can be displayed using `show` command
 
 - `scan` search I2C device(s) from address 0x01 to address 0x77 
   - Note: returned scan hexadecimal value corresponds to 7bits I2C address(range 0x01 to 0x77) so it shall be converted to 8bits R or W address before usage.
