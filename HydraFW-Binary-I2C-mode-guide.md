@@ -2,9 +2,11 @@
 
 This guide is updated towards development firmware
 
+* [I2C clock stretching](https://en.wikipedia.org/wiki/I%C2%B2C#Clock_stretching_using_SCL) Implemented [commit ebf732 (02 Jan 2023)](https://github.com/hydrabus/hydrafw/commit/ebf732984180dffb30dbc8ef1a75329b7834a86f)
+  - See https://training.ti.com/i2c-clock-stretching
+  - See solved issue https://github.com/hydrabus/hydrafw/issues/143
+
 Actual firmware does not support following I2C special features (usually not used in majority of I2C devices)
-* [I2C clock stretching](https://en.wikipedia.org/wiki/I%C2%B2C#Clock_stretching_using_SCL)
-  - See Issue https://github.com/hydrabus/hydrafw/issues/141
 * [I2C multi-controllers/multi-master Arbitration using SDA](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration%20using%20SDA)
 * [Arbitration in SMBus](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration_in_SMBus)
 * [Arbitration in PMBus](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration_in_PMBus)
@@ -21,6 +23,7 @@ Once the I2C mode has been selected, the following commands are available :
 - `0b00001000` I2C Write-then-read
 - `0b00001111` Sniff all I2C traffic
 - `0b0001xxxx` Bulk I2C write
+- `0b00100000` I2C Clock stretching configuration
 - `0b01000x00` Configure I2C peripheral
 - `0b011000xx` Set I2C speed
 - `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
@@ -46,6 +49,7 @@ Returns `0x01`
 
 ### I2C Write-then-read (`0b00001000`)
 This command is used to send at most 4096 bytes and will read at most 4096 bytes of data.
+
 Format : 
 ```
 Byte 1           2          3          4          5         6        ...
@@ -72,6 +76,17 @@ Send a byte to stop the sniffer. Hydrabus will respond with `0x01` once sniffer 
 ### Bulk I2C write (`0b0001xxxx`)
 In this mode, the last 4 bits of the command define the number of bytes to write (from 1 to 16) (Command `0b00010000` will send 1 byte).
 Hydrabus replies `0x01` to the bulk I2C command. After each data byte the Hydrabus returns the ACK `0x00` or NACK `0x01` bit from the slave device. 
+
+### I2C Clock stretching configuration (`0b00100000`)
+This command sets the I2C clock stretching timeout (32bits unsigned value up to 2^32, 0=Disable)
+
+Format : 
+```
+Byte 1            2           3          4     
+|----------|----------|----------|----------|
+[Maximum number of I2C clock stretch cycles ]
+```
+The maximum number of I2C clock stretch cycles in big-endian format.
 
 ### Set I2C speed (`0b011000xx`)
 This command sets the I2C device speed.
