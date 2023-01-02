@@ -5,11 +5,12 @@ The following list will be removed once everything is moved to the Issues List, 
 Try IRC first (libera.chat channel [#hydrabus at libera.chat](https://web.libera.chat/#hydrabus)), then email.
 
 ### HydraFW v0.11 Work In Progress:
-- [X] [nlfx](https://github.com/nlfx) has Implemented serprog protocol SPI speed for flashrom ([PR#124](https://github.com/hydrabus/hydrafw/pull/124)) (before it was hard coded to max speed)
+- [X] [nlfx](https://github.com/nlfx) Implemented serprog protocol SPI speed for flashrom ([PR#124](https://github.com/hydrabus/hydrafw/pull/124)) (before it was hard coded to max speed)
 - [X] UART Baud rate detector
 - [X] Memory pool allocator for temporary buffers
 - [X] Replace the CAN ID filter to a mask filter
-- [X] Add I2C clock stretching (Console & BBIO mode) 
+- [X] [jbglaw](https://github.com/jbglaw) Implemented onewire scan for multiple devices (https://github.com/hydrabus/hydrafw/pull/139)](onewire: Implement `scan` for multiple devices)
+- [X] [r12f](https://github.com/r12f) Implemented I2C clock stretching
   - [X] Console https://github.com/hydrabus/hydrafw/issues/141
   - [X] BBIO mode https://github.com/hydrabus/hydrafw/issues/143
 - [ ] TBD
