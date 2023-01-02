@@ -82,9 +82,9 @@ This command sets the I2C clock stretching timeout (32bits unsigned value up to 
 
 Format : 
 ```
-Byte 1            2           3          4     
-|----------|----------|----------|----------|
-[Maximum number of I2C clock stretch cycles ]
+Byte 1           2          3          4          5     
+|----------|----------|----------|----------|----------|
+ [command ] [Maximum number of I2C clock stretch cycles]
 ```
 The maximum number of I2C clock stretch cycles in big-endian format.
 
