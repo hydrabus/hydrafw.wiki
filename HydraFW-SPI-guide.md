@@ -148,7 +148,7 @@ READ: 0x00 0x00 0x00 0x00
 ## Flashrom usage
 
 Since [c10868f345027142b0bcea3c76b8ebd8c27d45c0](https://github.com/hydrabus/hydrafw/commit/c10868f345027142b0bcea3c76b8ebd8c27d45c0), it is possible to use Hydrabus with [Flashrom](https://www.flashrom.org/Flashrom) using the  [Serprog protocol](https://github.com/flashrom/flashrom/blob/master/Documentation/serprog-protocol.txt).
- * Supported with any version of [Flashrom](https://www.flashrom.org/Flashrom) since v0.9.8 or more (tested with success also with latest Flashrom v1.2)
+ * Supported with any version of [Flashrom](https://www.flashrom.org/Flashrom) since v0.9.8 or more (tested with success also with Flashrom v1.2 / v1.3)
  * flashrom v1.3 or more can be used with Windows (tested with success with Windows10) it just need to be rebuilt from source with MSYS2/MINGW64
    * See pre-built version for Windows10 with MSYS2/MINGW64 in https://hydrabus.com/flashrom
 
@@ -179,7 +179,7 @@ Since [c10868f345027142b0bcea3c76b8ebd8c27d45c0](https://github.com/hydrabus/hyd
 flashrom -p serprog:dev=<serial port>
 ```
 
-### Advanced usage changing spispeed to 1.31mhz(2M rounded to nearest=>1.31MHz)
+### Advanced usage changing spispeed to 1.31MHz(2M rounded to nearest=>1.31MHz)
 
 ```
 flashrom -p serprog:dev=<serial port>,spispeed=2M
