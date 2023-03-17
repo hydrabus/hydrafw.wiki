@@ -2,6 +2,11 @@
 
 This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
+This mode allows to control SPI1 or SPI2
+
+- SPI1 pins: CS=PA15, SCK=PB3, MISO=PB4, MOSI=PB5
+- SPI2 pins: CS=PC1, SCK=PB10, MISO=PC2, MOSI=PC3
+
 ## Commands
 Once the SPI mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
