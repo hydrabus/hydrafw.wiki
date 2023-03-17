@@ -11,6 +11,10 @@ Actual firmware does not support following I2C special features (usually not use
 * [Arbitration in SMBus](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration_in_SMBus)
 * [Arbitration in PMBus](https://en.wikipedia.org/wiki/I%C2%B2C#Arbitration_in_PMBus)
 
+This mode allows to control I2C1
+* I2C1 pins: SCL=PB6, SDA=PB7
+* For more details on I2C1 see https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide
+
 ## Commands
 Once the I2C mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
