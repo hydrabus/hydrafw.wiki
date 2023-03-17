@@ -21,7 +21,7 @@ Once the raw-wire mode has been selected, the following commands are available :
 - `0b11xxxxxx` [Binary Auxiliary pins](https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins)
 
 ## Command details
-###Read byte (`0b00000110`)
+### Read byte (`0b00000110`)
 This command ready a byte on the raw-wire bus, and sends it back to the user.
 
 ### Read bit (`0b00000111`)
