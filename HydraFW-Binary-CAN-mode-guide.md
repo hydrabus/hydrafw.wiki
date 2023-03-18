@@ -4,6 +4,12 @@ This guide is updated towards development firmware
 
 For hardware shield supported see https://github.com/smillier/HydraLINCAN
 
+This mode allows to control CAN1 or CAN2
+- CAN1 pins: TX=PB9, RX=PB8
+- CAN2 pins: TX=PB13, RX=PB12
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide
+
 ## Commands
 Once the CAN mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
