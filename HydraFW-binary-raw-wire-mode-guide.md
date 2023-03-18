@@ -2,6 +2,12 @@
 
 This guide is updated towards development firmware
 
+This mode allows to control 2-Wire and 3-Wire (called raw-wire)
+- 2-Wire pins: CLK=PB3, IO=PB4
+  - For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-2wire-guide
+- 3-Wire pins: CLK=PB3, SDI=PB4, SDO=PB5
+  - For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-3wire-guide
+
 ## Commands
 Once the raw-wire mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
