@@ -2,6 +2,11 @@
 
 This guide is updated towards development firmware
 
+This mode allows to control MMC
+- MMC pins: CLK=PC12, CMD=PD2, D0=PC8
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-MMC-guide
+
 ## Commands
 
 Once the MMC mode has been selected, the following commands are available :
