@@ -2,6 +2,11 @@
 
 This guide is updated towards firmware [release HydraFW master commit [e93be6c](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e) or more]
 
+This mode allows to control SMARTCARD
+- SMARTCARD pins: /VCC=PA5, RST=PA6, CD=PA7, CLK=PA8, TX=PB6
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide
+
 ## Commands
 Once the SMARTCARD mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
