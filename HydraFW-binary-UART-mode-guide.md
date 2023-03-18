@@ -4,6 +4,12 @@ This guide is updated towards firmware [release HydraFW v0.9 Beta](https://githu
 
 ~~Default STM32 UART used is uart2 see https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide#configuration-options for more details~~ not anymore since [463bfc5ad230e4a73c32aed6a726dd4c74997364](https://github.com/hydrabus/hydrafw/commit/463bfc5ad230e4a73c32aed6a726dd4c74997364) (it is now UART1 by default)
 
+This mode allows to control UART1 or UART2
+- UART1 pins: TX=PA9, RX=PA10
+- UART2 pins: TX=PA2, RX=PA3
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide
+
 ## Commands
 Once the UART mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
