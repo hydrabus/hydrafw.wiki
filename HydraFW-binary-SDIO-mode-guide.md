@@ -2,6 +2,9 @@
 
 This guide is updated towards development firmware
 
+This mode allows to control SDIO
+- SDIO pins: CLK=PC12, CMD=PD2, D0=PC8
+
 ## Commands
 
 Once the SDIO mode has been selected, the following commands are available :
