@@ -2,6 +2,11 @@
 
 This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
+This mode allows to control 1-Wire
+- 1-Wire pin: PIN=PB11
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-1-wire-guide
+
 ## Commands
 Once the raw-wire mode has been selected, the following commands are available : 
 - `0b00000000` Return to main mode. Returns `BBIO1`
