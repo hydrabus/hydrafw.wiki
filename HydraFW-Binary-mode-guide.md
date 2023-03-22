@@ -16,6 +16,10 @@ Like the bus pirate, HydraBus can be used inwith a more compact protocol which a
   - PIN (Since [e9451c71dfbe44fe5623be493c0cfa1c307aae29](https://github.com/hydrabus/hydrafw/commit/e9451c71dfbe44fe5623be493c0cfa1c307aae29))
   - NAND Flash (Since [0685c439a9765073dd5848872f7f174ed7bbe8aa](https://github.com/hydrabus/hydrafw/commit/0685c439a9765073dd5848872f7f174ed7bbe8aa))
   - SMARTCARD (Since [e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e))
+  - NFC Reader (Since [0264ac7515d2811576b6db2af00ab7878686ee3e](https://github.com/hydrabus/hydrafw/commit/0264ac7515d2811576b6db2af00ab7878686ee3e))
+  - MMC (Since [532e4ed70666062f10f2fe47bd6108e64f4e9e10](https://github.com/hydrabus/hydrafw/commit/532e4ed70666062f10f2fe47bd6108e64f4e9e10))
+  - SDIO (Since [28deb4fdfefc1e2d2a41c364197147b16e42d8c3](https://github.com/hydrabus/hydrafw/commit/28deb4fdfefc1e2d2a41c364197147b16e42d8c3))
+  - Auxiliary pins (Since [858de3f1fe260b07ad0d0893f3bded5ee730b018](https://github.com/hydrabus/hydrafw/commit/858de3f1fe260b07ad0d0893f3bded5ee730b018))
 
 **Note** All hex (`0x00`)  or binary (`0b00000000`) values below represent a raw byte, not an ASCII string.
 
@@ -33,14 +37,27 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000110` JTAG mode. Returns `OCD1`
 - `0b00001000` [CAN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) Returns `CAN1`
 - `0b00001001` [PIN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) Returns `PIN1`
-- `0b00001010` [NAND mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide) Returns `FLA1`
+- `0b00001010` [NAND Flash mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide) Returns `FLA1`
 - `0b00001011` [SMARTCARD mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SMARTCARD-mode-guide) Returns `CRD1`
+- `0b00001100` [NFC Reader mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NFC-Reader-mode-guide) Returns `NFC1`
+- `0b00001101` [MMC mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-MMC-mode-guide) Returns `MMC1`
+- `0b00001110` [SDIO mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SDIO-mode-guide) Returns `SDI1`
 - `0b00001111` Returns to console mode. (Ctrl-O (SI) can be pressed if you need to exit Binary Mode from a Console Terminal app). Returns `Hydrabus`
 
 ### Utilities
 - `0b00010100` Read ADC (PA1). Returns 2 bytes with the ADC value (big-endian).
 - `0b00010101` Read ADC (PA1) continuously. Returns ADC values continuously. Stop by sending `0x00`.
 - `0b00010110` Read PWM frequency (PC6). Returns frequency in Hz (4 bytes), then duty cycle in % (4 bytes).
+
+### Auxiliary-pins
+- `0b11000000` Read auxiliary pins
+- `0b1101wxyz` Write auxiliary pins
+- `0b11100000` Read auxiliary pins mode
+- `0b11110000` Set auxiliary pins mode
+
+Auxiliary-pins are not available for all BBIO modes see each BBIO mode to check if available.
+
+For more details on Binary Auxiliary-pins see https://github.com/hydrabus/hydrafw/wiki/Auxiliary-pins
 
 ## Related information
 Information about the bus pirate binary mode is available here : 
