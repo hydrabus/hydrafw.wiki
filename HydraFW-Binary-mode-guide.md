@@ -1,6 +1,6 @@
 # HydraFW Binary mode guide
 
-This guide is updated towards firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
+This guide is updated towards Development firmware
 ## Binary mode description:
 
 Like the bus pirate, HydraBus can be used inwith a more compact protocol which allows scripting its usage
