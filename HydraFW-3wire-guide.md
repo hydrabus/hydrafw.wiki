@@ -19,7 +19,7 @@ This guide is updated towards firmware [release HydraFW v0.10](https://github.co
 
 - `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
-- `frequency` with floating frequency value (support `k` (for khz), `m` (for mhz) suffix or no suffix)
+- `frequency` with floating frequency value: support `k` (for kHz), `m` (for MHz) suffix or no suffix (for Hz)
     - Frequencies available: up to 1MHz
 
 - `polarity` to select the clock idle level (`0` or `1`)
