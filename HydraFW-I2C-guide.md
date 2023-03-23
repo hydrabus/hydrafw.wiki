@@ -27,7 +27,7 @@ Actual firmware does not support following I2C/SMBus/PMBus special features
 
 - `pull` with parameter `up` or `down` or `floating` to choose internal MCU pull up/down or no pull/external
 
-- `frequency` with floating frequency value (support `k` (for KHz), `m` (for MHz) suffix or no suffix)
+- `frequency` with floating frequency value: support `k` (for kHz), `m` (for MHz) suffix or no suffix (for Hz)
     - Frequencies available: `50khz`, `100khz`, `400khz`, `1mhz`
 
 - `clock-stretch` with maximum clock stretch tick count. (0 = Disabled, n = Ticks)
