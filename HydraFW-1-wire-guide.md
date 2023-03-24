@@ -9,7 +9,7 @@ Pull-up/down resistors Integrated in MCU: Between 30 to 50K (Typical 40K).
 Maximum voltage: 5.5volts (5volt safe)
 ```
 
-This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 
 ## Protocol configuration syntax description:
 
@@ -19,7 +19,7 @@ This guide is updated towards firmware [release HydraFW v0.10 and later](https:/
 
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
 
-- `scan` Discovers device on the 1-wire bus and displays their addresses.
+- `scan` Discovers multiple devices on the 1-wire bus and displays their addresses.
 
 - `exit` to exit 1-wire mode
 
