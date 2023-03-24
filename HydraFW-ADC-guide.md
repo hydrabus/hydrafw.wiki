@@ -5,7 +5,7 @@ Input: 0 to 3.3V
 Resolution: 12bits
 ```
 
-This guide is updated towards firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
+This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
 
 ## ADC configuration syntax description:
 
