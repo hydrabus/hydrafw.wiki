@@ -1,6 +1,6 @@
 # HydraFW binary SMARTCARD mode guide
 
-This guide is updated towards firmware [release HydraFW master commit [e93be6c](https://github.com/hydrabus/hydrafw/commit/e93be6ced16bcbc0faacd2ac24fa5fa1bedf6d0e) or more]
+This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
 
 This mode allows to control SMARTCARD
 - SMARTCARD pins: /VCC=PA5, RST=PA6, CD=PA7, CLK=PA8, TX=PB6
