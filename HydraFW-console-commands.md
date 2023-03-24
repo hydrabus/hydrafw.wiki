@@ -227,7 +227,6 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide
 ### Protocol JTAG commands
     > help jtag 
     JTAG mode
-       device         JTAG device (1)
        pull           GPIO pull (up/down/floating)
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
@@ -247,14 +246,13 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash
 ### Protocol Wiegand commands
     > help wiegand 
     Wiegand mode
-       device         Wiegand device (1)
        pull           GPIO pull (up/down/floating)
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-guide
 
 ### Protocol LIN commands
     > help lin 
-    Configuration: uart [device (1/2)>
+    Configuration: lin [device (1/2)>
     Interaction: <read/write (value:repeat)>
        device         LIN device (1/2)
 
@@ -276,6 +274,8 @@ For more details see  https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mo
     sniff          Sniff (default ISO14443A see options for more details)
     emul-mifare    Emul Tag Mifare UID
     emul-3a        Emul Tag ISO14443A SDD UID
+    dm0            Enter Direct Mode 0 (IO6/PC2=subcarrier)
+    dm1            Enter Direct Mode 1 (IO5/PC4=CLK, IO6/PC2=Data)
     exit           Exit NFC mode
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide
