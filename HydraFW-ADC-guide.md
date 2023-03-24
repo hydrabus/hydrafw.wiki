@@ -1,12 +1,11 @@
 # HydraFW ADC (Analog to Digital Converter)
 
+This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
+
 ```
 Input: 0 to 3.3V
 Resolution: 12bits
 ```
-
-This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
-
 ## ADC configuration syntax description:
 
 - `Usage: adc <adc1/tempsensor/vrefint/vbat> [period (nb ms)] [samples (nb sample)/continuous]`
