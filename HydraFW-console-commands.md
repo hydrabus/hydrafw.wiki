@@ -207,6 +207,25 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-3wire-guid
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide
 
+### Additional commands for HydraBus+HydraNFC:
+    > nfc
+    NFC> help
+    show           Show NFC parameters
+    typea          TypeA (ISO14443A => MIFARE...)
+    vicinity       Vicinity (ISO/IEC 15693)
+    scan           Scan
+    read-mf-ul     Read Mifare UltraLight write to microSD
+    emul-mf-ul     Emul Tag Mifare Ultralight (optional read from microSD)
+    clone-mf-ul    Clone Mifare UltraLight
+    sniff          Sniff (default ISO14443A see options for more details)
+    emul-mifare    Emul Tag Mifare UID
+    emul-3a        Emul Tag ISO14443A SDD UID
+    dm0            Enter Direct Mode 0 (IO6/PC2=subcarrier)
+    dm1            Enter Direct Mode 1 (IO5/PC4=CLK, IO6/PC2=Data)
+    exit           Exit NFC mode
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide
+
 ### Protocol CAN commands
     > help can
     CAN mode
@@ -258,24 +277,32 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-gu
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-LIN-guide
 
+### Protocol SMARTCARD commands
+    > help smartcard
+    Configuration: smartcard
+    Interaction: <read/write (value:repeat)>
+       speed          Bus bitrate
+       parity         Parity (even/odd)
+       polarity       Clock polarity (0/1)
+       phase          Clock phase (0/1)
+       stop-bits      Stop bits (0/1)
+       guardtime      Guardtime value
+       prescaler      Prescaler value
+       convention     Communication convention
+
+For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide
+
+### debug command
+    > help debug
+    Debug mode
+       tokenline      Tokenline dump for every command
+       timing         Mysterious timing function
+       test-rx        Test USB1 or 2 RX(read all data until UBTN+Key pressed)
+       on             Enable
+       off            Disable
+
+debug test-rx can be used with python3 script https://github.com/hydrabus/hydrafw/blob/master/scripts/tx_bench.py to measure PC TX => HydraBus USB COM port performance on different packet size
+
 ### HydraFW Binary mode
 For more details see  https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide
 
-### Additional commands for HydraBus+HydraNFC:
-    > nfc
-    NFC> help
-    show           Show NFC parameters
-    typea          TypeA (ISO14443A => MIFARE...)
-    vicinity       Vicinity (ISO/IEC 15693)
-    scan           Scan
-    read-mf-ul     Read Mifare UltraLight write to microSD
-    emul-mf-ul     Emul Tag Mifare Ultralight (optional read from microSD)
-    clone-mf-ul    Clone Mifare UltraLight
-    sniff          Sniff (default ISO14443A see options for more details)
-    emul-mifare    Emul Tag Mifare UID
-    emul-3a        Emul Tag ISO14443A SDD UID
-    dm0            Enter Direct Mode 0 (IO6/PC2=subcarrier)
-    dm1            Enter Direct Mode 1 (IO5/PC4=CLK, IO6/PC2=Data)
-    exit           Exit NFC mode
-
-For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-HYDRANFC-guide
