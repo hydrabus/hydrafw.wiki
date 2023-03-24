@@ -21,7 +21,7 @@
     cd ./scripts
     sudo python get-pip.py
     sudo python -m pip install GitPython --upgrade
-    sudo python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
+    sudo python -m pip install intelhex
     cd ..
 
 * For Debian / Ubuntu on 64bits/amd64 system see https://wiki.debian.org/Multiarch/HOWTO in order to enable multi architecture for i386 support.
