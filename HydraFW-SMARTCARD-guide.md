@@ -1,5 +1,7 @@
 # HydraFW SMARTCARD ([Smart_card](https://en.wikipedia.org/wiki/Smart_card) / [ISO/IEC_7816](https://en.wikipedia.org/wiki/ISO/IEC_7816))
 
+This guide is updated towards firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
+
 ```
 Bus: Similar to UART (universal asynchronous receiver transmitter) but half duplex.
 Connections: Up to 5 pins and ground.
@@ -9,9 +11,6 @@ normal output, or open drain
 Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 ```
-
-This guide is updated towards firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
-
 ## Protocol configuration syntax description:
 
 - `show` Show SMARTCARD parameters or `show pins` Show pins used in this mode
