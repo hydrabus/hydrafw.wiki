@@ -1,5 +1,7 @@
 # HydraFW Bus 1-wire
 
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
+
 ```
 Bus: 1-wire
 Connections: One pin and ground
@@ -8,9 +10,6 @@ Pull-up resistors: required for open drain output mode (2K – 10K).
 Pull-up/down resistors Integrated in MCU: Between 30 to 50K (Typical 40K).
 Maximum voltage: 5.5volts (5volt safe)
 ```
-
-This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
-
 ## Protocol configuration syntax description:
 
 - `show` Show 1-wire parameters or `show pins` Show pins used in this mode
