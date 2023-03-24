@@ -1,6 +1,6 @@
 # HydraFW binary Auxiliary pins guide
 
-This guide is updated towards development firmware
+This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
 
 In all supported modes, the following binary commands allow to interact with 4 auxiliary pins that can be used as input or output.
 
