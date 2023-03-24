@@ -1,5 +1,7 @@
 # HydraFW GPIO (General Purpose Input/Output)
 
+This guide is updated towards firmware [release HydraFW v0.9 Beta and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+
 ```
 Input type:  0 to 5V
 
@@ -13,9 +15,6 @@ Output type - open drain/open collector (high=Hi-Z, low=ground),
 Use open drain/open collector output types with pull-up resistors
 for multi-voltage interfacing.
 ```
-
-This guide is updated towards firmware [release HydraFW v0.9 Beta and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
-
 ## GPIO configuration syntax description:
 
 `Configuration: gpio <"PA0-15", "PB0-11", "PC0-15", "PA*"> <mode (in/out/open-drain)> [pull (up/down/floating)]`
