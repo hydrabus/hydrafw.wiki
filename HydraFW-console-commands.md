@@ -165,6 +165,7 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide
     Interaction: [<start>] [<stop>] <read/write (value:repeat)>
        pull           GPIO pull (up/down/floating)
        frequency      Bus frequency
+       clock-stretch  Max clock stretch tick count. (0 = Disabled, n = Ticks)
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide
 
