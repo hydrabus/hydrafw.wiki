@@ -13,6 +13,7 @@ Try IRC first (libera.chat channel [#hydrabus at libera.chat](https://web.libera
 - [X] [r12f](https://github.com/r12f) Implemented I2C clock stretching
   - [X] Console https://github.com/hydrabus/hydrafw/issues/141
   - [X] BBIO mode https://github.com/hydrabus/hydrafw/issues/143
+- [X] Raw SDIO mode
 - [ ] TBD
 
 ### HydraFW TODO/IDEA:
