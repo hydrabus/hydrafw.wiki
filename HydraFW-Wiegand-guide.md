@@ -1,5 +1,7 @@
 # HydraFW Bus Wiegand
 
+This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
+
 ```
 Bus: Wiegand
 Connections: two pins (D0/D1) and ground.
@@ -8,9 +10,6 @@ Output types: 3.3volt normal output, or open drain
 Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 ```
-
-This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
-
 ## Protocol configuration syntax description:
 
 - `show` Show wiegand parameters or `show pins` Show pins used in this mode
