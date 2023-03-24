@@ -1,5 +1,7 @@
 # HydraFW binary MMC mode guide
 
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
+
 This mode is specific to MMC/eMMC (and it does not support SDCard).
 * For SDCard support, see [SDIO](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-SDIO-mode-guide)
 
@@ -7,8 +9,6 @@ This mode allows to control MMC
 - MMC pins: CLK=PC12, CMD=PD2, D0=PC8
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-MMC-guide
-
-This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 
 ## Commands
 
