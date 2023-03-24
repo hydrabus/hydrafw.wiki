@@ -5,7 +5,7 @@ I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(fi
 * For microSD read performance test results (command sd_rperfo) see:
 https://github.com/hydrabus/hydrafw/wiki/HydraBus-microSD-read-performance
 
-Those commands are updated towards firmware [release HydraFW v0.11](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
+Those commands are updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 
 ## HydraFW (HydraBus/HydraNFC) supported commands
 
