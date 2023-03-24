@@ -21,6 +21,7 @@ Once the MMC mode has been selected, the following commands are available :
  * `0b00000100` Read block
  * `0b00000101` Write block
  * `0b00000110` Read EXT_CSD
+ * `0b1000000x` Configure MMC interface
 
 ## Command details
 
@@ -43,3 +44,9 @@ This command will read the next 4 bytes as the block number (little-endian), the
 
 ### Read EXT_CSD (`0b00000110`)
 The command will reply `0x01` followed by 512 bytes of EXT_CSD register value if successful, `0x00` otherwise.
+
+### Configure MMC interface (`0b1000000x`)
+
+The `x` value is used to set the MMC bus width : 
+ * `0` is 1-bit mode
+ * `1` is 4-bit mode
