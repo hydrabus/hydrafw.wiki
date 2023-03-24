@@ -1,5 +1,7 @@
 # HydraFW Bus UART (Universal Asynchronous Receiver/Transmitter)
 
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
+
 ```
 Bus: UART, MIDI (universal asynchronous receiver transmitter).
 Connections: two pins (RX/TX) and ground.
@@ -12,9 +14,6 @@ UART is also known as the common PC serial port.
 The PC serial port operates at full RS232 voltage levels
 (-13volts to +13volts) though, which are not compatible with the HydraBus.
 ```
-
-This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
-
 ## Protocol configuration syntax description:
 
 - `show` Show UART parameters or `show pins` Show pins used in this mode
