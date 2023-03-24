@@ -1,6 +1,7 @@
 # HydraFW binary SDIO mode guide
 
-This guide is updated towards development firmware
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
+
 This mode allows to control SDIO interface, used for raw access to SD Cards or eMMC chips.
 
 - SDIO pins: CLK=PC12, CMD=PD2, D0=PC8
