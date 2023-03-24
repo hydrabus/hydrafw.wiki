@@ -212,6 +212,9 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide
     CAN mode
        device         CAN device (1/2)
        speed          Bus bitrate
+       ts1            Time segment 1 value (1-16)
+       ts2            Time segment 2 value (1-8)
+       sjw            Resynchronisation jump width (1-4)
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide
 
