@@ -5,9 +5,9 @@ I recommend Putty for terminal to be used with HydraBus(hardware) and hydrafw(fi
 * For microSD read performance test results (command sd_rperfo) see:
 https://github.com/hydrabus/hydrafw/wiki/HydraBus-microSD-read-performance
 
-Those commands are updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
-
 ## HydraFW (HydraBus/HydraNFC) supported commands
+
+Those commands are updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 
 Note:
 * All commands shall be separated by a space.
@@ -42,8 +42,9 @@ Note:
        flash          NAND flash mode
        wiegand        Wiegand mode
        lin            LIN mode
+       smartcard      SMARTCARD mode
        debug          Debug mode
-    
+
 ### show command
 - `show system` Display system Info (MCU, Flash, Kernel, Compiler ...)
 - `show memory` Display chibios memory informations
