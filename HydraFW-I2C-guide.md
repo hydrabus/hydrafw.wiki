@@ -1,5 +1,7 @@
 # HydraFW Bus I2C (Inter-Integrated Circuit)
 
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
+
 ```
 Bus: I2C (Inter-Integrated Circuit)
 Connections: two pins (SDA/SCL) and ground
@@ -10,8 +12,6 @@ Maximum voltage: 5.5volts (5volt safe)
 
 I2C is a common 2-wire bus for low speed interfaces.
 ```
-
-This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 * [I2C clock stretching](https://en.wikipedia.org/wiki/I%C2%B2C#Clock_stretching_using_SCL) Implemented [commit 0038d20 (30 Dec 2022)](https://github.com/hydrabus/hydrafw/commit/0038d20e2e5927b1640cbe1af5804860b7959342)
   - See https://training.ti.com/i2c-clock-stretching
   - See solved issue https://github.com/hydrabus/hydrafw/issues/141
