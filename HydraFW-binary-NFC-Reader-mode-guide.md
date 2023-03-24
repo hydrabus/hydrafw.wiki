@@ -1,6 +1,6 @@
 # HydraFW binary NFC Reader mode guide
 
-This guide is updated towards development firmware
+This guide is updated towards [release HydraFW v0.10 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.10)
 
 ## Commands
 Once the NFC mode has been selected, the following commands are available : 
