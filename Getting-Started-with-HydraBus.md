@@ -14,6 +14,7 @@ HydraBus is evolutive with the help of “Shield” hardware extensions:
 HydraBus use cases:
 * Communicate with multiple protocols/hardware: 
   *  [1-wire](https://github.com/hydrabus/hydrafw/wiki/HydraFW-1-wire-guide), [2-wire](https://github.com/hydrabus/hydrafw/wiki/HydraFW-2wire-guide), [3-wire](https://github.com/hydrabus/hydrafw/wiki/HydraFW-3wire-guide), [UART](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide), [SPI](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide), [I²C](https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide), [JTAG/SWD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide), [CAN](https://github.com/hydrabus/hydrafw/wiki/HydraFW-CAN-guide), [SMARTCARD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide) …
+* Debugging/Programming with [JTAG/SWD with OpenOCD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
 * Identifying, reading, writing, verifying and erasing SPI flash chips with native [flashrom support (serprog)](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#flashrom-usage)
 
 * 1-3wire / I²C / UART / SPI ... sniffing with [sigrok](https://sigrok.org)/[PulseView](https://sigrok.org/wiki/PulseView) in logic analyzer mode (using [SUMP protocol](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SUMP-guide)) 
