@@ -14,7 +14,7 @@ Use open drain/open collector output types with pull-up resistors
 for multi-voltage interfacing.
 ```
 
-This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 
 ## Protocol configuration syntax description:
 
