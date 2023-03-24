@@ -14,6 +14,7 @@ Once the SDIO mode has been selected, the following commands are available :
  * `0b000001xx` Send SDIO command
  * `0b000010xx` Send SDIO command and write data block
  * `0b000011xx` Send SDIO command and read data block
+ * `0b1000000x` Configure SDIO interface
 
 ## Command details
 
@@ -75,3 +76,9 @@ Depending on the two last bits, the SDIO driver will wait for a different comman
  * `0b10` : Long response
 
 This command returns `0x01` if successful followed by 512 bytes, `0x00` in case of error.
+
+### Configure SDIO interface (`0b1000000x`)
+
+The `x` value is used to set the SDIO bus width : 
+ * `0` is 1-bit mode
+ * `1` is 4-bit mode
