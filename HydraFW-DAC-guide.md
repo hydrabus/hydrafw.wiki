@@ -1,12 +1,11 @@
 # HydraFW DAC (Digital to Analog Converter)
 
+This guide is updated towards firmware [release HydraFW v0.9 Beta and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+
 ```
 Output: 0 to 3.3V
 Resolution: 12bits
 ```
-
-This guide is updated towards firmware [release HydraFW v0.9 Beta and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
-
 ## DAC configuration syntax description:
 
 - `Usage: dac <dac1/dac2> <raw (0 to 4095)/volt (0 to 3.3V)/triangle/noise> [exit]`
