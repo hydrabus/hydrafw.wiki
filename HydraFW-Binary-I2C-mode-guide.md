@@ -1,6 +1,6 @@
 # HydraFW binary I2C mode guide
 
-This guide is updated towards development firmware
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 
 * [I2C clock stretching](https://en.wikipedia.org/wiki/I%C2%B2C#Clock_stretching_using_SCL) Implemented [commit ebf732 (02 Jan 2023)](https://github.com/hydrabus/hydrafw/commit/ebf732984180dffb30dbc8ef1a75329b7834a86f)
   - See https://training.ti.com/i2c-clock-stretching
