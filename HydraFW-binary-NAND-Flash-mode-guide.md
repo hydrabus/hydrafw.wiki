@@ -1,6 +1,6 @@
 # HydraFW binary NAND mode guide
 
-This guide is updated towards firmware [release HydraFW v0.9 Beta](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+This guide is updated towards firmware [release HydraFW v0.9 Beta and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
 
 This mode allows to control NAND Flash
 - NAND Flash pins: CE=PB4, RB=PB0, WE=PB1, RE=PB5, AL=PB2, CL=PB3, D0-D7 are mapped to PC0-PC7
