@@ -19,7 +19,7 @@ This guide is updated towards firmware [release HydraFW v0.11 and later](https:/
 
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
 
-- `scan` Discovers multiple devices on the 1-wire bus and displays their addresses.
+- `scan` Discovers one or multiple devices on the 1-wire bus and displays their addresses.
 
 - `exit` to exit 1-wire mode
 
