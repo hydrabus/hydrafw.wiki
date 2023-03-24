@@ -1,6 +1,6 @@
 # HydraFW binary raw-wire mode guide
 
-This guide is updated towards development firmware
+This guide is updated towards firmware [release HydraFW v0.8 Beta and later](https://github.com/bvernoux/hydrafw/releases/tag/v0.8-beta)
 
 This mode allows to control 2-Wire and 3-Wire (called raw-wire)
 - 2-Wire pins: CLK=PB3, IO=PB4
