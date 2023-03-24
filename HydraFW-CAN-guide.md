@@ -1,5 +1,7 @@
 # HydraFW Bus CAN (Controller Area Network)
 
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/bvernoux/hydrafw/releases/tag/v0.11)
+
 ```
 Bus: CAN
 Connections: two pins (RX/TX) and ground.
@@ -8,9 +10,6 @@ Output types: 3.3volt normal output, or open drain
 Pull-up resistors: required for open collector output mode (2K – 10K).
 Maximum Voltage: 5.5volts (5volt safe).
 ```
-
-This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/bvernoux/hydrafw/releases/tag/v0.11)
-
 For hardware shield supported see https://github.com/smillier/HydraLINCAN
 
 ## Protocol configuration syntax description:
