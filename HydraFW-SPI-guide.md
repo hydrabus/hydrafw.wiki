@@ -1,5 +1,7 @@
 # HydraFW Bus SPI (Serial Peripheral Interface)
 
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
+
 ```
 Connections: four pins (MOSI/MISO/CLOCK/CS) and ground(GND).
 Output type: 3.3volt normal, or open drain
@@ -13,9 +15,6 @@ Output type - open drain/open collector (high=Hi-Z, low=ground),
 Use open drain/open collector output types with pull-up resistors
 for multi-voltage interfacing.
 ```
-
-This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
-
 ## Protocol configuration syntax description:
 
 - `show` Show SPI parameters or `show pins` Show pins used in this mode
