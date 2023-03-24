@@ -1,11 +1,10 @@
 # HydraFW PWM (Pulse Width Modulation)
 
+This guide is updated towards firmware [release HydraFW v0.9 Beta and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
+
 ```
 Output type: 0 or 3.3volt
 ```
-
-This guide is updated towards firmware [release HydraFW v0.9 Beta and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.9-beta)
-
 ## PWM configuration syntax description:
 
 - `Usage: pwm <frequency (1Hz to 42MHz)> [duty-cycle (0 to 100%)] [exit]`
