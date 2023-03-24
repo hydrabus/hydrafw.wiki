@@ -13,7 +13,7 @@ The PC serial port operates at full RS232 voltage levels
 (-13volts to +13volts) though, which are not compatible with the HydraBus.
 ```
 
-This guide is updated towards development firmware
+This guide is updated towards firmware [release HydraFW v0.11 and later](https://github.com/hydrabus/hydrafw/releases/tag/v0.11)
 
 ## Protocol configuration syntax description:
 
