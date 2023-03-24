@@ -1,12 +1,12 @@
 # HydraFW NAND Flash
 
+This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/bvernoux/hydrafw/releases/tag/v0.10)
+
 ```
 Bus: 8x NAND flash
 Connections: 14 pins
 Output types: 3.3volt normal
 ```
-
-This guide is updated towards firmware [release HydraFW v0.10 and later](https://github.com/bvernoux/hydrafw/releases/tag/v0.10)
 
 For hardware shield supported see https://github.com/Baldanos/HydraFlash
 
