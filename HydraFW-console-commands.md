@@ -172,7 +172,6 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide
 ### Protocol 1-wire commands
     > help 1-wire 
     1-wire mode
-       device         1-wire device (1)
        pull           GPIO pull (up/down/floating)
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
@@ -182,7 +181,6 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-1-wire-gui
 ### Protocol 2-wire commands
     > help 2-wire 
     2-wire mode
-       device         2-wire device (1)
        pull           GPIO pull (up/down/floating)
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
@@ -192,7 +190,6 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-2wire-guid
 ### Protocol 3-wire commands
     > help 3-wire 
     3-wire mode
-       device         3-wire device (1)
        pull           GPIO pull (up/down/floating)
        msb-first      Send/receive MSB first
        lsb-first      Send/receive LSB first
