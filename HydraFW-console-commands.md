@@ -95,6 +95,7 @@ It is also possible to execute an autorun script. Simply create a file called *i
        vbat           VBAT voltage
        period         Delay between samples (msec)
        samples        Number of samples
+       trigger        Set trigger bounds
        continuous     Read continuously
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-ADC-guide
