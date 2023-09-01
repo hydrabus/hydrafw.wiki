@@ -4,7 +4,9 @@ This guide is updated towards development firmware
 
 OpenOCD can be used with the same protocol as the bus pirate. 
 * It is recommended to use OpenOCD v0.10 or more (see http://openocd.org)
-* HydraBus HydraFW natively support OpenOCD BusPirate JTAG or SWD mode using BBIO_JTAG for JTAG and BBIO_RAWWIRE for SWD
+* HydraBus HydraFW natively support OpenOCD BusPirate JTAG or SWD mode using BBIO_JTAG for JTAG and [BBIO_RAWWIRE](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-raw-wire-mode-guide) for SWD
+  * For more details on HydraFW BBIO_JTAG see https://github.com/hydrabus/hydrafw/blob/master/src/hydrabus/hydrabus_mode_jtag.c
+  * For more details on HydraFW BBIO_RAWWIRE see https://github.com/hydrabus/hydrafw/blob/master/src/hydrabus/hydrabus_bbio_rawwire.c
   * For more details on how it is supported in OpenOCD see https://repo.or.cz/openocd.git/blob/HEAD:/src/jtag/drivers/buspirate.c
 
 ## JTAG
