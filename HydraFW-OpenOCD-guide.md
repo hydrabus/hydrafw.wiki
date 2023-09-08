@@ -57,7 +57,9 @@ Hydrabus can be debugged using an external SWD interface on the debug pins using
 * Kudelski Security Research SWD (HydraBus) by [Nicolas Oberli](https://research.kudelskisecurity.com/author/ksbalda)
   * SWD – ARM’s alternative to JTAG: https://research.kudelskisecurity.com/2019/05/16/swd-arms-alternative-to-jtag
   * SWD part 2 the MEM-AP: https://research.kudelskisecurity.com/2019/07/31/swd-part-2-the-mem-ap
+  * SWD part 3 SWO and nRST: https://research.kudelskisecurity.com/2020/04/15/swd-part-3-swo-and-nrst
   * SWD Bonus MEM-AP security: https://research.kudelskisecurity.com/2020/06/15/swd-bonus-mem-ap-security
+
 * Kudelski Security Research JTAG by [Sylvain Pelissier](https://research.kudelskisecurity.com/author/sylvainpelissier)
   * JTAG debugging with Bus pirate and OpenOCD: https://research.kudelskisecurity.com/2014/05/01/jtag-debugging-made-easy-with-bus-pirate-and-openocd
 
