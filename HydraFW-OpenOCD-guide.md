@@ -52,8 +52,13 @@ An example configuration can be found in [utils/openocd/hydrabus_swd_host.cfg](h
 
 Hydrabus can be debugged using an external SWD interface on the debug pins using the OpenOCD configuration found in [utils/openocd/hydrabus_target.cfg](https://github.com/hydrabus/hydrafw/blob/master/utils/openocd/hydrabus_target.cfg)
 
-## Additional informations about OpenOCD mode
+## Additional informations about OpenOCD / SWD
 
-See tutorial here :
-* https://cybermashup.com/2014/05/01/jtag-debugging-made-easy-with-bus-pirate-and-openocd/
-* "JTAG mode using openOCD" https://ark444.github.io/posts/HydraBus_presentation 
+* Kudelski Security Research SWD (HydraBus) by [Nicolas Oberli](https://research.kudelskisecurity.com/author/ksbalda)
+  * SWD – ARM’s alternative to JTAG: https://research.kudelskisecurity.com/2019/05/16/swd-arms-alternative-to-jtag
+  * SWD part 2 the MEM-AP: https://research.kudelskisecurity.com/2019/07/31/swd-part-2-the-mem-ap
+  * SWD Bonus MEM-AP security: https://research.kudelskisecurity.com/2020/06/15/swd-bonus-mem-ap-security
+* Kudelski Security Research JTAG by [Sylvain Pelissier](https://research.kudelskisecurity.com/author/sylvainpelissier)
+  * JTAG debugging with Bus pirate and OpenOCD: https://research.kudelskisecurity.com/2014/05/01/jtag-debugging-made-easy-with-bus-pirate-and-openocd
+
+
