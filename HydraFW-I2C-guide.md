@@ -35,8 +35,11 @@ Actual firmware does not support following I2C/SMBus/PMBus special features
       - It can be displayed using `show` command
 
 - `scan` search I2C device(s) from address 0x01 to address 0x77 
-  - Note: returned scan hexadecimal value corresponds to 7bits I2C address(range 0x01 to 0x77) so it shall be converted to 8bits R or W address before usage.
-  - Example: `scan` returned value 0x3c shall be converted to 8bits I2C address 0x78(Write) or 0x79(Read) see https://github.com/hydrabus/hydrafw/issues/102
+  - Returned scan hexadecimal value corresponds to 7bits I2C address(range 0x01 to 0x77) and also contains 8bits W or R address to be used.
+  - Value to be used with HydraFW I2C Console commands are always 8bits I2C address Example: 0x78(Write) or 0x79(Read)
+    - See https://github.com/hydrabus/hydrafw/issues/102 for more details
+  - Example: 
+    - `scan` returns: `Device found at address: 0x3C (0x78 W / 0x79 R)`
 
 - `sniff` sniff I2C bus data [See below](https://github.com/hydrabus/hydrafw/wiki/HydraFW-I2C-guide#i2c-sniffer)
 
@@ -51,7 +54,7 @@ Frequency: 100khz (50khz, 400khz, 1mhz)
 
 ### Configuration options:
 
-**Hardware Informations:**
+**Hardware Informations:**C
 ```
 i2c1> show pins
 SCL: PB6
