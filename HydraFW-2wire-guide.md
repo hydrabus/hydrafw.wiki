@@ -63,6 +63,7 @@ Frequency : 500000Hz
 
  - `idcode` will send a JTAG-to-SWD reset, then query the SWD debug port IDR.
  - `brute <integer>` is used to discover SWD interfaces on unknown devices.
+    - Perform a SWD enumeration on x pins (PB0 up to PB11) with x from 2 to 11
 
 Once identified, the SWD interface can be used using [OpenOCD mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
 
