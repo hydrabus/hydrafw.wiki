@@ -21,6 +21,8 @@ Maximum Voltage: 5.5volts (5volt safe).
 - `tck`, `tms`, `tdi` and `tdo` with an integer parameter to set the corresponding pin on PB (`tms 1` sets TMS on pin PB1)
 
 - `brute` with `bypass` or `idcode` parameters is used to discover JTAG ports on an unknown device.
+  - `brute bypass` Performs a BYPASS scan on x pins (PB0 up to PB11)
+  - `brute idcode` Performs an IDCODE scan on x pins (PB0 up to PB11)
 
 - `bypass` to query the number of devices in the JTAG chain.
 
@@ -84,6 +86,34 @@ Device found. IDCODE : 3F0F0F0F
 jtag1> bypass 
 Number of devices found : 1
 ```
+
+### JTAG brute details
+#### Example JTAG with 3 IO (TMS, TCK & TDO)
+| **Nb IO** | **Nb Pins** | **Nb Test** |
+| --------- | ----------- | ----------- |
+| 3         | 3           | 6           |
+| 4         | 3           | 24          |
+| 5         | 3           | 60          |
+| 6         | 3           | 120         |
+| 7         | 3           | 210         |
+| 8         | 3           | 336         |
+| 9         | 3           | 504         |
+| 10        | 3           | 720         |
+| 11        | 3           | 990         |
+| 12        | 3           | 1320        |
+
+#### Example JTAG with 4 IO (TMS TCK TDI TDO)
+| **Nb IO** | **Nb Pins** | **Nb Test** |
+| --------- | ----------- | ----------- |
+| 4         | 4           | 24          |
+| 5         | 4           | 120         |
+| 6         | 4           | 360         |
+| 7         | 4           | 840         |
+| 8         | 4           | 1680        |
+| 9         | 4           | 3024        |
+| 10        | 4           | 5040        |
+| 11        | 4           | 7920        |
+| 12        | 4           | 11880       |
 
 ## Additional informations about JTAG
 
