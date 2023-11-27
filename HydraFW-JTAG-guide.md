@@ -21,12 +21,10 @@ Maximum Voltage: 5.5volts (5volt safe).
 - `tck`, `tms`, `tdi` and `tdo` with an integer parameter to set the corresponding pin on PB (`tms 1` sets TMS on pin PB1)
 
 - `brute` with `bypass` or `idcode` parameters is used to discover JTAG ports on an unknown device.
-  - `brute bypass` Performs a BYPASS scan on x pins (PB0 up to PB11)
-  - `brute idcode` Performs an IDCODE scan on x pins (PB0 up to PB11)
-
-- `bypass` to query the number of devices in the JTAG chain.
-
-- `idcode` to get the devices IDCODEs in the JTAG chain.
+  - `bypass` to query the number of devices in the JTAG chain.
+    - `brute bypass <integer>` Performs a BYPASS scan on x pins (PB0 up to PB11)
+  - `idcode` to get the devices IDCODEs in the JTAG chain.
+    - `brute idcode <integer>` Performs an IDCODE scan on x pins (PB0 up to PB11)
 
 - `openocd` to switch to openOCD mode. See [OpenOCD guide](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide)
 
