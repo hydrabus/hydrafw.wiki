@@ -54,7 +54,7 @@ Frequency: 100khz (50khz, 400khz, 1mhz)
 
 ### Configuration options:
 
-**Hardware Informations:**C
+**Hardware Informations:**
 ```
 i2c1> show pins
 SCL: PB6
