@@ -22,7 +22,7 @@ for multi-voltage interfacing.
 `Interaction: gpio <"PA0-15", "PB0-11", "PC0-15", "PA*"> [period (nb ms)] <read/continuous> or <on/off>`
 
 Syntax:
-- `<string>` One or more GPIO pins PA0-15, PB0-11, PC0-15, PA*
+- `<string>` One or more GPIO pins "PA0-15", "PB0-11", "PC0-15", "PA*"
 
 - `mode` with parameter `in`, `out` or `open-drain`
 
