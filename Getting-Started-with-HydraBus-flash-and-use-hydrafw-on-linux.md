@@ -112,12 +112,19 @@ If Linux have problem to flash the device use an External USB1.1 or 2.0 Hub as t
 
 _Note: If you have error to update the firmware with `dfu-util`, change USB port or try with an **External** USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry `dfu-util` line._
 
-## Using HydraBus hydrafw
+## Using HydraBus hydrafw with Debian/Ubuntu
 Do not forget to add hydrabus rules to your linux distribution (shall be done only one time) in order to use /dev/ttyACM0 without needs to be root
 ```
 sudo cp 09-hydrabus.rules /etc/udev/rules.d/09-hydrabus.rules
 sudo udevadm trigger
 ```
+
+### Using HydraBus hydrafw with Arch Linux
+
+See PR https://github.com/hydrabus/hydrafw/pull/151
+
+See script https://github.com/hydrabus/hydrafw/blob/master/utils/udev-rules/09-hydrabus-arch_linux.rules
+
 
 ### Using HydraBus with Putty Terminal on Ubuntu/Xubuntu...
 ```
@@ -167,3 +174,4 @@ in the [Unit] section. Then restart the daemon:
 systemctl daemon-reload
 systemctl restart ModemManager
 ```
+
