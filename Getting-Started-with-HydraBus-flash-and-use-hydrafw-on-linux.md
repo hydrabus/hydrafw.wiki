@@ -125,6 +125,9 @@ See PR https://github.com/hydrabus/hydrafw/pull/151
 
 See script https://github.com/hydrabus/hydrafw/blob/master/utils/udev-rules/09-hydrabus-arch_linux.rules
 
+### Using HydraBus hydrafw with WSL2 on Ubuntu
+
+See https://learn.microsoft.com/en-us/windows/wsl/connect-usb
 
 ### Using HydraBus with Putty Terminal on Ubuntu/Xubuntu...
 ```
