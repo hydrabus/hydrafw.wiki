@@ -92,6 +92,7 @@ RX: PB12
 For writing, all data is split by 8 bytes (max frame data size). 
 for example, writing ten bytes will result in sending a frame with the first eight bytes and a second with the last two bytes.
 
+`hd` command is not supported
 
 
 #### SLCAN 
