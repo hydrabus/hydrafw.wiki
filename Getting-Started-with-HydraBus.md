@@ -32,6 +32,7 @@ Video related to HydraBus / HydraNFC:
   * See also https://lab401.com/development/16-hydrabus.html
 
 Press/Blogs related to HydraBus
+* [Nov 2023 Ph0wn eZine Issue #01 (PDF)](https://ph0wn.org/assets/pdf/ph0wnmag-01.pdf)
 * [17 Apr 2023 I hack, U-Boot (Synacktiv/Théo Gordyjan)](https://www.synacktiv.com/publications/i-hack-u-boot.html)
 * [03 Mar 2023 Hardware investigation of wireless keyloggers (Synacktiv/Antoine Cervoise)](https://www.synacktiv.com/en/publications/hardware-investigation-of-wireless-keyloggers.html)
 * [9 Dec 2021 Hacking the My Arcade Contra Pocket Player - Part I (TrustedSec/Rob Simon)](https://trustedsec.com/blog/hacking-the-my-arcade-contra-pocket-player-part-i)
