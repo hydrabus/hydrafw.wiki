@@ -31,7 +31,8 @@ Video related to HydraBus / HydraNFC:
 * [HydraBus / HydraNFC unboxing & Assembly Video](https://www.youtube.com/watch?v=D-alGCsmqPU)
   * See also https://lab401.com/development/16-hydrabus.html
 
-Press/Blogs related to HydraBus/HydraNFC:
+Press/Blogs related to HydraBus
+* [17 Apr 2023 I hack, U-Boot (Synacktiv/Théo Gordyjan)](https://www.synacktiv.com/publications/i-hack-u-boot.html)
 * [03 Mar 2023 Hardware investigation of wireless keyloggers (Synacktiv/Antoine Cervoise)](https://www.synacktiv.com/en/publications/hardware-investigation-of-wireless-keyloggers.html)
 * [31 Mar 2021 TrendMicro articles about LoRaWAN security in 3 parts (TrendMicro/Sebastien Dudek)](https://hydrabus.com/2021/03/31/trendmicro-articles-about-lorawan-security-in-3-parts-spoiler-use-of-hydrabus-is-in-part3)
 * [29 Aug 2020 Read & Fuzz contactless smart cards with HydraNFC v2 (Part 2) (Guillaume Vinet)](https://hydrabus.com/2020/08/30/read-fuzz-contactless-smart-cards-with-hydranfc-v2-part-2)
