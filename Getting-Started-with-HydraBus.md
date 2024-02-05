@@ -25,7 +25,7 @@ HydraBus use cases:
 
 Video related to HydraBus / HydraNFC:
 * [9 Sept 2022 Flashback Team Extracting Firmware from Embedded Devices (SPI NOR Flash)](https://www.youtube.com/watch?v=nruUuDalNR0)
-* [HydraBus Assembly Video](https://www.youtube.com/watch?v=9lFEPG8EG6w)
+* [HydraBus Assembly Video](https://www.youtube.com/watch?v=nruUuDalNR0)
   * See also https://lab401.com/development/15-hydrabus.html
 * [HydraNFC Getting Started Video](https://www.youtube.com/watch?v=-bYXXqPaB4s)
 * [HydraBus / HydraNFC unboxing & Assembly Video](https://www.youtube.com/watch?v=D-alGCsmqPU)
