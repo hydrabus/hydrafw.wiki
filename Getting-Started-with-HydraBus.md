@@ -57,6 +57,7 @@ Conference Talk related to HydraBus:
 * https://www.blackalps.ch/ba-17/files/talks/BlackAlps17-Vernoux.pdf
 
 Tutorial/Workshop/Training related to HydraBus:
+* [Dump all the (ARM) things ! (Baldanos/Barbhack 2023)](https://www.barbhack.fr/2023/assets/slides/23-barbhack-Dump_all_the_ARM_things.pdf)
 * https://github.com/parallelbeings/Debug_Authentication_LPC55S6x
 * https://ark444.github.io/posts/HydraBus_presentation
 * https://github.com/rdomanski/hardware_hacking/tree/master/my_talks/Hardware_Hacking_101
