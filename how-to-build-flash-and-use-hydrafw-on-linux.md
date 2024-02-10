@@ -2,8 +2,8 @@
 
 * Official compiler for hydrafw [v0.10 release](https://github.com/hydrabus/hydrafw/releases/tag/v0.10) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
 * This new version versus GCC ARM 4.7 2013 q3 improve lot of stuff (mainly it generate better/more compact code and GDB debugger support python ...)
-* WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
-  * This issue shall be fixed with https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major or more to be confirmed
+* WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) up to GCC ARM 8-2019-q3-update (https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
+  * This issue is fixed with https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major or more
 * Since [8600bd92a5ed083174e0867355f65a743dcfb9df](https://github.com/hydrabus/hydrafw/commit/8600bd92a5ed083174e0867355f65a743dcfb9df), it is possible to use GCC 8.1 and newer to compile hydrafw
 
 ### Prerequisites for Linux:
@@ -77,6 +77,16 @@ There is a bug (https://gcc.gnu.org/bugzilla/show_bug.cgi?id=69866 and here http
 lto1: internal compiler error: in add_symbol_to_partition_1, at lto/lto-partition.c:xxx
 ```
 
-Please downgrade your ARM GCC package to a 4.x version
+Update:
+https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613
+* In GCC Bugzilla #69866, Rguenth (rguenth) wrote on 2021-12-07:
+Fixed.
+* Bug Watch Updater (bug-watch-updater) on 2021-12-09
+Changed in gcc:
+status: 	Confirmed → Fix Released
 
-Note: This issue shall be fixed with https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major or more to be confirmed
+Issue fixed in https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major
+
+Solution:
+Use [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update) or ARM GCC >= 8-2018-q4-major
+(https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613)
