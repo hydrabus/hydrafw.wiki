@@ -8,6 +8,7 @@ Connections: four pins (TMS, TCK, TDI, TDO) and one optional pin (TRST)
 Output types: 3.3volt normal output, or open drain
 (pull-up/pull-down resistors integrated in MCU or external).
 Pull-up resistors: required for open collector output mode (2K – 10K).
+Pull-up/down resistors Integrated in MCU: Between 30 to 50K (Typical 40K).
 Maximum Voltage: 5.5volts (5volt safe).
 ```
 ## Protocol configuration syntax description:
