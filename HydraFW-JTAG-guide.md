@@ -34,7 +34,8 @@ Maximum Voltage: 5.5volts (5volt safe).
 ```
 > jtag
 Device: JTAG1
-GPIO resistor: floating
+GPIO resistor: pull-up
+Frequency: 2000000Hz
 Bit order: LSB first
 ```
 
