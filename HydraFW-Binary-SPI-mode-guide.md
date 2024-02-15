@@ -125,9 +125,11 @@ ISP programming AVR MCU with AVR 6 pin ISP Header (Arduino, etc.)
 
 See http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming for more details as this mode if fully compatible with Bus Pirate AVR Programming and tested with success with ATMEGA328P/Nano board
 
-2) Example [bbio_hydranfc_init.py](https://github.com/hydrabus/hydrafw/blob/master/contrib/bbio_hydranfc/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
+2) Example https://github.com/hydrabus/hydrafw/tree/master/contrib/hydra_spiflash_nor_dump
 
-3) The following python script can be used to read 4096 bytes from a SPI EEPROM : 
+3) Example [bbio_hydranfc_init.py](https://github.com/hydrabus/hydrafw/blob/master/contrib/bbio_hydranfc/bbio_hydranfc_init.py) for HydraNFC init using Console mode + switch to bbIO mode for SPI2 Init & communication with TRF7970A (HydraNFC shield)
+
+4) The following python script can be used to read 4096 bytes from a SPI EEPROM : 
 ```python
 import hexdump
 import serial
