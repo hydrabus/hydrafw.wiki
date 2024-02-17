@@ -131,9 +131,9 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-PWM-guide
 
 ### GPIO commands
     > help gpio
-    Configuration: gpio <PA0-15, PB0-11, PC0-15, PA*> <mode (in/out/open-drain)> [pull (up/down/floating)]
-    Interaction: gpio <PA0-15, PB0-11, PC0-15, PA*> [period (nb ms)] <read/continuous> or <on/off>
-       <string>       One or more GPIO pins (PA0-15, PB0-11, PC0-15, PA* ...)
+    Configuration: gpio <"PA0-15", "PB0-11", "PC0-15", "PA*"> <mode (in/out/open-drain)> [pull (up/down/floating)]
+    Interaction: gpio <"PA0-15", "PB0-11", "PC0-15", "PA*"> [period (nb ms)] <read/continuous> or <on/off>
+       <string>       One or more GPIO pins ("PA0-15", "PB0-11", "PC0-15", "PA*" ...)
        mode           Mode (in/out/open-drain)
        pull           GPIO pull (up/down/floating)
        period         Delay between reads, in milliseconds
