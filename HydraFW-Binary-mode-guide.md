@@ -35,7 +35,7 @@ Send 20 `0x00` (null bytes) to Hydrabus. It should then respond with the string 
 - `0b00000011` [UART mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-UART-mode-guide) Returns `ART1`
 - `0b00000100` [1-Wire mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-1-Wire-mode-guide) Returns `1W01`
 - `0b00000101` [Raw-wire mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-raw-wire-mode-guide) Returns `RAW1`
-- `0b00000110` JTAG mode. Returns `OCD1`
+- `0b00000110` JTAG/[OpenOCD](https://github.com/hydrabus/hydrafw/wiki/HydraFW-OpenOCD-guide) mode. Returns `OCD1`
 - `0b00001000` [CAN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-CAN-mode-guide) Returns `CAN1`
 - `0b00001001` [PIN mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-PIN-mode-guide) Returns `PIN1`
 - `0b00001010` [NAND Flash mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-binary-NAND-Flash-mode-guide) Returns `FLA1`
