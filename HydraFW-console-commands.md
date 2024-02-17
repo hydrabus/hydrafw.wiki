@@ -125,7 +125,8 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-DAC-guide
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-PWM-guide
 
 ### frequency commands
-Returns frequency in Hz(up to 42MHz) and duty cycle in % on PC6 pin (0V to 3V3 max)
+Returns frequency in Hz (up to 42MHz) and duty cycle in % on PC6 pin (0V to 3V3 max)
+
     > help frequency 
     Usage: frequency
        help           FREQ1 (PC6)
