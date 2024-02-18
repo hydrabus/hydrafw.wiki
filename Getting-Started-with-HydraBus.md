@@ -41,7 +41,7 @@ Press/Blogs related to HydraBus
 * [29 Aug 2020 Read & Fuzz contactless smart cards with HydraNFC v2 (Part 2) (Guillaume Vinet)](https://hydrabus.com/2020/08/30/read-fuzz-contactless-smart-cards-with-hydranfc-v2-part-2)
 * [29 Aug 2020 Read & Fuzz contactless smart cards with HydraNFC v2 (Part 1) (Guillaume Vinet)](https://hydrabus.com/2020/08/29/read-fuzz-contactless-smart-cards-with-hydranfc-v2)
 * [15 June 2020 SWD Bonus – MEM-AP security (Kudelski Security/Nicolas Oberli)](https://research.kudelskisecurity.com/2020/06/15/swd-bonus-mem-ap-security)
-* [13 Oct 2019 PC to GBA interface -- Part 1 (Ark444)](https://ark444.github.io/posts/PC_to_GBA_interface_-_Part_1)
+* [13 Oct 2019 PC to GBA interface -- Part 1 (entropyqueen)](https://entropyqueen.github.io/posts/PC_to_GBA_interface_-_Part_1)
 * [31 Jul 2019 SWD part 2 : the MEM-AP (Kudelski Security/Nicolas Oberli)](https://research.kudelskisecurity.com/2019/07/31/swd-part-2-the-mem-ap)
 * [16 May 2019 SWD – ARM’s alternative to JTAG (Kudelski Security/Nicolas Oberli)](https://research.kudelskisecurity.com/2019/05/16/swd-arms-alternative-to-jtag)
 * [19 Dec 2018 Ph0wn, my first IoT CTF - Part 3 using HydraBus (Sebastien Andrivet)](http://sebastien.andrivet.com/en/posts/ph0wn-my-first-iot-ctf-part-3/)
@@ -51,7 +51,7 @@ Press/Blogs related to HydraBus
 * [8 Oct 2018 - HydraBus RTL-SDR tuner R820T2 (Russian)](https://eax.me/r820t2-module/)
 * [3 Oct 2018 - HydraBus/HydraNFC "How to steal money from a contactless card and Apple Pay" zhovner/HABR (Russian)](https://habr.com/post/422551/)
 * [16 Jul 2018 - HydraBus Presentation (Russian)](https://eax.me/hydrabus/)
-* [2 Oct 2017 - HydraBus Presentation (Ark444)](https://ark444.github.io/posts/HydraBus_presentation)
+* [2 Oct 2017 - HydraBus Presentation (entropyqueen)](https://entropyqueen.github.io/posts/HydraBus_presentation)
 * [1 Oct 2014 - cnx-software HydraBus/HydraNFC](https://www.cnx-software.com/2014/10/01/hydrabus-is-an-open-source-hardware-stm32-devkit-with-support-for-nfc-via-hydranfc-shield/)
 
 Conference Talk related to HydraBus:
@@ -60,7 +60,7 @@ Conference Talk related to HydraBus:
 Tutorial/Workshop/Training related to HydraBus:
 * [Dump all the (ARM) things ! (Baldanos/Barbhack 2023)](https://www.barbhack.fr/2023/assets/slides/23-barbhack-Dump_all_the_ARM_things.pdf)
 * https://github.com/parallelbeings/Debug_Authentication_LPC55S6x
-* https://ark444.github.io/posts/HydraBus_presentation
+* https://entropyqueen.github.io/posts/HydraBus_presentation
 * https://github.com/rdomanski/hardware_hacking/tree/master/my_talks/Hardware_Hacking_101
 
 Tutorial related to HydraBus & HydraNFC:
