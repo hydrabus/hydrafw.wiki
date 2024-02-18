@@ -263,8 +263,11 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-JTAG-guide
 - `~` command in any mode sends a random byte
 
 ### Protocol Flash commands
-    > help flash 
+    > help flash
     NAND flash mode
+       show           Show flash parameters
+       id             Displays the ID and status registers
+       exit           Exit flash mode
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-NAND-Flash-guide
 
