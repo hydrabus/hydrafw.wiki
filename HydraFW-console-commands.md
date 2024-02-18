@@ -13,6 +13,10 @@ Note:
 * All commands shall be separated by a space.
 * During a blocking read or write which wait for data(for example Slave mode),
   you can abort the wait by pressing HydraBus `UBTN` button.
+* You can use command completion by pressing `TAB`
+* To obtain help for a command type the command name with a space at end then press `TAB`
+  * You can also type `help` then the command name then enter
+  * For more details on the command-line shell interface see https://github.com/hydrabus/tokenline
 
 ## All Commands
     > help
