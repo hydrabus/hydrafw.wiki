@@ -18,7 +18,7 @@
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/hydrabus/hydrafw/master/HydraBus_board.jpg)
 > #### 2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
 
-#### 3) Connect MicroUsb cable from PC to HydraBus USB1 board, now windows shall detect a new device
+#### 3) Connect MicroUsb cable (USB Type-C cable for HydraBus v1.0 Rev1.5 or more) from PC to HydraBus USB1 board, now windows shall detect a new device
 > Note: USB DFU is working only on HydraBus USB1 (USB2 cannot be used for that)
 
 If windows have problem to detect the device use an **External** USB1.1 or 2.0 Hub as there is problem with USB3.0 port/internal USB Hub on some computer and windows version.
@@ -36,8 +36,8 @@ Steps to build the firmware are available in https://github.com/hydrabus/hydrafw
 
 _Note: If you have error to update the firmware, change USB port or try with an **External** USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry this step._
 
-#### 6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
-#### 7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
+#### 6) Disconnect USB cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
+#### 7) Reconnect USB cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
 ## Important: **Since firmware [release HydraFW v0.10](https://github.com/hydrabus/hydrafw/releases/tag/v0.10) Windows 8.1 and 10 automatically use the standard usbser.sys USB driver, so no any driver shall be manually installed for more details see https://github.com/hydrabus/hydrafw/commit/44d5d0962d7e6ab6edbc50a3a93e37a1e3409576**
 
  When hydrafw is running and connected on a Windows XP, Vista, 7, 8
