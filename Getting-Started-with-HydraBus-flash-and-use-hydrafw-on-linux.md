@@ -44,7 +44,7 @@ Before to execute those steps you shall [Build the firmware](https://github.com/
 ![HydraBus board USB DFU mode](https://raw.githubusercontent.com/hydrabus/hydrafw/master/HydraBus_board.jpg)
 > #### 2) Connect HydraBus pins "BOOT0 to 3V3" & "BOOT1 to GND" (using two dual female splittable jumper wire) to enter USB DFU (this step is not required for HydraBus v1.0 Rev1.1/Rev1.2 or more)
 
-#### 3) Connect MicroUsb cable from PC to HydraBus USB1 board
+#### 3) Connect MicroUsb cable (USB Type-C cable for HydraBus v1.0 Rev1.5 or more) from PC to HydraBus USB1 board
 > Note: USB DFU is working only on HydraBus USB1 (USB2 cannot be used for that)
 
 If Linux have problem to detect the device use an **External** USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer.
@@ -107,8 +107,8 @@ done parsing DfuSe file
 
 If Linux have problem to flash the device use an External USB1.1 or 2.0 Hub as there is problem with USB3.0 port on some computer.
 
-#### 6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
-#### 7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
+#### 6) Disconnect USB cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
+#### 7) Reconnect USB cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
 
 _Note: If you have error to update the firmware with `dfu-util`, change USB port or try with an **External** USB 2.0 Hub as there is sometimes problems with some USB2.0/USB3.0 ports, then retry `dfu-util` line._
 
