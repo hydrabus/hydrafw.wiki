@@ -74,9 +74,9 @@ Hack/Challenge using HydraBus:
 
 ***
 
-If you have just received your [HydraBus (v1.0 Rev1_4)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_4_Kicad), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
+If you have just received your [HydraBus (v1.0 Rev1_5)](https://github.com/hydrabus/hydrabus/tree/master/hardware/HydraBus_1_0_Rev1_5_Kicad) (see https://hydrabus.com/hydrabus-1-0-specifications) the factory flashed firmware is [HydraFW (HydraBus) v0.11-1-g4d74500 2023-05-09](https://github.com/hydrabus/hydrafw/releases/tag/v0.11), if you want the [latest features](https://github.com/hydrabus/hydrafw/blob/master/CHANGELOG.md) you can update it (using USB DFU) with [latest firmware](https://github.com/hydrabus/hydrafw/releases) with following steps:
 
-**Important: If you have bought an HydraNFC Shield board you shall only connect it on TOP of HydraBus (you shall push it strongly to be fully connected).**
+**Important: If you have an HydraNFC v1 or V2 Shield you shall only connect it on TOP of HydraBus (you shall push it strongly to be fully connected).**
 
 1. Follow the step [**Flash and use hydrafw on Windows**](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows) or [**Flash and use hydrafw on Linux**](https://github.com/hydrabus/hydrafw/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux) depending on your system.
 2. When a Host is connected to HydraBus USB1 or USB2 (with a PC or any device supporting USB Host(also OTG) communications device class also called Virtual Serial Port) with the help of a VT100 Terminal you can use HydraFW console commands described in wiki https://github.com/hydrabus/hydrafw/wiki/HydraFW-console-commands
