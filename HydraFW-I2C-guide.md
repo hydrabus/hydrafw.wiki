@@ -134,3 +134,4 @@ For more details see:
   * https://www.edn.com/design-calculations-for-robust-i2c-communications/
 * Texas Instruments
   * Application Note: A Basic Guide to I2C https://www.ti.com/lit/pdf/sbaa565
+* https://i2cdevices.org
