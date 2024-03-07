@@ -126,6 +126,7 @@ I2C Pull-up Resistors:
 It is recommended to use external Pull-Up resistors (for I2C > 100KHz, like 10K for 100KHz and <1.77K for 400KHz/1MHz).
 * Recommended resistor for Fast-mode I2C is 1.6K (min 967 Ohms and max 1.77K with Cb=200 pF, VCC=3.3 V).
   * See https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/6/I2C-Bus-Pullup-Resistor-Calculation.pdf
+* If and When Do I²C Pull-Up Values Matter? -- Workbench Wednesdays 83: https://community.element14.com/challenges-projects/element14-presents/workbenchwednesdays/w/documents/28424/if-and-when-do-i2c-pull-up-values-matter----workbench-wednesdays-83
 
 For more details see:
 * Wikipedia 
