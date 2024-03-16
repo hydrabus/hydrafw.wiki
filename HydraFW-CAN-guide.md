@@ -122,7 +122,7 @@ TBD
 
 ## Additional informations about CAN bus
 
-To be used with a real CAN bus, a CAN transceiver mus be used. See HydraLINCAN shield : 
+To be used with a real CAN bus, a CAN transceiver must be used. See HydraLINCAN shield : 
 https://github.com/smillier/HydraLINCAN
 
 Before to select CAN Device to use (and init the CAN Bus) the CAN Bus shall be connected with the target CAN Bus else the init will returns bsp_can_init() error 3 which means HAL_TIMEOUT because no transceiver is connected or maybe there is a bus fault.
