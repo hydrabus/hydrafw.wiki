@@ -89,6 +89,8 @@ PA8  <--> | CLK |     |  IO | <--> PB6
           |-----|     |-----|
           |_____|_____|_____|
 ```
+`3.3v` (connected to SmartCard VCC) can be connected to `PA5` (to Switch ON/OFF SmartCard VCC from MCU)
+
 `CD` pin (PA7) is used to connect to the *Card Detect* pins of a smartcard socket.
 
 ### **Protocol interaction example usage SMARTCARD1 write:**
