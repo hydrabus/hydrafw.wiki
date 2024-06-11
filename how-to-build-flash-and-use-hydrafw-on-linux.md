@@ -18,6 +18,8 @@
     cd ~/hydrafw
     git submodule init
     git submodule update
+    cd src/build-scripts
+    make clean all
 ```
 * For Debian / Ubuntu on 64bits/amd64 system see https://wiki.debian.org/Multiarch/HOWTO in order to enable multi architecture for i386 support.
 * When multiarch is enabled you shall also install libc6-i686:i386 (Debian) or libc6:i386 (Ubuntu)
