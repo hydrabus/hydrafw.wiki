@@ -14,11 +14,14 @@
     * Example installation of GNU_ARM_4_9_2015q3 to D:\GNU_ARM_4_9_2015q3\bin
     * `export PATH=$PATH:/D/GNU_ARM_4_9_2015q3/bin`
 ```
+    cd ~
     pacman -S git make mingw-w64-x86_64-gcc
     git clone https://github.com/hydrabus/hydrafw.git hydrafw
-    cd hydrafw/
+    cd ~/hydrafw
     git submodule init
     git submodule update
+    cd src/build-scripts
+    make clean all
 ```
 
 ### To build hydrafw firmware (with mingw):
@@ -28,9 +31,7 @@ The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_9_2015q3
 
 #### Build the firmware
 ```
-    cd src/build-scripts
-    make clean all
-    cd ..
+    cd ~/hydrafw/src
     make clean
     make
 ```
