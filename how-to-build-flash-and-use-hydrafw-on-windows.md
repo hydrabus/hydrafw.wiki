@@ -7,14 +7,14 @@
 * Since [8600bd92a5ed083174e0867355f65a743dcfb9df](https://github.com/hydrabus/hydrafw/commit/8600bd92a5ed083174e0867355f65a743dcfb9df), it is possible to use GCC 8.1 and newer to compile hydrafw
 
 ### Prerequisites for Windows (install git, msys2 and clone hydrafw):
-* Install MSYS2 shell from https://www.msys2.org
+* Install MSYS2 + MINGW64 from https://www.msys2.org
 * Install GCC toolchain GNU_ARM_4_9_2015q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update
     * At end of Installation `Install wizard Complete` choose only `Add path to environment variable`
-* Launch MSYS2 MSYS shell and type following commands:
+* Launch MSYS2 MINGW64 shell and type following commands:
     * Example installation of GNU_ARM_4_9_2015q3 to D:\GNU_ARM_4_9_2015q3\bin
     * `export PATH=$PATH:/D/GNU_ARM_4_9_2015q3/bin`
 ```
-    pacman -S git make
+    pacman -S git make mingw-w64-x86_64-gcc
     git clone https://github.com/hydrabus/hydrafw.git hydrafw
     cd hydrafw/
     git submodule init
@@ -23,12 +23,14 @@
 
 ### To build hydrafw firmware (with mingw):
 
-MinGW (http://www.mingw.org) is required.
+MSYS2 MINGW64 is required.
 The firmware is set up for compilation with the GCC toolchain GNU_ARM_4_9_2015q3.
 
 #### Build the firmware
 ```
-    cd in src directory(which contains directories board, common, hydrabus ...)
+    cd src/build-scripts
+    make clean all
+    cd ..
     make clean
     make
 ```
