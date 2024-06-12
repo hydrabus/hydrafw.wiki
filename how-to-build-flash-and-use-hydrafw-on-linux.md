@@ -37,9 +37,12 @@ See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](http
 ### Alternative simplified way to Build & Flash hydrafw on Linux Debian (thanks to Mashu):
 ```
     sudo su
-    apt-get install git dfu-util gcc-arm-none-eabi binutils-arm-none-eabi
+    apt-get install git dfu-util make gcc gcc-arm-none-eabi binutils-arm-none-eabi
     pip install intelhex
     git clone https://github.com/hydrabus/hydrafw
+    cd hydrafw/src/build-scripts
+    make clean all
+    cd ..
     cd hydrafw/src
     git submodule init
     git submodule update
