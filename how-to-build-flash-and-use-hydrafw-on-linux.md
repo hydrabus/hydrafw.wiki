@@ -38,7 +38,6 @@ See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](http
 ```
     sudo su
     apt-get install git dfu-util make gcc gcc-arm-none-eabi binutils-arm-none-eabi
-    pip install intelhex
     git clone https://github.com/hydrabus/hydrafw
     cd hydrafw/src/build-scripts
     make clean all
