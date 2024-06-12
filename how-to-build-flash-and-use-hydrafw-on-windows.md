@@ -8,6 +8,7 @@
 
 ### Prerequisites for Windows (install git, msys2 and clone hydrafw):
 * Install MSYS2 + MINGW64 from https://www.msys2.org
+  * Install of mingw-w64-x86_64-gcc + `cd src/build-scripts && make clean all` is to rebuild src/build-scripts/hex2dfu and a windows executable is pre-built in https://github.com/hydrabus/hydrafw/tree/master/src/build-scripts so it not mandatory
 * Install GCC toolchain GNU_ARM_4_9_2015q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update
     * At end of Installation `Install wizard Complete` choose only `Add path to environment variable`
 * Launch MSYS2 MINGW64 shell and type following commands:
