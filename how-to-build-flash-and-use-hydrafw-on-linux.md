@@ -9,7 +9,7 @@
 ### Prerequisites for Linux:
 ```
     cd ~
-    sudo apt-get install git dfu-util putty
+    sudo apt-get install gcc make git dfu-util putty
     wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
     tar xjf gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
     echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_9-2015q3/bin' >> ~/.bashrc
