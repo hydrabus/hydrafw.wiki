@@ -4,7 +4,7 @@ This guide is updated towards firmware [release HydraFW v0.11 and later](https:/
 
 This mode allows to control SDIO interface, used for raw access to SD Cards or eMMC chips.
 
-- SDIO pins: CLK=PC12, CMD=PD2, D0=PC8
+- SDIO pins: CLK=PC12, CMD=PD2, D0=PC8, D1=PC9, D2=PC10, D3=PC11
 
 ## Commands
 
