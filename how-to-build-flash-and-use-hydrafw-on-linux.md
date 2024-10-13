@@ -48,6 +48,16 @@ See the [Wiki Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux](http
     make
     dfu-util -d 0483:df11 -a 0 -D build/hydrafw.dfu
 ```
+
+On Fedora
+```bash
+sudo dnf install git dfu-util make gcc arm-none-eabi-gcc arm-none-eabi-binutils arm-none-eabi-newlib
+git clone https://github.com/hydrabus/hydrafw --recursive
+cd hydrafw/src
+make
+dfu-util -d 0483:df11 -a 0 -D build/hydrafw.dfu
+```
+
 # LTO errors
 There is a bug (https://gcc.gnu.org/bugzilla/show_bug.cgi?id=69866 and here https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) that prevents ChibiOS to be compiled with ARM GCC in versions 5.x, 6.x and 7.x. If the build fails with a message like :
 
