@@ -20,6 +20,8 @@ Maximum voltage: 5.5volts (5volt safe)
 
 - `scan` Discovers one or multiple devices on the 1-wire bus and displays their addresses.
 
+- `debug` Use the 1-wire line as a SWIO debugger probe compatible with minichlink
+
 - `exit` to exit 1-wire mode
 
 ```
@@ -73,3 +75,10 @@ WRITE: 0x33
 
 For more information about the 1-wire protocol, see : 
 https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796
+
+# SWIO protocol interaction
+
+Since [a2d1f57d96c454d93113f98bfb4391cf17cc0d42](https://github.com/hydrabus/hydrafw/commit/a2d1f57d96c454d93113f98bfb4391cf17cc0d42), Hydrabus can be used to program SWIO-enabled microcontrollers like CH32V003.
+The `debug` spawns a "Ardulink" interface that can be used with [minichlink](https://github.com/cnlohr/ch32v003fun/tree/master/minichlink).
+
+Note that an external 1K pullup resistor must be added in order to work correctly. The STM32F405 internal pullups are too strong and don't allow the line to rise fast enough.
