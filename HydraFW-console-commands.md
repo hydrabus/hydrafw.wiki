@@ -135,6 +135,15 @@ Returns frequency in Hz (up to 42MHz) and duty cycle in % on PC6 pin (0V to 3V3 
     Usage: frequency
        help           FREQ1 (PC6)
 
+### continuity commands
+Makes Hydrabus act as a continuity tester between pins PB8 and PB9.
+If there is continuity between those pins, the ULED will light up and a BELL signal will be sent to the terminal.
+
+Note that the continuity triggers if the line resistance is below 3K Ohms.
+
+    > help continuity 
+    Usage: Test continuity between PB8 and PB9
+
 ### GPIO commands
     > help gpio
     Configuration: gpio <"PA0-15", "PB0-11", "PC0-15", "PA*"> <mode (in/out/open-drain)> [pull (up/down/floating)]
