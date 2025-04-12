@@ -31,6 +31,7 @@ Note:
        dac            Write analog values
        pwm            Write PWM
        frequency      Read frequency
+       continuity     Test continuity
        gpio           Get or set GPIO pins
        spi            SPI mode
        i2c            I2C mode
@@ -313,13 +314,18 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-
 ### debug command
     > help debug
     Debug mode
+       peek           Peek a value from memory
+       poke           Poke a value to memory
        tokenline      Tokenline dump for every command
        timing         Mysterious timing function
        test-rx        Test USB1 or 2 RX(read all data until UBTN+Key pressed)
        on             Enable
        off            Disable
 
-debug test-rx can be used with python3 script https://github.com/hydrabus/hydrafw/blob/master/scripts/tx_bench.py to measure PC TX => HydraBus USB COM port performance on different packet size
+`debug test-rx` can be used with python3 script https://github.com/hydrabus/hydrafw/blob/master/scripts/tx_bench.py to measure PC TX => HydraBus USB COM port performance on different packet size
+
+`debug peek` and `debug poke` allow to respectively read and write any part of the CPU memory
+
 
 ### HydraFW Binary mode
 For more details see  https://github.com/hydrabus/hydrafw/wiki/HydraFW-Binary-mode-guide
