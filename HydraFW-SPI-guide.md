@@ -35,6 +35,8 @@ for multi-voltage interfacing.
 
 - `msb-first` or `lsb-first` to send/receive respectively MSB first or LSB first.
 
+- `bidir` with parameter `0` or `1` for bidirectional mode (also called half-duplex or 3-wire SPI)
+
 - `exit` to exit SPI mode
 
 ```
@@ -45,6 +47,7 @@ Note: SPI parameters have been reset to default values.
 Device: SPI1
 GPIO resistor: floating
 Mode: master
+Bidir: off
 Frequency: 320khz (650khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz, 42mhz)
 Polarity: 0
 Phase: 0
@@ -56,6 +59,7 @@ Note: SPI parameters have been reset to default values.
 Device: SPI2
 GPIO resistor: floating
 Mode: master
+Bidir: off
 Frequency: 160khz (320khz, 650khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz)
 Polarity: 0
 Phase: 0
@@ -88,6 +92,7 @@ Note: SPI parameters have been reset to default values.
 Device: SPI1
 GPIO resistor: floating
 Mode: master
+Bidir: off
 Frequency: 320khz (650khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz, 42mhz)
 Polarity: 0
 Phase: 0
@@ -97,6 +102,7 @@ spi1> pull down frequency 650k show
 Device: SPI1
 GPIO resistor: pull-down
 Mode: master
+Bidir: off
 Frequency: 650khz (320khz, 1.31mhz, 2.62mhz, 5.25mhz, 10.50mhz, 21mhz, 42mhz)
 Polarity: 0
 Phase: 0
@@ -143,6 +149,30 @@ WRITE: 0x11 0x11 0x11 0x11
 READ: 0x00 0x00 0x00 0x00
 /CS DISABLED
 ```
+
+## Bidirectional mode
+
+Bidir mode allows switching to 3-wire SPI (also called half-duplex), where a single data line is shared for transmission and reception. This feature is available since commit [9f806c70e2be8e57b60a7087f2f630a163cd5ae5](https://github.com/hydrabus/hydrafw/commit/9f806c70e2be8e57b60a7087f2f630a163cd5ae5).
+
+The data pin can be identified with the `show pins` command:
+
+```
+spi1> mode master
+spi1> show pins
+CS:   PA15
+SCK:  PB3
+IO:   PB5
+
+
+spi1> mode slave
+spi1> show pins
+CS:   PA15
+SCK:  PB3
+IO:   PB4
+```
+
+Note: Receive-only mode is not implemented.
+
 
 ## Flashrom usage
 
