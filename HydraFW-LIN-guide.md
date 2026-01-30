@@ -20,6 +20,8 @@ For hardware shield supported see https://github.com/smillier/HydraLINCAN
 
 - `device` with parameter `1` or `2` to choose LIN device (1 or 2)
 
+- `timeout` sets a global timeout on read operations. Once timed out, an operation will only return bytes read along with an error message.
+
 - `exit` to exit LIN mode
 
 ```
