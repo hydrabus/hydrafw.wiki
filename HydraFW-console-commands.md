@@ -220,6 +220,7 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-3wire-guid
        speed          Bus bitrate
        parity         Parity (none/even/odd)
        stop-bits      Stop bits (1/2)
+       timeout        Read timeout in msec
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide
 
@@ -293,6 +294,7 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-Wiegand-gu
     Configuration: lin [device (1/2)>
     Interaction: <read/write (value:repeat)>
        device         LIN device (1/2)
+       timeout        Read timeout in msec
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-LIN-guide
 
@@ -308,6 +310,7 @@ For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-LIN-guide
        guardtime      Guardtime value
        prescaler      Prescaler value
        convention     Communication convention
+       timeout        Read timeout in msec
 
 For more details see https://github.com/hydrabus/hydrafw/wiki/HydraFW-SMARTCARD-guide
 
