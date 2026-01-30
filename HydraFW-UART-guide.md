@@ -36,6 +36,8 @@ The PC serial port operates at full RS232 voltage levels
 
 - `scan` tries to calculate the baudrate (See [baudrate detection](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide#baud-rate-detection))
 
+- `timeout` sets a global timeout on read operations. Once timed out, an operation will only return bytes read along with an error message.
+
 - `exit` to exit UART mode
 
 ```
