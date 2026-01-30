@@ -32,6 +32,8 @@ Maximum Voltage: 5.5volts (5volt safe).
 
 - `convention` Convention value (0=Normal default, 1=Inverse)
 
+- `timeout` sets a global timeout on read operations. Once timed out, an operation will only return bytes read along with an error message.
+
 - `exit` to exit SMARTCARD mode
 
 ## Configuration options:
