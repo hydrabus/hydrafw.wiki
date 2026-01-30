@@ -78,8 +78,12 @@ Depending on the two last bits, the SDIO driver will wait for a different comman
 
 This command returns `0x01` if successful followed by 512 bytes, `0x00` in case of error.
 
-### Configure SDIO interface (`0b1000000x`)
+### Configure SDIO interface (`0b100000yx`)
 
 The `x` value is used to set the SDIO bus width : 
  * `0` is 1-bit mode
  * `1` is 4-bit mode
+
+The `y` value is used to set the clock speed : 
+ * `0` is the slow (init) value (~400kHz, pullup)
+ * `0` is the fast value (42MHz push-pull)
